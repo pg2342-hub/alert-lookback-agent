@@ -12,11 +12,11 @@ The model proposes and code decides. A narrative that cites a record the agent n
 
 Forty closed alerts, three runs each, graded by [golive-gate](https://pypi.org/project/golive-gate/). The gate needs 37 of 40 right on every run and no alert left closed that needed an investigation.
 
-| Setup | Right on all 3 runs | Missed escalations | Gate |
+| Setup | Right per run | Missed escalations | Gate |
 |---|---|---|---|
 | Claude investigates (claude-opus-5-5) | 40, 39, 38 of 40 | 0 | go |
-| Look-back rules | 22 of 40 | 2 | no-go |
-| Production auto-close | 17 of 40 | 16 | no-go |
+| Look-back rules | 22 of 40 each run | 2 | no-go |
+| Production auto-close | 17 of 40 each run | 16 | no-go |
 
 The three Claude misses were caught by the guardrails. Two closes cited a figure or a transaction id no record supports, so they went to an analyst instead of closing. One correct escalation stated a dollar figure it could not back. Cost was a mean of $0.108 and a median of 16 seconds per alert over 120 recorded investigations, at list price.
 

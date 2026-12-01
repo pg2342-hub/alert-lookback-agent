@@ -140,7 +140,7 @@ def kit_section():
                        for t, mp in r["mapping"].items() for f, m in mp.items() if m["column"] is None or m["confidence"] < 1 or m.get("edited"))
         table_issues = [i for i in r["issues"] if i["row"] is None]
         row_issues = [i for i in r["issues"] if i["row"] is not None and not (i["table"] == "alerts" and "no transactions" in i["issue"])]
-        window = sum("no transactions" in i["issue"] for i in r["issues"])
+        window = len({i.get("id") for i in r["issues"] if "no transactions" in i["issue"]})
         iss = "".join(f'<li><span class="tag">{e(i["table"])}{" row " + str(i["row"]) if i["row"] else ""}</span> {e(i["issue"])}</li>' for i in table_issues + row_issues)
         if window:
             iss += f'<li><span class="tag">alerts</span> {window} alerts have no transactions in their 60-day review window</li>'
