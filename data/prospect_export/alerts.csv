@@ -1,0 +1,17 @@
+Alert No,Cust No,Scenario Name,Generated Date,Txn Refs,Model Score,Auto Close Reason
+ALT-7002,CUS-1004,Cash loads near reporting threshold,09/05/2025,TXN-100071;TXN-100075,61,score 61 below auto-close threshold 70
+ALT-7056,CUS-1065,P2P velocity,09/12/2025,TXN-101234;TXN-101240;TXN-101243,58,score 58 below auto-close threshold 70
+ALT-7018,CUS-1022,Rapid movement of funds,12/04/2025,TXN-100426;TXN-100435,61,score 61 below auto-close threshold 70
+ALT-7140,CUS-1158,Recurring transfers to foreign jurisdiction,09/08/2025,TXN-103028;TXN-103031,25,score 25 below auto-close threshold 70
+ALT-7010,CUS-1021,Cash loads near reporting threshold,12/04/2025,TXN-100297;TXN-100302,56,score 56 below auto-close threshold 70
+ALT-7047,CUS-1056,P2P velocity,11/17/2025,TXN-101178;TXN-101185;TXN-101189,49,score 49 below auto-close threshold 70
+ALT-7094,CUS-1115,Volume above expected profile,02/03/2026,TXN-102123,53,score 53 below auto-close threshold 70
+ALT-7094,CUS-1115,Volume above expected profile,02/03/2026,TXN-102123,53,score 53 below auto-close threshold 70
+ALT-7067,CUS-1083,Cash loads near reporting threshold,08/17/2025,TXN-101616;TXN-101620,38,score 38 below auto-close threshold 70
+ALT-7121,CUS-1141,Counterparty name screening,09/20/2025,TXN-102593,55,score 55 below auto-close threshold 70
+ALT-7159,CUS-1182,High count of incoming transfers,03/04/2026,TXN-103599;TXN-103603;TXN-103612;TXN-103613,50,score 50 below auto-close threshold 70
+ALT-7164,CUS-1196,Frequent cash loads,02/20/2026,TXN-103886;TXN-103894;TXN-103900,43,score 43 below auto-close threshold 70
+ALT-7178,CUS-1216,Crypto-funded card loads,02/11/2026,TXN-104285;TXN-104292,55,score 55 below auto-close threshold 70
+ALT-7142,CUS-1164,Recurring transfers to foreign jurisdiction,12/06/2025,TXN-103139;TXN-103140,42,score 42 below auto-close threshold 70
+ALT-7114,CUS-1132,Counterparty name screening,12/03/2025,TXN-102496,69,score 69 below auto-close threshold 70
+ALT-7009,CUS-1013,Cash loads near reporting threshold,12/27/2025,TXN-100194;TXN-100199,60,score 60 below auto-close threshold 70

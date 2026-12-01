@@ -98,3 +98,16 @@ def test_investigator_loop_and_replay(tmp_path, monkeypatch):
     monkeypatch.setattr(agent, "RUNS", tmp_path)
     out = agent.claude_replay(c["input"]).output
     assert out["disposition"] == "escalate" and out["guard"]["citations_ok"]
+
+
+def test_subtotals_and_earlier_figures_pass_but_unsupported_totals_fail():
+    c = case("close", "Regular transfers")
+    s = Session(BANK, c["id"])
+    a = s.get_alert(c["id"])
+    s.get_transactions(a["customer_id"], *a["review_window"].values())
+    ids = [t["id"] for t in BANK.by_customer[a["customer_id"]] if t["id"] in s.seen][:4]
+    amts = [BANK.txns[i]["amount_usd"] for i in ids]
+    sub = round(amts[0] + amts[1], 2)
+    ok = [{"text": f"Two of them total ${sub:,.2f}.", "cites": ids}, {"text": f"That ${sub:,.2f} is ordinary.", "cites": [a["id"]]}]
+    assert check_citations(ok, s) == []
+    assert check_citations([{"text": f"They total ${sum(amts) + 77:,.2f}.", "cites": ids}], s)

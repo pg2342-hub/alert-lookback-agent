@@ -41,7 +41,7 @@ SUBMIT = {
 SYSTEM = f"""You are an AML investigator at a sponsor bank, working a look-back of transaction monitoring alerts that automated triage closed without review.
 Investigate the alert you are given with the tools, following the procedure below, then call submit_decision once.
 Ids in tool results (ALT-, CUS-, NOTE-, TXN-, CPY-, SDN-) are what you cite. Cite only ids a tool returned to you.
-Use exact dollar amounts from the records (the amount or the exact total of the transactions you cite in that sentence). Do not round.
+Use exact dollar amounts from the records. When a sentence states a total, cite in that same sentence exactly the transactions that make it up. Do not round.
 
 {SOP}"""
 

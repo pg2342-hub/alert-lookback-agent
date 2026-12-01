@@ -1,0 +1,3 @@
+# The one edit the SE makes after the first load: the vendor calls the posting date 'Value Dt'.
+transactions:
+  date: Value Dt

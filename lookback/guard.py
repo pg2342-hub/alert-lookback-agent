@@ -1,9 +1,10 @@
 """Code decides what the agent's decision is allowed to be.
 
 1. Citations: every sentence cites at least one record; every cited id exists and was returned by a
-   tool in this investigation; every dollar figure in a sentence equals a cited transaction's amount
-   or the total of the transactions cited in that sentence (within half a percent), or is the $10,000
-   reporting threshold or the customer's expected monthly volume.
+   tool in this investigation; every dollar figure in a sentence (within half a percent) is a cited
+   transaction's amount, a total of some of the transactions cited in that sentence, a figure an
+   earlier sentence already supported, a threshold from the procedure ($8,000, $9,999, $10,000), or
+   the cited customer's expected monthly volume (or three times it).
 2. Sanctions: if any party the customer dealt with in the window matches an SDN entry by name
    (score 0.95 or more) and by country, the alert is escalated whatever the agent said.
 A narrative that fails the citation check is never allowed to close an alert: it goes to an analyst.
@@ -18,6 +19,7 @@ from .bank import Bank, Session
 
 ESCALATE = {"structuring", "pass_through", "volume_mismatch", "sanctions_match", "funnel_account", "third_party_funding"}
 CLOSE = {"consistent_with_profile", "documented_source", "sanctions_false_positive"}
+THRESHOLDS = {8000.0, 9999.0, 10000.0}
 MONEY = re.compile(r"\$\s?([0-9][0-9,]*(?:\.[0-9]{1,2})?)")
 
 
@@ -25,28 +27,45 @@ def _amounts(text: str) -> list[float]:
     return [float(m.replace(",", "")) for m in MONEY.findall(text)]
 
 
+def _subset_sums(amounts: list[float]) -> set[float]:
+    if len(amounts) > 16:  # too many to enumerate; singles and the full total only
+        return set(amounts) | {round(sum(amounts), 2)}
+    sums = {0.0}
+    for a in amounts:
+        sums |= {round(x + a, 2) for x in sums}
+    return sums - {0.0}
+
+
 def check_citations(narrative: list[dict], session: Session) -> list[str]:
     bank = session.bank
     problems = []
     if not narrative:
         return ["empty narrative"]
+    established: set[float] = set()
     for i, s in enumerate(narrative, 1):
         cites = [c.strip() for c in s.get("cites", []) if c.strip()]
         if not cites:
             problems.append(f"sentence {i} cites nothing")
             continue
+        bad = False
         for c in cites:
             if not bank.exists(c):
                 problems.append(f"sentence {i} cites {c}, which does not exist")
+                bad = True
             elif c not in session.seen:
                 problems.append(f"sentence {i} cites {c}, which no tool returned")
+                bad = True
         cited_tx = [bank.txns[c]["amount_usd"] for c in cites if c in bank.txns]
-        allowed = set(cited_tx) | ({round(sum(cited_tx), 2)} if cited_tx else set()) | {10000.0}
+        allowed = _subset_sums(cited_tx) | established | THRESHOLDS
         for c in cites:
             if c in bank.customers:
-                allowed.add(float(bank.customers[c]["expected_monthly_volume_usd"]))
+                exp = float(bank.customers[c]["expected_monthly_volume_usd"])
+                allowed |= {exp, 3 * exp}
         for amt in _amounts(s.get("text", "")):
-            if not any(abs(amt - a) <= max(1.0, 0.005 * a) for a in allowed):
+            if any(abs(amt - a) <= max(1.0, 0.005 * a) for a in allowed):
+                if not bad:
+                    established.add(amt)
+            else:
                 problems.append(f"sentence {i} states ${amt:,.2f}, which no cited record supports")
     return problems
 

@@ -1,0 +1,1 @@
+Synthetic export in a monitoring vendor's layout, made by scripts/make_export.py from this repo's synthetic bank. Planted problems: duplicate alert row, unreadable date, 2 orphan transactions, a customer with no expected volume, and triggering transaction TXN-100302 left out of the export.
