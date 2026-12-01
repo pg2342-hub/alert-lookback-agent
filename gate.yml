@@ -1,0 +1,5 @@
+name: Alert look-back go-live gate
+max_critical_failures: 0
+rules:
+  - name: all alerts
+    min_pass: 37

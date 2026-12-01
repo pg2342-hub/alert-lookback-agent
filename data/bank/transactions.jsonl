@@ -1,0 +1,860 @@
+{"id": "TXN-100003", "customer_id": "CUS-1004", "date": "2025-08-11", "amount_usd": 1239.32, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5001", "memo": "PAYROLL"}
+{"id": "TXN-100005", "customer_id": "CUS-1004", "date": "2025-08-25", "amount_usd": 1214.98, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5001", "memo": "PAYROLL"}
+{"id": "TXN-100008", "customer_id": "CUS-1004", "date": "2025-09-08", "amount_usd": 1176.56, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5001", "memo": "PAYROLL"}
+{"id": "TXN-100017", "customer_id": "CUS-1004", "date": "2025-09-22", "amount_usd": 1243.24, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5001", "memo": "PAYROLL"}
+{"id": "TXN-100023", "customer_id": "CUS-1004", "date": "2025-10-06", "amount_usd": 1254.93, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5001", "memo": "PAYROLL"}
+{"id": "TXN-100030", "customer_id": "CUS-1004", "date": "2025-08-14", "amount_usd": 85.45, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "PHARMACY"}
+{"id": "TXN-100032", "customer_id": "CUS-1004", "date": "2025-08-22", "amount_usd": 130.39, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "TRANSIT"}
+{"id": "TXN-100040", "customer_id": "CUS-1004", "date": "2025-08-30", "amount_usd": 80.36, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "TRANSIT"}
+{"id": "TXN-100045", "customer_id": "CUS-1004", "date": "2025-09-07", "amount_usd": 21.36, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "PHARMACY"}
+{"id": "TXN-100052", "customer_id": "CUS-1004", "date": "2025-09-15", "amount_usd": 134.56, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-100058", "customer_id": "CUS-1004", "date": "2025-09-23", "amount_usd": 22.21, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "TRANSIT"}
+{"id": "TXN-100060", "customer_id": "CUS-1004", "date": "2025-10-01", "amount_usd": 39.7, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "RESTAURANT"}
+{"id": "TXN-100066", "customer_id": "CUS-1004", "date": "2025-10-09", "amount_usd": 37.02, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "RESTAURANT"}
+{"id": "TXN-100071", "customer_id": "CUS-1004", "date": "2025-08-26", "amount_usd": 9791.92, "direction": "in", "channel": "retail_cash_load", "counterparty_id": "CPY-5008", "memo": "CASH LOAD"}
+{"id": "TXN-100075", "customer_id": "CUS-1004", "date": "2025-08-28", "amount_usd": 9777.51, "direction": "in", "channel": "retail_cash_load", "counterparty_id": "CPY-5008", "memo": "CASH LOAD"}
+{"id": "TXN-100080", "customer_id": "CUS-1004", "date": "2025-08-28", "amount_usd": 9484.22, "direction": "in", "channel": "retail_cash_load", "counterparty_id": "CPY-5008", "memo": "CASH LOAD"}
+{"id": "TXN-100084", "customer_id": "CUS-1004", "date": "2025-09-01", "amount_usd": 9884.36, "direction": "in", "channel": "retail_cash_load", "counterparty_id": "CPY-5008", "memo": "CASH LOAD"}
+{"id": "TXN-100086", "customer_id": "CUS-1004", "date": "2025-09-04", "amount_usd": 37769.87, "direction": "out", "channel": "card_to_exchange", "counterparty_id": "CPY-5014", "memo": "CRYPTO PURCHASE"}
+{"id": "TXN-100095", "customer_id": "CUS-1013", "date": "2025-11-21", "amount_usd": 1169.36, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5022", "memo": "PAYROLL"}
+{"id": "TXN-100099", "customer_id": "CUS-1013", "date": "2025-12-05", "amount_usd": 1208.8, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5022", "memo": "PAYROLL"}
+{"id": "TXN-100107", "customer_id": "CUS-1013", "date": "2025-12-19", "amount_usd": 1253.71, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5022", "memo": "PAYROLL"}
+{"id": "TXN-100109", "customer_id": "CUS-1013", "date": "2026-01-02", "amount_usd": 1168.57, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5022", "memo": "PAYROLL"}
+{"id": "TXN-100113", "customer_id": "CUS-1013", "date": "2026-01-16", "amount_usd": 1161.24, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5022", "memo": "PAYROLL"}
+{"id": "TXN-100117", "customer_id": "CUS-1013", "date": "2025-11-24", "amount_usd": 77.43, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-100119", "customer_id": "CUS-1013", "date": "2025-11-28", "amount_usd": 70.31, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-100125", "customer_id": "CUS-1013", "date": "2025-12-02", "amount_usd": 124.13, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "PHARMACY"}
+{"id": "TXN-100133", "customer_id": "CUS-1013", "date": "2025-12-06", "amount_usd": 98.34, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "TRANSIT"}
+{"id": "TXN-100136", "customer_id": "CUS-1013", "date": "2025-12-10", "amount_usd": 59.01, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-100138", "customer_id": "CUS-1013", "date": "2025-12-14", "amount_usd": 46.93, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-100146", "customer_id": "CUS-1013", "date": "2025-12-18", "amount_usd": 52.86, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "TRANSIT"}
+{"id": "TXN-100155", "customer_id": "CUS-1013", "date": "2025-12-22", "amount_usd": 54.84, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "RESTAURANT"}
+{"id": "TXN-100164", "customer_id": "CUS-1013", "date": "2025-12-26", "amount_usd": 130.78, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "RESTAURANT"}
+{"id": "TXN-100171", "customer_id": "CUS-1013", "date": "2025-12-30", "amount_usd": 81.73, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-100175", "customer_id": "CUS-1013", "date": "2026-01-03", "amount_usd": 41.5, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-100179", "customer_id": "CUS-1013", "date": "2026-01-07", "amount_usd": 113.03, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "PHARMACY"}
+{"id": "TXN-100182", "customer_id": "CUS-1013", "date": "2026-01-11", "amount_usd": 128.1, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "PHARMACY"}
+{"id": "TXN-100186", "customer_id": "CUS-1013", "date": "2026-01-15", "amount_usd": 61.16, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-100191", "customer_id": "CUS-1013", "date": "2026-01-19", "amount_usd": 62.85, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-100194", "customer_id": "CUS-1013", "date": "2025-12-17", "amount_usd": 9318.7, "direction": "in", "channel": "retail_cash_load", "counterparty_id": "CPY-5023", "memo": "CASH LOAD"}
+{"id": "TXN-100199", "customer_id": "CUS-1013", "date": "2025-12-19", "amount_usd": 9756.78, "direction": "in", "channel": "retail_cash_load", "counterparty_id": "CPY-5023", "memo": "CASH LOAD"}
+{"id": "TXN-100201", "customer_id": "CUS-1013", "date": "2025-12-21", "amount_usd": 9055.31, "direction": "in", "channel": "retail_cash_load", "counterparty_id": "CPY-5023", "memo": "CASH LOAD"}
+{"id": "TXN-100203", "customer_id": "CUS-1013", "date": "2025-12-20", "amount_usd": 9653.68, "direction": "in", "channel": "retail_cash_load", "counterparty_id": "CPY-5023", "memo": "CASH LOAD"}
+{"id": "TXN-100209", "customer_id": "CUS-1013", "date": "2025-12-25", "amount_usd": 9488.13, "direction": "in", "channel": "retail_cash_load", "counterparty_id": "CPY-5023", "memo": "CASH LOAD"}
+{"id": "TXN-100217", "customer_id": "CUS-1013", "date": "2025-12-26", "amount_usd": 45854.42, "direction": "out", "channel": "card_to_exchange", "counterparty_id": "CPY-5028", "memo": "CRYPTO PURCHASE"}
+{"id": "TXN-100223", "customer_id": "CUS-1021", "date": "2025-11-11", "amount_usd": 1201.52, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5030", "memo": "PAYROLL"}
+{"id": "TXN-100228", "customer_id": "CUS-1021", "date": "2025-11-25", "amount_usd": 1198.51, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5030", "memo": "PAYROLL"}
+{"id": "TXN-100237", "customer_id": "CUS-1021", "date": "2025-12-09", "amount_usd": 1205.03, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5030", "memo": "PAYROLL"}
+{"id": "TXN-100246", "customer_id": "CUS-1021", "date": "2025-12-23", "amount_usd": 1162.29, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5030", "memo": "PAYROLL"}
+{"id": "TXN-100254", "customer_id": "CUS-1021", "date": "2026-01-06", "amount_usd": 1246.11, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5030", "memo": "PAYROLL"}
+{"id": "TXN-100258", "customer_id": "CUS-1021", "date": "2025-11-14", "amount_usd": 88.79, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "RESTAURANT"}
+{"id": "TXN-100261", "customer_id": "CUS-1021", "date": "2025-11-20", "amount_usd": 139.73, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "PHARMACY"}
+{"id": "TXN-100263", "customer_id": "CUS-1021", "date": "2025-11-26", "amount_usd": 131.31, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-100269", "customer_id": "CUS-1021", "date": "2025-12-02", "amount_usd": 30.03, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "TRANSIT"}
+{"id": "TXN-100277", "customer_id": "CUS-1021", "date": "2025-12-08", "amount_usd": 73.4, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "RESTAURANT"}
+{"id": "TXN-100281", "customer_id": "CUS-1021", "date": "2025-12-14", "amount_usd": 78.83, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "TRANSIT"}
+{"id": "TXN-100284", "customer_id": "CUS-1021", "date": "2025-12-20", "amount_usd": 128.88, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "PHARMACY"}
+{"id": "TXN-100290", "customer_id": "CUS-1021", "date": "2025-12-26", "amount_usd": 133.81, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "TRANSIT"}
+{"id": "TXN-100291", "customer_id": "CUS-1021", "date": "2026-01-01", "amount_usd": 62.27, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-100294", "customer_id": "CUS-1021", "date": "2026-01-07", "amount_usd": 62.73, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "TRANSIT"}
+{"id": "TXN-100297", "customer_id": "CUS-1021", "date": "2025-11-24", "amount_usd": 9727.19, "direction": "in", "channel": "retail_cash_load", "counterparty_id": "CPY-5034", "memo": "CASH LOAD"}
+{"id": "TXN-100302", "customer_id": "CUS-1021", "date": "2025-11-25", "amount_usd": 9191.83, "direction": "in", "channel": "retail_cash_load", "counterparty_id": "CPY-5034", "memo": "CASH LOAD"}
+{"id": "TXN-100304", "customer_id": "CUS-1021", "date": "2025-11-26", "amount_usd": 9360.61, "direction": "in", "channel": "retail_cash_load", "counterparty_id": "CPY-5034", "memo": "CASH LOAD"}
+{"id": "TXN-100309", "customer_id": "CUS-1021", "date": "2025-11-27", "amount_usd": 9542.47, "direction": "in", "channel": "retail_cash_load", "counterparty_id": "CPY-5034", "memo": "CASH LOAD"}
+{"id": "TXN-100317", "customer_id": "CUS-1021", "date": "2025-12-03", "amount_usd": 36687.44, "direction": "out", "channel": "card_to_exchange", "counterparty_id": "CPY-5037", "memo": "CRYPTO PURCHASE"}
+{"id": "TXN-100326", "customer_id": "CUS-1022", "date": "2025-11-05", "amount_usd": 726.73, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5041", "memo": "PAYROLL"}
+{"id": "TXN-100327", "customer_id": "CUS-1022", "date": "2025-11-19", "amount_usd": 713.91, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5041", "memo": "PAYROLL"}
+{"id": "TXN-100330", "customer_id": "CUS-1022", "date": "2025-12-03", "amount_usd": 683.42, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5041", "memo": "PAYROLL"}
+{"id": "TXN-100336", "customer_id": "CUS-1022", "date": "2025-12-17", "amount_usd": 718.14, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5041", "memo": "PAYROLL"}
+{"id": "TXN-100339", "customer_id": "CUS-1022", "date": "2025-12-31", "amount_usd": 683.66, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5041", "memo": "PAYROLL"}
+{"id": "TXN-100344", "customer_id": "CUS-1022", "date": "2025-11-08", "amount_usd": 128.97, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "TRANSIT"}
+{"id": "TXN-100348", "customer_id": "CUS-1022", "date": "2025-11-16", "amount_usd": 34.71, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-100357", "customer_id": "CUS-1022", "date": "2025-11-24", "amount_usd": 45.82, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-100362", "customer_id": "CUS-1022", "date": "2025-12-02", "amount_usd": 94.26, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "RESTAURANT"}
+{"id": "TXN-100370", "customer_id": "CUS-1022", "date": "2025-12-10", "amount_usd": 49.82, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-100376", "customer_id": "CUS-1022", "date": "2025-12-18", "amount_usd": 80.79, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "RESTAURANT"}
+{"id": "TXN-100383", "customer_id": "CUS-1022", "date": "2025-12-26", "amount_usd": 84.32, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "PHARMACY"}
+{"id": "TXN-100392", "customer_id": "CUS-1022", "date": "2026-01-03", "amount_usd": 72.57, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "RESTAURANT"}
+{"id": "TXN-100395", "customer_id": "CUS-1022", "date": "2025-11-29", "amount_usd": 5969.14, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5049", "memo": "TRANSFER"}
+{"id": "TXN-100401", "customer_id": "CUS-1022", "date": "2025-11-30", "amount_usd": 5861.84, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5052", "memo": "TRANSFER"}
+{"id": "TXN-100410", "customer_id": "CUS-1022", "date": "2025-12-01", "amount_usd": 5672.61, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5055", "memo": "TRANSFER"}
+{"id": "TXN-100418", "customer_id": "CUS-1022", "date": "2025-11-29", "amount_usd": 4203.28, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5062", "memo": "TRANSFER"}
+{"id": "TXN-100424", "customer_id": "CUS-1022", "date": "2025-11-30", "amount_usd": 6991.21, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5063", "memo": "TRANSFER"}
+{"id": "TXN-100426", "customer_id": "CUS-1022", "date": "2025-12-02", "amount_usd": 15783.94, "direction": "out", "channel": "international_wire", "counterparty_id": "CPY-5068", "memo": "INVOICE 2231"}
+{"id": "TXN-100435", "customer_id": "CUS-1022", "date": "2025-12-03", "amount_usd": 10905.27, "direction": "out", "channel": "international_wire", "counterparty_id": "CPY-5068", "memo": "INVOICE 2236"}
+{"id": "TXN-100438", "customer_id": "CUS-1025", "date": "2025-10-22", "amount_usd": 678.68, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5072", "memo": "PAYROLL"}
+{"id": "TXN-100442", "customer_id": "CUS-1025", "date": "2025-11-05", "amount_usd": 687.39, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5072", "memo": "PAYROLL"}
+{"id": "TXN-100443", "customer_id": "CUS-1025", "date": "2025-11-19", "amount_usd": 712.92, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5072", "memo": "PAYROLL"}
+{"id": "TXN-100451", "customer_id": "CUS-1025", "date": "2025-12-03", "amount_usd": 727.58, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5072", "memo": "PAYROLL"}
+{"id": "TXN-100452", "customer_id": "CUS-1025", "date": "2025-12-17", "amount_usd": 677.85, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5072", "memo": "PAYROLL"}
+{"id": "TXN-100460", "customer_id": "CUS-1025", "date": "2025-10-25", "amount_usd": 109.43, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "PHARMACY"}
+{"id": "TXN-100467", "customer_id": "CUS-1025", "date": "2025-10-30", "amount_usd": 132.71, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-100475", "customer_id": "CUS-1025", "date": "2025-11-04", "amount_usd": 50.35, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-100483", "customer_id": "CUS-1025", "date": "2025-11-09", "amount_usd": 124.37, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-100484", "customer_id": "CUS-1025", "date": "2025-11-14", "amount_usd": 94.98, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "PHARMACY"}
+{"id": "TXN-100490", "customer_id": "CUS-1025", "date": "2025-11-19", "amount_usd": 68.52, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-100497", "customer_id": "CUS-1025", "date": "2025-11-24", "amount_usd": 115.62, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-100506", "customer_id": "CUS-1025", "date": "2025-11-29", "amount_usd": 128.53, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-100514", "customer_id": "CUS-1025", "date": "2025-12-04", "amount_usd": 63.49, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "RESTAURANT"}
+{"id": "TXN-100523", "customer_id": "CUS-1025", "date": "2025-12-09", "amount_usd": 131.83, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-100532", "customer_id": "CUS-1025", "date": "2025-12-14", "amount_usd": 119.11, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-100534", "customer_id": "CUS-1025", "date": "2025-12-19", "amount_usd": 96.42, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "TRANSIT"}
+{"id": "TXN-100541", "customer_id": "CUS-1025", "date": "2025-11-11", "amount_usd": 4635.08, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5075", "memo": "TRANSFER"}
+{"id": "TXN-100546", "customer_id": "CUS-1025", "date": "2025-11-12", "amount_usd": 5794.36, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5084", "memo": "TRANSFER"}
+{"id": "TXN-100547", "customer_id": "CUS-1025", "date": "2025-11-13", "amount_usd": 6042.9, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5093", "memo": "TRANSFER"}
+{"id": "TXN-100554", "customer_id": "CUS-1025", "date": "2025-11-11", "amount_usd": 4393.91, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5097", "memo": "TRANSFER"}
+{"id": "TXN-100557", "customer_id": "CUS-1025", "date": "2025-11-12", "amount_usd": 6924.67, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5104", "memo": "TRANSFER"}
+{"id": "TXN-100561", "customer_id": "CUS-1025", "date": "2025-11-13", "amount_usd": 5564.4, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5108", "memo": "TRANSFER"}
+{"id": "TXN-100568", "customer_id": "CUS-1025", "date": "2025-11-14", "amount_usd": 18345.43, "direction": "out", "channel": "international_wire", "counterparty_id": "CPY-5110", "memo": "INVOICE 2231"}
+{"id": "TXN-100575", "customer_id": "CUS-1025", "date": "2025-11-15", "amount_usd": 12675.02, "direction": "out", "channel": "international_wire", "counterparty_id": "CPY-5110", "memo": "INVOICE 2236"}
+{"id": "TXN-100577", "customer_id": "CUS-1029", "date": "2025-07-07", "amount_usd": 692.23, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5113", "memo": "PAYROLL"}
+{"id": "TXN-100582", "customer_id": "CUS-1029", "date": "2025-07-21", "amount_usd": 679.86, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5113", "memo": "PAYROLL"}
+{"id": "TXN-100584", "customer_id": "CUS-1029", "date": "2025-08-04", "amount_usd": 697.8, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5113", "memo": "PAYROLL"}
+{"id": "TXN-100593", "customer_id": "CUS-1029", "date": "2025-08-18", "amount_usd": 698.26, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5113", "memo": "PAYROLL"}
+{"id": "TXN-100598", "customer_id": "CUS-1029", "date": "2025-09-01", "amount_usd": 690.83, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5113", "memo": "PAYROLL"}
+{"id": "TXN-100606", "customer_id": "CUS-1029", "date": "2025-07-10", "amount_usd": 105.73, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "TRANSIT"}
+{"id": "TXN-100614", "customer_id": "CUS-1029", "date": "2025-07-15", "amount_usd": 97.32, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-100619", "customer_id": "CUS-1029", "date": "2025-07-20", "amount_usd": 59.17, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "RESTAURANT"}
+{"id": "TXN-100621", "customer_id": "CUS-1029", "date": "2025-07-25", "amount_usd": 60.3, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "RESTAURANT"}
+{"id": "TXN-100625", "customer_id": "CUS-1029", "date": "2025-07-30", "amount_usd": 122.34, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-100627", "customer_id": "CUS-1029", "date": "2025-08-04", "amount_usd": 115.59, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "PHARMACY"}
+{"id": "TXN-100628", "customer_id": "CUS-1029", "date": "2025-08-09", "amount_usd": 133.12, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-100636", "customer_id": "CUS-1029", "date": "2025-08-14", "amount_usd": 40.27, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "TRANSIT"}
+{"id": "TXN-100639", "customer_id": "CUS-1029", "date": "2025-08-19", "amount_usd": 134.5, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "PHARMACY"}
+{"id": "TXN-100647", "customer_id": "CUS-1029", "date": "2025-08-24", "amount_usd": 63.85, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "RESTAURANT"}
+{"id": "TXN-100655", "customer_id": "CUS-1029", "date": "2025-08-29", "amount_usd": 80.51, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-100663", "customer_id": "CUS-1029", "date": "2025-09-03", "amount_usd": 62.17, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "RESTAURANT"}
+{"id": "TXN-100670", "customer_id": "CUS-1029", "date": "2025-07-29", "amount_usd": 3805.81, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5122", "memo": "TRANSFER"}
+{"id": "TXN-100672", "customer_id": "CUS-1029", "date": "2025-07-30", "amount_usd": 4734.34, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5130", "memo": "TRANSFER"}
+{"id": "TXN-100674", "customer_id": "CUS-1029", "date": "2025-07-31", "amount_usd": 5981.31, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5131", "memo": "TRANSFER"}
+{"id": "TXN-100683", "customer_id": "CUS-1029", "date": "2025-07-29", "amount_usd": 5157.82, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5139", "memo": "TRANSFER"}
+{"id": "TXN-100691", "customer_id": "CUS-1029", "date": "2025-07-30", "amount_usd": 5501.39, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5148", "memo": "TRANSFER"}
+{"id": "TXN-100697", "customer_id": "CUS-1029", "date": "2025-08-01", "amount_usd": 13849.37, "direction": "out", "channel": "international_wire", "counterparty_id": "CPY-5154", "memo": "INVOICE 2231"}
+{"id": "TXN-100704", "customer_id": "CUS-1029", "date": "2025-08-02", "amount_usd": 9568.65, "direction": "out", "channel": "international_wire", "counterparty_id": "CPY-5154", "memo": "INVOICE 2236"}
+{"id": "TXN-100705", "customer_id": "CUS-1033", "date": "2025-08-07", "amount_usd": 539.36, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5155", "memo": "WEEKLY PAYOUT"}
+{"id": "TXN-100712", "customer_id": "CUS-1033", "date": "2025-08-14", "amount_usd": 436.32, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5155", "memo": "WEEKLY PAYOUT"}
+{"id": "TXN-100714", "customer_id": "CUS-1033", "date": "2025-08-21", "amount_usd": 558.79, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5155", "memo": "WEEKLY PAYOUT"}
+{"id": "TXN-100720", "customer_id": "CUS-1033", "date": "2025-08-28", "amount_usd": 525.39, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5155", "memo": "WEEKLY PAYOUT"}
+{"id": "TXN-100721", "customer_id": "CUS-1033", "date": "2025-09-04", "amount_usd": 550.73, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5155", "memo": "WEEKLY PAYOUT"}
+{"id": "TXN-100725", "customer_id": "CUS-1033", "date": "2025-09-11", "amount_usd": 493.46, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5155", "memo": "WEEKLY PAYOUT"}
+{"id": "TXN-100727", "customer_id": "CUS-1033", "date": "2025-09-18", "amount_usd": 409.46, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5155", "memo": "WEEKLY PAYOUT"}
+{"id": "TXN-100732", "customer_id": "CUS-1033", "date": "2025-09-25", "amount_usd": 451.79, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5155", "memo": "WEEKLY PAYOUT"}
+{"id": "TXN-100740", "customer_id": "CUS-1033", "date": "2025-10-02", "amount_usd": 523.39, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5155", "memo": "WEEKLY PAYOUT"}
+{"id": "TXN-100746", "customer_id": "CUS-1033", "date": "2025-09-11", "amount_usd": 17594.59, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5159", "memo": "PAYMENT"}
+{"id": "TXN-100754", "customer_id": "CUS-1033", "date": "2025-09-14", "amount_usd": 14515.24, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5159", "memo": "PAYMENT"}
+{"id": "TXN-100755", "customer_id": "CUS-1033", "date": "2025-09-17", "amount_usd": 17916.76, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5159", "memo": "PAYMENT"}
+{"id": "TXN-100762", "customer_id": "CUS-1033", "date": "2025-09-19", "amount_usd": 45023.93, "direction": "out", "channel": "instant_transfer", "counterparty_id": "CPY-5166", "memo": ""}
+{"id": "TXN-100763", "customer_id": "CUS-1042", "date": "2025-08-12", "amount_usd": 425.63, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5173", "memo": "WEEKLY PAYOUT"}
+{"id": "TXN-100764", "customer_id": "CUS-1042", "date": "2025-08-19", "amount_usd": 396.76, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5173", "memo": "WEEKLY PAYOUT"}
+{"id": "TXN-100773", "customer_id": "CUS-1042", "date": "2025-08-26", "amount_usd": 472.43, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5173", "memo": "WEEKLY PAYOUT"}
+{"id": "TXN-100782", "customer_id": "CUS-1042", "date": "2025-09-02", "amount_usd": 397.22, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5173", "memo": "WEEKLY PAYOUT"}
+{"id": "TXN-100789", "customer_id": "CUS-1042", "date": "2025-09-09", "amount_usd": 484.06, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5173", "memo": "WEEKLY PAYOUT"}
+{"id": "TXN-100797", "customer_id": "CUS-1042", "date": "2025-09-16", "amount_usd": 499.48, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5173", "memo": "WEEKLY PAYOUT"}
+{"id": "TXN-100803", "customer_id": "CUS-1042", "date": "2025-09-23", "amount_usd": 516.02, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5173", "memo": "WEEKLY PAYOUT"}
+{"id": "TXN-100804", "customer_id": "CUS-1042", "date": "2025-09-30", "amount_usd": 503.54, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5173", "memo": "WEEKLY PAYOUT"}
+{"id": "TXN-100809", "customer_id": "CUS-1042", "date": "2025-10-07", "amount_usd": 507.62, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5173", "memo": "WEEKLY PAYOUT"}
+{"id": "TXN-100818", "customer_id": "CUS-1042", "date": "2025-09-06", "amount_usd": 15681.12, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5178", "memo": "PAYMENT"}
+{"id": "TXN-100822", "customer_id": "CUS-1042", "date": "2025-09-09", "amount_usd": 14581.2, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5178", "memo": "PAYMENT"}
+{"id": "TXN-100830", "customer_id": "CUS-1042", "date": "2025-09-12", "amount_usd": 16099.63, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5178", "memo": "PAYMENT"}
+{"id": "TXN-100839", "customer_id": "CUS-1042", "date": "2025-09-14", "amount_usd": 41725.75, "direction": "out", "channel": "instant_transfer", "counterparty_id": "CPY-5181", "memo": ""}
+{"id": "TXN-100842", "customer_id": "CUS-1046", "date": "2025-08-17", "amount_usd": 2587.79, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5182", "memo": "PAYROLL"}
+{"id": "TXN-100844", "customer_id": "CUS-1046", "date": "2025-08-31", "amount_usd": 2690.35, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5182", "memo": "PAYROLL"}
+{"id": "TXN-100852", "customer_id": "CUS-1046", "date": "2025-09-14", "amount_usd": 2631.4, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5182", "memo": "PAYROLL"}
+{"id": "TXN-100860", "customer_id": "CUS-1046", "date": "2025-09-28", "amount_usd": 2512.8, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5182", "memo": "PAYROLL"}
+{"id": "TXN-100861", "customer_id": "CUS-1046", "date": "2025-10-12", "amount_usd": 2500.38, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5182", "memo": "PAYROLL"}
+{"id": "TXN-100868", "customer_id": "CUS-1046", "date": "2025-08-20", "amount_usd": 135.03, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-100871", "customer_id": "CUS-1046", "date": "2025-08-24", "amount_usd": 134.37, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-100880", "customer_id": "CUS-1046", "date": "2025-08-28", "amount_usd": 121.93, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "RESTAURANT"}
+{"id": "TXN-100884", "customer_id": "CUS-1046", "date": "2025-09-01", "amount_usd": 41.23, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-100891", "customer_id": "CUS-1046", "date": "2025-09-05", "amount_usd": 21.94, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "TRANSIT"}
+{"id": "TXN-100898", "customer_id": "CUS-1046", "date": "2025-09-09", "amount_usd": 58.8, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-100899", "customer_id": "CUS-1046", "date": "2025-09-13", "amount_usd": 40.02, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-100900", "customer_id": "CUS-1046", "date": "2025-09-17", "amount_usd": 137.69, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-100906", "customer_id": "CUS-1046", "date": "2025-09-21", "amount_usd": 78.1, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "RESTAURANT"}
+{"id": "TXN-100910", "customer_id": "CUS-1046", "date": "2025-09-25", "amount_usd": 103.67, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-100916", "customer_id": "CUS-1046", "date": "2025-09-29", "amount_usd": 113.63, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "TRANSIT"}
+{"id": "TXN-100920", "customer_id": "CUS-1046", "date": "2025-10-03", "amount_usd": 67.44, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-100927", "customer_id": "CUS-1046", "date": "2025-10-07", "amount_usd": 121.86, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-100936", "customer_id": "CUS-1046", "date": "2025-10-11", "amount_usd": 75.79, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "RESTAURANT"}
+{"id": "TXN-100941", "customer_id": "CUS-1046", "date": "2025-10-15", "amount_usd": 132.94, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-100947", "customer_id": "CUS-1046", "date": "2025-09-13", "amount_usd": 4915.16, "direction": "out", "channel": "international_wire", "counterparty_id": "CPY-5187", "memo": "PO 4237"}
+{"id": "TXN-100955", "customer_id": "CUS-1046", "date": "2025-09-25", "amount_usd": 4333.42, "direction": "out", "channel": "international_wire", "counterparty_id": "CPY-5187", "memo": "PO 4859"}
+{"id": "TXN-100956", "customer_id": "CUS-1051", "date": "2025-07-13", "amount_usd": 2475.7, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5191", "memo": "PAYROLL"}
+{"id": "TXN-100959", "customer_id": "CUS-1051", "date": "2025-07-27", "amount_usd": 2678.34, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5191", "memo": "PAYROLL"}
+{"id": "TXN-100967", "customer_id": "CUS-1051", "date": "2025-08-10", "amount_usd": 2670.12, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5191", "memo": "PAYROLL"}
+{"id": "TXN-100975", "customer_id": "CUS-1051", "date": "2025-08-24", "amount_usd": 2579.44, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5191", "memo": "PAYROLL"}
+{"id": "TXN-100978", "customer_id": "CUS-1051", "date": "2025-09-07", "amount_usd": 2556.96, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5191", "memo": "PAYROLL"}
+{"id": "TXN-100986", "customer_id": "CUS-1051", "date": "2025-07-16", "amount_usd": 67.22, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "TRANSIT"}
+{"id": "TXN-100991", "customer_id": "CUS-1051", "date": "2025-07-21", "amount_usd": 21.77, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "PHARMACY"}
+{"id": "TXN-100999", "customer_id": "CUS-1051", "date": "2025-07-26", "amount_usd": 102.07, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "PHARMACY"}
+{"id": "TXN-101008", "customer_id": "CUS-1051", "date": "2025-07-31", "amount_usd": 44.29, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-101016", "customer_id": "CUS-1051", "date": "2025-08-05", "amount_usd": 87.5, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-101025", "customer_id": "CUS-1051", "date": "2025-08-10", "amount_usd": 50.86, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-101030", "customer_id": "CUS-1051", "date": "2025-08-15", "amount_usd": 77.56, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "RESTAURANT"}
+{"id": "TXN-101036", "customer_id": "CUS-1051", "date": "2025-08-20", "amount_usd": 91.27, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "PHARMACY"}
+{"id": "TXN-101038", "customer_id": "CUS-1051", "date": "2025-08-25", "amount_usd": 137.57, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "RESTAURANT"}
+{"id": "TXN-101042", "customer_id": "CUS-1051", "date": "2025-08-30", "amount_usd": 23.7, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "RESTAURANT"}
+{"id": "TXN-101043", "customer_id": "CUS-1051", "date": "2025-09-04", "amount_usd": 28.6, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-101052", "customer_id": "CUS-1051", "date": "2025-09-09", "amount_usd": 122.48, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-101061", "customer_id": "CUS-1051", "date": "2025-08-04", "amount_usd": 6811.68, "direction": "out", "channel": "international_wire", "counterparty_id": "CPY-5196", "memo": "PO 9041"}
+{"id": "TXN-101070", "customer_id": "CUS-1051", "date": "2025-08-16", "amount_usd": 2758.28, "direction": "out", "channel": "international_wire", "counterparty_id": "CPY-5196", "memo": "PO 2693"}
+{"id": "TXN-101073", "customer_id": "CUS-1054", "date": "2025-08-07", "amount_usd": 2480.9, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5205", "memo": "PAYROLL"}
+{"id": "TXN-101077", "customer_id": "CUS-1054", "date": "2025-08-21", "amount_usd": 2511.09, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5205", "memo": "PAYROLL"}
+{"id": "TXN-101082", "customer_id": "CUS-1054", "date": "2025-09-04", "amount_usd": 2725.19, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5205", "memo": "PAYROLL"}
+{"id": "TXN-101087", "customer_id": "CUS-1054", "date": "2025-09-18", "amount_usd": 2631.95, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5205", "memo": "PAYROLL"}
+{"id": "TXN-101088", "customer_id": "CUS-1054", "date": "2025-10-02", "amount_usd": 2523.6, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5205", "memo": "PAYROLL"}
+{"id": "TXN-101096", "customer_id": "CUS-1054", "date": "2025-08-10", "amount_usd": 120.74, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-101100", "customer_id": "CUS-1054", "date": "2025-08-14", "amount_usd": 95.33, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "RESTAURANT"}
+{"id": "TXN-101105", "customer_id": "CUS-1054", "date": "2025-08-18", "amount_usd": 120.05, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "PHARMACY"}
+{"id": "TXN-101109", "customer_id": "CUS-1054", "date": "2025-08-22", "amount_usd": 22.59, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "RESTAURANT"}
+{"id": "TXN-101118", "customer_id": "CUS-1054", "date": "2025-08-26", "amount_usd": 51.82, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "PHARMACY"}
+{"id": "TXN-101119", "customer_id": "CUS-1054", "date": "2025-08-30", "amount_usd": 24.78, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "TRANSIT"}
+{"id": "TXN-101121", "customer_id": "CUS-1054", "date": "2025-09-03", "amount_usd": 109.02, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-101125", "customer_id": "CUS-1054", "date": "2025-09-07", "amount_usd": 129.08, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "RESTAURANT"}
+{"id": "TXN-101126", "customer_id": "CUS-1054", "date": "2025-09-11", "amount_usd": 37.67, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "TRANSIT"}
+{"id": "TXN-101130", "customer_id": "CUS-1054", "date": "2025-09-15", "amount_usd": 110.47, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "RESTAURANT"}
+{"id": "TXN-101135", "customer_id": "CUS-1054", "date": "2025-09-19", "amount_usd": 127.53, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "RESTAURANT"}
+{"id": "TXN-101141", "customer_id": "CUS-1054", "date": "2025-09-23", "amount_usd": 116.83, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-101145", "customer_id": "CUS-1054", "date": "2025-09-27", "amount_usd": 78.08, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "RESTAURANT"}
+{"id": "TXN-101152", "customer_id": "CUS-1054", "date": "2025-10-01", "amount_usd": 107.66, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "RESTAURANT"}
+{"id": "TXN-101157", "customer_id": "CUS-1054", "date": "2025-10-05", "amount_usd": 81.78, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-101163", "customer_id": "CUS-1054", "date": "2025-08-22", "amount_usd": 7415.29, "direction": "out", "channel": "international_wire", "counterparty_id": "CPY-5209", "memo": "PO 7518"}
+{"id": "TXN-101172", "customer_id": "CUS-1054", "date": "2025-09-03", "amount_usd": 3045.4, "direction": "out", "channel": "international_wire", "counterparty_id": "CPY-5209", "memo": "PO 5460"}
+{"id": "TXN-101178", "customer_id": "CUS-1056", "date": "2025-11-03", "amount_usd": 518.4, "direction": "in", "channel": "p2p", "counterparty_id": "CPY-5213", "memo": "for you"}
+{"id": "TXN-101185", "customer_id": "CUS-1056", "date": "2025-11-04", "amount_usd": 737.3, "direction": "in", "channel": "p2p", "counterparty_id": "CPY-5220", "memo": "rent"}
+{"id": "TXN-101189", "customer_id": "CUS-1056", "date": "2025-11-07", "amount_usd": 427.34, "direction": "in", "channel": "p2p", "counterparty_id": "CPY-5225", "memo": "for you"}
+{"id": "TXN-101197", "customer_id": "CUS-1056", "date": "2025-11-04", "amount_usd": 527.35, "direction": "in", "channel": "p2p", "counterparty_id": "CPY-5227", "memo": "for you"}
+{"id": "TXN-101198", "customer_id": "CUS-1056", "date": "2025-11-06", "amount_usd": 323.61, "direction": "in", "channel": "p2p", "counterparty_id": "CPY-5228", "memo": "rent"}
+{"id": "TXN-101202", "customer_id": "CUS-1056", "date": "2025-11-13", "amount_usd": 892.52, "direction": "in", "channel": "p2p", "counterparty_id": "CPY-5231", "memo": ""}
+{"id": "TXN-101210", "customer_id": "CUS-1056", "date": "2025-11-01", "amount_usd": 648.24, "direction": "in", "channel": "p2p", "counterparty_id": "CPY-5233", "memo": "thx"}
+{"id": "TXN-101217", "customer_id": "CUS-1056", "date": "2025-11-04", "amount_usd": 325.5, "direction": "in", "channel": "p2p", "counterparty_id": "CPY-5234", "memo": "for you"}
+{"id": "TXN-101218", "customer_id": "CUS-1056", "date": "2025-11-10", "amount_usd": 852.87, "direction": "in", "channel": "p2p", "counterparty_id": "CPY-5238", "memo": "thx"}
+{"id": "TXN-101227", "customer_id": "CUS-1056", "date": "2025-11-02", "amount_usd": 735.19, "direction": "in", "channel": "p2p", "counterparty_id": "CPY-5245", "memo": "deposit"}
+{"id": "TXN-101228", "customer_id": "CUS-1056", "date": "2025-11-14", "amount_usd": 2994.16, "direction": "out", "channel": "card_to_exchange", "counterparty_id": "CPY-5253", "memo": "CRYPTO PURCHASE"}
+{"id": "TXN-101229", "customer_id": "CUS-1056", "date": "2025-11-16", "amount_usd": 2694.74, "direction": "out", "channel": "card_to_exchange", "counterparty_id": "CPY-5253", "memo": "CRYPTO PURCHASE"}
+{"id": "TXN-101234", "customer_id": "CUS-1065", "date": "2025-09-03", "amount_usd": 304.3, "direction": "in", "channel": "p2p", "counterparty_id": "CPY-5255", "memo": "deposit"}
+{"id": "TXN-101240", "customer_id": "CUS-1065", "date": "2025-08-28", "amount_usd": 482.61, "direction": "in", "channel": "p2p", "counterparty_id": "CPY-5256", "memo": "rent"}
+{"id": "TXN-101243", "customer_id": "CUS-1065", "date": "2025-08-30", "amount_usd": 694.72, "direction": "in", "channel": "p2p", "counterparty_id": "CPY-5263", "memo": "deposit"}
+{"id": "TXN-101248", "customer_id": "CUS-1065", "date": "2025-09-04", "amount_usd": 547.84, "direction": "in", "channel": "p2p", "counterparty_id": "CPY-5271", "memo": "rent"}
+{"id": "TXN-101250", "customer_id": "CUS-1065", "date": "2025-08-29", "amount_usd": 363.95, "direction": "in", "channel": "p2p", "counterparty_id": "CPY-5274", "memo": "for you"}
+{"id": "TXN-101252", "customer_id": "CUS-1065", "date": "2025-08-30", "amount_usd": 639.85, "direction": "in", "channel": "p2p", "counterparty_id": "CPY-5277", "memo": "for you"}
+{"id": "TXN-101259", "customer_id": "CUS-1065", "date": "2025-09-05", "amount_usd": 608.83, "direction": "in", "channel": "p2p", "counterparty_id": "CPY-5278", "memo": "deposit"}
+{"id": "TXN-101265", "customer_id": "CUS-1065", "date": "2025-08-29", "amount_usd": 679.33, "direction": "in", "channel": "p2p", "counterparty_id": "CPY-5279", "memo": "rent"}
+{"id": "TXN-101274", "customer_id": "CUS-1065", "date": "2025-08-27", "amount_usd": 314.0, "direction": "in", "channel": "p2p", "counterparty_id": "CPY-5281", "memo": "thx"}
+{"id": "TXN-101281", "customer_id": "CUS-1065", "date": "2025-08-28", "amount_usd": 626.61, "direction": "in", "channel": "p2p", "counterparty_id": "CPY-5284", "memo": "deposit"}
+{"id": "TXN-101284", "customer_id": "CUS-1065", "date": "2025-09-08", "amount_usd": 321.82, "direction": "in", "channel": "p2p", "counterparty_id": "CPY-5293", "memo": "for you"}
+{"id": "TXN-101285", "customer_id": "CUS-1065", "date": "2025-08-29", "amount_usd": 791.95, "direction": "in", "channel": "p2p", "counterparty_id": "CPY-5297", "memo": "rent"}
+{"id": "TXN-101290", "customer_id": "CUS-1065", "date": "2025-09-09", "amount_usd": 3187.91, "direction": "out", "channel": "card_to_exchange", "counterparty_id": "CPY-5300", "memo": "CRYPTO PURCHASE"}
+{"id": "TXN-101299", "customer_id": "CUS-1065", "date": "2025-09-11", "amount_usd": 2869.11, "direction": "out", "channel": "card_to_exchange", "counterparty_id": "CPY-5300", "memo": "CRYPTO PURCHASE"}
+{"id": "TXN-101307", "customer_id": "CUS-1067", "date": "2025-08-06", "amount_usd": 1085.37, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5307", "memo": "PAYROLL"}
+{"id": "TXN-101308", "customer_id": "CUS-1067", "date": "2025-08-20", "amount_usd": 1101.92, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5307", "memo": "PAYROLL"}
+{"id": "TXN-101314", "customer_id": "CUS-1067", "date": "2025-09-03", "amount_usd": 1078.05, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5307", "memo": "PAYROLL"}
+{"id": "TXN-101316", "customer_id": "CUS-1067", "date": "2025-09-17", "amount_usd": 1044.18, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5307", "memo": "PAYROLL"}
+{"id": "TXN-101325", "customer_id": "CUS-1067", "date": "2025-10-01", "amount_usd": 1093.63, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5307", "memo": "PAYROLL"}
+{"id": "TXN-101329", "customer_id": "CUS-1067", "date": "2025-08-09", "amount_usd": 27.2, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "PHARMACY"}
+{"id": "TXN-101334", "customer_id": "CUS-1067", "date": "2025-08-14", "amount_usd": 84.55, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-101343", "customer_id": "CUS-1067", "date": "2025-08-19", "amount_usd": 30.1, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "PHARMACY"}
+{"id": "TXN-101349", "customer_id": "CUS-1067", "date": "2025-08-24", "amount_usd": 124.0, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-101350", "customer_id": "CUS-1067", "date": "2025-08-29", "amount_usd": 107.98, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-101351", "customer_id": "CUS-1067", "date": "2025-09-03", "amount_usd": 96.45, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "TRANSIT"}
+{"id": "TXN-101357", "customer_id": "CUS-1067", "date": "2025-09-08", "amount_usd": 130.83, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "RESTAURANT"}
+{"id": "TXN-101363", "customer_id": "CUS-1067", "date": "2025-09-13", "amount_usd": 26.73, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "TRANSIT"}
+{"id": "TXN-101364", "customer_id": "CUS-1067", "date": "2025-09-18", "amount_usd": 51.09, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "PHARMACY"}
+{"id": "TXN-101366", "customer_id": "CUS-1067", "date": "2025-09-23", "amount_usd": 41.14, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-101368", "customer_id": "CUS-1067", "date": "2025-09-28", "amount_usd": 32.42, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "TRANSIT"}
+{"id": "TXN-101373", "customer_id": "CUS-1067", "date": "2025-10-03", "amount_usd": 51.66, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-101376", "customer_id": "CUS-1067", "date": "2025-08-30", "amount_usd": 2293.41, "direction": "in", "channel": "card_load_debit", "counterparty_id": "CPY-5313", "memo": "CARD LOAD"}
+{"id": "TXN-101381", "customer_id": "CUS-1067", "date": "2025-08-31", "amount_usd": 2237.23, "direction": "in", "channel": "card_load_debit", "counterparty_id": "CPY-5318", "memo": "CARD LOAD"}
+{"id": "TXN-101382", "customer_id": "CUS-1067", "date": "2025-09-01", "amount_usd": 1891.46, "direction": "in", "channel": "card_load_debit", "counterparty_id": "CPY-5320", "memo": "CARD LOAD"}
+{"id": "TXN-101391", "customer_id": "CUS-1067", "date": "2025-09-02", "amount_usd": 2013.26, "direction": "in", "channel": "card_load_debit", "counterparty_id": "CPY-5313", "memo": "CARD LOAD"}
+{"id": "TXN-101400", "customer_id": "CUS-1067", "date": "2025-09-03", "amount_usd": 2288.7, "direction": "in", "channel": "card_load_debit", "counterparty_id": "CPY-5318", "memo": "CARD LOAD"}
+{"id": "TXN-101407", "customer_id": "CUS-1067", "date": "2025-09-05", "amount_usd": 10295.1, "direction": "out", "channel": "card_to_exchange", "counterparty_id": "CPY-5323", "memo": "CRYPTO"}
+{"id": "TXN-101414", "customer_id": "CUS-1074", "date": "2025-08-21", "amount_usd": 1001.96, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5331", "memo": "PAYROLL"}
+{"id": "TXN-101418", "customer_id": "CUS-1074", "date": "2025-09-04", "amount_usd": 1070.71, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5331", "memo": "PAYROLL"}
+{"id": "TXN-101426", "customer_id": "CUS-1074", "date": "2025-09-18", "amount_usd": 1027.49, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5331", "memo": "PAYROLL"}
+{"id": "TXN-101431", "customer_id": "CUS-1074", "date": "2025-10-02", "amount_usd": 1003.08, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5331", "memo": "PAYROLL"}
+{"id": "TXN-101434", "customer_id": "CUS-1074", "date": "2025-10-16", "amount_usd": 1016.3, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5331", "memo": "PAYROLL"}
+{"id": "TXN-101435", "customer_id": "CUS-1074", "date": "2025-08-24", "amount_usd": 87.63, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "TRANSIT"}
+{"id": "TXN-101444", "customer_id": "CUS-1074", "date": "2025-09-01", "amount_usd": 131.73, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-101447", "customer_id": "CUS-1074", "date": "2025-09-09", "amount_usd": 99.63, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-101453", "customer_id": "CUS-1074", "date": "2025-09-17", "amount_usd": 69.66, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "RESTAURANT"}
+{"id": "TXN-101456", "customer_id": "CUS-1074", "date": "2025-09-25", "amount_usd": 133.03, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-101464", "customer_id": "CUS-1074", "date": "2025-10-03", "amount_usd": 20.66, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-101466", "customer_id": "CUS-1074", "date": "2025-10-11", "amount_usd": 93.56, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "TRANSIT"}
+{"id": "TXN-101474", "customer_id": "CUS-1074", "date": "2025-10-19", "amount_usd": 82.94, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-101475", "customer_id": "CUS-1074", "date": "2025-09-17", "amount_usd": 2566.75, "direction": "in", "channel": "card_load_debit", "counterparty_id": "CPY-5336", "memo": "CARD LOAD"}
+{"id": "TXN-101484", "customer_id": "CUS-1074", "date": "2025-09-18", "amount_usd": 2320.03, "direction": "in", "channel": "card_load_debit", "counterparty_id": "CPY-5339", "memo": "CARD LOAD"}
+{"id": "TXN-101487", "customer_id": "CUS-1074", "date": "2025-09-19", "amount_usd": 2409.92, "direction": "in", "channel": "card_load_debit", "counterparty_id": "CPY-5348", "memo": "CARD LOAD"}
+{"id": "TXN-101492", "customer_id": "CUS-1074", "date": "2025-09-20", "amount_usd": 2399.33, "direction": "in", "channel": "card_load_debit", "counterparty_id": "CPY-5336", "memo": "CARD LOAD"}
+{"id": "TXN-101495", "customer_id": "CUS-1074", "date": "2025-09-21", "amount_usd": 1859.47, "direction": "in", "channel": "card_load_debit", "counterparty_id": "CPY-5339", "memo": "CARD LOAD"}
+{"id": "TXN-101497", "customer_id": "CUS-1074", "date": "2025-09-23", "amount_usd": 11093.28, "direction": "out", "channel": "card_to_exchange", "counterparty_id": "CPY-5355", "memo": "CRYPTO"}
+{"id": "TXN-101506", "customer_id": "CUS-1083", "date": "2025-07-26", "amount_usd": 1148.08, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5364", "memo": "PAYROLL"}
+{"id": "TXN-101507", "customer_id": "CUS-1083", "date": "2025-08-09", "amount_usd": 1128.89, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5364", "memo": "PAYROLL"}
+{"id": "TXN-101512", "customer_id": "CUS-1083", "date": "2025-08-23", "amount_usd": 1073.47, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5364", "memo": "PAYROLL"}
+{"id": "TXN-101516", "customer_id": "CUS-1083", "date": "2025-09-06", "amount_usd": 1086.93, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5364", "memo": "PAYROLL"}
+{"id": "TXN-101521", "customer_id": "CUS-1083", "date": "2025-09-20", "amount_usd": 1131.8, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5364", "memo": "PAYROLL"}
+{"id": "TXN-101530", "customer_id": "CUS-1083", "date": "2025-07-29", "amount_usd": 60.92, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "RESTAURANT"}
+{"id": "TXN-101537", "customer_id": "CUS-1083", "date": "2025-08-02", "amount_usd": 45.13, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "TRANSIT"}
+{"id": "TXN-101543", "customer_id": "CUS-1083", "date": "2025-08-06", "amount_usd": 123.85, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-101548", "customer_id": "CUS-1083", "date": "2025-08-10", "amount_usd": 132.45, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "PHARMACY"}
+{"id": "TXN-101553", "customer_id": "CUS-1083", "date": "2025-08-14", "amount_usd": 110.05, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "PHARMACY"}
+{"id": "TXN-101556", "customer_id": "CUS-1083", "date": "2025-08-18", "amount_usd": 95.97, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "TRANSIT"}
+{"id": "TXN-101558", "customer_id": "CUS-1083", "date": "2025-08-22", "amount_usd": 97.08, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-101563", "customer_id": "CUS-1083", "date": "2025-08-26", "amount_usd": 70.69, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-101570", "customer_id": "CUS-1083", "date": "2025-08-30", "amount_usd": 87.71, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "TRANSIT"}
+{"id": "TXN-101578", "customer_id": "CUS-1083", "date": "2025-09-03", "amount_usd": 86.32, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "RESTAURANT"}
+{"id": "TXN-101584", "customer_id": "CUS-1083", "date": "2025-09-07", "amount_usd": 64.4, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "TRANSIT"}
+{"id": "TXN-101593", "customer_id": "CUS-1083", "date": "2025-09-11", "amount_usd": 55.32, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-101600", "customer_id": "CUS-1083", "date": "2025-09-15", "amount_usd": 72.79, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-101602", "customer_id": "CUS-1083", "date": "2025-09-19", "amount_usd": 128.77, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "PHARMACY"}
+{"id": "TXN-101610", "customer_id": "CUS-1083", "date": "2025-09-23", "amount_usd": 129.28, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-101616", "customer_id": "CUS-1083", "date": "2025-08-13", "amount_usd": 9400, "direction": "in", "channel": "retail_cash_load", "counterparty_id": "CPY-5372", "memo": "CASH LOAD"}
+{"id": "TXN-101620", "customer_id": "CUS-1083", "date": "2025-08-15", "amount_usd": 9650, "direction": "in", "channel": "retail_cash_load", "counterparty_id": "CPY-5372", "memo": "CASH LOAD"}
+{"id": "TXN-101625", "customer_id": "CUS-1092", "date": "2025-08-14", "amount_usd": 9300, "direction": "in", "channel": "retail_cash_load", "counterparty_id": "CPY-5372", "memo": "CASH LOAD"}
+{"id": "TXN-101634", "customer_id": "CUS-1092", "date": "2025-08-16", "amount_usd": 9800, "direction": "in", "channel": "retail_cash_load", "counterparty_id": "CPY-5372", "memo": "CASH LOAD"}
+{"id": "TXN-101635", "customer_id": "CUS-1099", "date": "2025-09-21", "amount_usd": 3338.7, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5379", "memo": "PAYROLL"}
+{"id": "TXN-101641", "customer_id": "CUS-1099", "date": "2025-10-05", "amount_usd": 3318.16, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5379", "memo": "PAYROLL"}
+{"id": "TXN-101647", "customer_id": "CUS-1099", "date": "2025-10-19", "amount_usd": 3378.58, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5379", "memo": "PAYROLL"}
+{"id": "TXN-101654", "customer_id": "CUS-1099", "date": "2025-11-02", "amount_usd": 3523.38, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5379", "memo": "PAYROLL"}
+{"id": "TXN-101663", "customer_id": "CUS-1099", "date": "2025-11-16", "amount_usd": 3549.61, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5379", "memo": "PAYROLL"}
+{"id": "TXN-101670", "customer_id": "CUS-1099", "date": "2025-09-24", "amount_usd": 130.86, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "RESTAURANT"}
+{"id": "TXN-101675", "customer_id": "CUS-1099", "date": "2025-10-02", "amount_usd": 80.44, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-101682", "customer_id": "CUS-1099", "date": "2025-10-10", "amount_usd": 87.24, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-101684", "customer_id": "CUS-1099", "date": "2025-10-18", "amount_usd": 52.27, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-101685", "customer_id": "CUS-1099", "date": "2025-10-26", "amount_usd": 135.56, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "RESTAURANT"}
+{"id": "TXN-101689", "customer_id": "CUS-1099", "date": "2025-11-03", "amount_usd": 84.37, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "RESTAURANT"}
+{"id": "TXN-101698", "customer_id": "CUS-1099", "date": "2025-11-11", "amount_usd": 86.35, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-101700", "customer_id": "CUS-1099", "date": "2025-11-19", "amount_usd": 101.1, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-101702", "customer_id": "CUS-1099", "date": "2025-10-06", "amount_usd": 1000, "direction": "out", "channel": "ach", "counterparty_id": "CPY-5384", "memo": "TO SAVINGS"}
+{"id": "TXN-101710", "customer_id": "CUS-1099", "date": "2025-10-20", "amount_usd": 2000, "direction": "out", "channel": "ach", "counterparty_id": "CPY-5384", "memo": "TO SAVINGS"}
+{"id": "TXN-101718", "customer_id": "CUS-1099", "date": "2025-11-03", "amount_usd": 1500, "direction": "out", "channel": "ach", "counterparty_id": "CPY-5384", "memo": "TO SAVINGS"}
+{"id": "TXN-101725", "customer_id": "CUS-1107", "date": "2025-07-22", "amount_usd": 3520.09, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5393", "memo": "PAYROLL"}
+{"id": "TXN-101728", "customer_id": "CUS-1107", "date": "2025-08-05", "amount_usd": 3550.29, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5393", "memo": "PAYROLL"}
+{"id": "TXN-101734", "customer_id": "CUS-1107", "date": "2025-08-19", "amount_usd": 3402.87, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5393", "memo": "PAYROLL"}
+{"id": "TXN-101735", "customer_id": "CUS-1107", "date": "2025-09-02", "amount_usd": 3521.96, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5393", "memo": "PAYROLL"}
+{"id": "TXN-101744", "customer_id": "CUS-1107", "date": "2025-09-16", "amount_usd": 3282.3, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5393", "memo": "PAYROLL"}
+{"id": "TXN-101752", "customer_id": "CUS-1107", "date": "2025-07-25", "amount_usd": 58.95, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "RESTAURANT"}
+{"id": "TXN-101756", "customer_id": "CUS-1107", "date": "2025-07-29", "amount_usd": 19.43, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-101759", "customer_id": "CUS-1107", "date": "2025-08-02", "amount_usd": 86.17, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "RESTAURANT"}
+{"id": "TXN-101763", "customer_id": "CUS-1107", "date": "2025-08-06", "amount_usd": 50.18, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "RESTAURANT"}
+{"id": "TXN-101767", "customer_id": "CUS-1107", "date": "2025-08-10", "amount_usd": 56.58, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "RESTAURANT"}
+{"id": "TXN-101768", "customer_id": "CUS-1107", "date": "2025-08-14", "amount_usd": 52.55, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-101771", "customer_id": "CUS-1107", "date": "2025-08-18", "amount_usd": 99.48, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-101780", "customer_id": "CUS-1107", "date": "2025-08-22", "amount_usd": 46.95, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "PHARMACY"}
+{"id": "TXN-101787", "customer_id": "CUS-1107", "date": "2025-08-26", "amount_usd": 29.92, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "TRANSIT"}
+{"id": "TXN-101790", "customer_id": "CUS-1107", "date": "2025-08-30", "amount_usd": 70.56, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-101791", "customer_id": "CUS-1107", "date": "2025-09-03", "amount_usd": 118.72, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "RESTAURANT"}
+{"id": "TXN-101799", "customer_id": "CUS-1107", "date": "2025-09-07", "amount_usd": 18.07, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-101803", "customer_id": "CUS-1107", "date": "2025-09-11", "amount_usd": 128.16, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "RESTAURANT"}
+{"id": "TXN-101810", "customer_id": "CUS-1107", "date": "2025-09-15", "amount_usd": 108.1, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "PHARMACY"}
+{"id": "TXN-101811", "customer_id": "CUS-1107", "date": "2025-09-19", "amount_usd": 88.2, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "PHARMACY"}
+{"id": "TXN-101820", "customer_id": "CUS-1107", "date": "2025-08-06", "amount_usd": 1000, "direction": "out", "channel": "ach", "counterparty_id": "CPY-5397", "memo": "TO SAVINGS"}
+{"id": "TXN-101825", "customer_id": "CUS-1107", "date": "2025-08-20", "amount_usd": 2000, "direction": "out", "channel": "ach", "counterparty_id": "CPY-5397", "memo": "TO SAVINGS"}
+{"id": "TXN-101834", "customer_id": "CUS-1107", "date": "2025-09-03", "amount_usd": 2000, "direction": "out", "channel": "ach", "counterparty_id": "CPY-5397", "memo": "TO SAVINGS"}
+{"id": "TXN-101838", "customer_id": "CUS-1111", "date": "2025-09-21", "amount_usd": 3313.26, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5402", "memo": "PAYROLL"}
+{"id": "TXN-101839", "customer_id": "CUS-1111", "date": "2025-10-05", "amount_usd": 3345.15, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5402", "memo": "PAYROLL"}
+{"id": "TXN-101842", "customer_id": "CUS-1111", "date": "2025-10-19", "amount_usd": 3302.79, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5402", "memo": "PAYROLL"}
+{"id": "TXN-101843", "customer_id": "CUS-1111", "date": "2025-11-02", "amount_usd": 3557.69, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5402", "memo": "PAYROLL"}
+{"id": "TXN-101844", "customer_id": "CUS-1111", "date": "2025-11-16", "amount_usd": 3403.81, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5402", "memo": "PAYROLL"}
+{"id": "TXN-101848", "customer_id": "CUS-1111", "date": "2025-09-24", "amount_usd": 48.48, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "PHARMACY"}
+{"id": "TXN-101849", "customer_id": "CUS-1111", "date": "2025-09-29", "amount_usd": 74.98, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "RESTAURANT"}
+{"id": "TXN-101852", "customer_id": "CUS-1111", "date": "2025-10-04", "amount_usd": 55.8, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-101854", "customer_id": "CUS-1111", "date": "2025-10-09", "amount_usd": 127.81, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-101856", "customer_id": "CUS-1111", "date": "2025-10-14", "amount_usd": 129.79, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "PHARMACY"}
+{"id": "TXN-101860", "customer_id": "CUS-1111", "date": "2025-10-19", "amount_usd": 25.42, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "PHARMACY"}
+{"id": "TXN-101868", "customer_id": "CUS-1111", "date": "2025-10-24", "amount_usd": 65.42, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-101874", "customer_id": "CUS-1111", "date": "2025-10-29", "amount_usd": 133.77, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-101881", "customer_id": "CUS-1111", "date": "2025-11-03", "amount_usd": 81.51, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "PHARMACY"}
+{"id": "TXN-101890", "customer_id": "CUS-1111", "date": "2025-11-08", "amount_usd": 90.52, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-101895", "customer_id": "CUS-1111", "date": "2025-11-13", "amount_usd": 109.88, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-101903", "customer_id": "CUS-1111", "date": "2025-11-18", "amount_usd": 30.61, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "PHARMACY"}
+{"id": "TXN-101910", "customer_id": "CUS-1111", "date": "2025-10-06", "amount_usd": 2000, "direction": "out", "channel": "ach", "counterparty_id": "CPY-5405", "memo": "TO SAVINGS"}
+{"id": "TXN-101913", "customer_id": "CUS-1111", "date": "2025-10-20", "amount_usd": 1500, "direction": "out", "channel": "ach", "counterparty_id": "CPY-5405", "memo": "TO SAVINGS"}
+{"id": "TXN-101918", "customer_id": "CUS-1111", "date": "2025-11-03", "amount_usd": 1500, "direction": "out", "channel": "ach", "counterparty_id": "CPY-5405", "memo": "TO SAVINGS"}
+{"id": "TXN-101927", "customer_id": "CUS-1113", "date": "2025-09-09", "amount_usd": 3382.29, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5408", "memo": "PAYROLL"}
+{"id": "TXN-101933", "customer_id": "CUS-1113", "date": "2025-09-23", "amount_usd": 3387.97, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5408", "memo": "PAYROLL"}
+{"id": "TXN-101934", "customer_id": "CUS-1113", "date": "2025-10-07", "amount_usd": 3555.7, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5408", "memo": "PAYROLL"}
+{"id": "TXN-101936", "customer_id": "CUS-1113", "date": "2025-10-21", "amount_usd": 3407.38, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5408", "memo": "PAYROLL"}
+{"id": "TXN-101945", "customer_id": "CUS-1113", "date": "2025-11-04", "amount_usd": 3343.11, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5408", "memo": "PAYROLL"}
+{"id": "TXN-101952", "customer_id": "CUS-1113", "date": "2025-09-12", "amount_usd": 31.68, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "PHARMACY"}
+{"id": "TXN-101955", "customer_id": "CUS-1113", "date": "2025-09-17", "amount_usd": 116.32, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "RESTAURANT"}
+{"id": "TXN-101956", "customer_id": "CUS-1113", "date": "2025-09-22", "amount_usd": 90.73, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "RESTAURANT"}
+{"id": "TXN-101960", "customer_id": "CUS-1113", "date": "2025-09-27", "amount_usd": 41.18, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-101966", "customer_id": "CUS-1113", "date": "2025-10-02", "amount_usd": 128.66, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-101967", "customer_id": "CUS-1113", "date": "2025-10-07", "amount_usd": 37.38, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "TRANSIT"}
+{"id": "TXN-101973", "customer_id": "CUS-1113", "date": "2025-10-12", "amount_usd": 59.57, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-101982", "customer_id": "CUS-1113", "date": "2025-10-17", "amount_usd": 31.09, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-101988", "customer_id": "CUS-1113", "date": "2025-10-22", "amount_usd": 47.95, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "TRANSIT"}
+{"id": "TXN-101995", "customer_id": "CUS-1113", "date": "2025-10-27", "amount_usd": 80.94, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-101997", "customer_id": "CUS-1113", "date": "2025-11-01", "amount_usd": 79.03, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-102006", "customer_id": "CUS-1113", "date": "2025-11-06", "amount_usd": 112.21, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "TRANSIT"}
+{"id": "TXN-102015", "customer_id": "CUS-1113", "date": "2025-09-24", "amount_usd": 1000, "direction": "out", "channel": "ach", "counterparty_id": "CPY-5410", "memo": "TO SAVINGS"}
+{"id": "TXN-102020", "customer_id": "CUS-1113", "date": "2025-10-08", "amount_usd": 2000, "direction": "out", "channel": "ach", "counterparty_id": "CPY-5410", "memo": "TO SAVINGS"}
+{"id": "TXN-102022", "customer_id": "CUS-1113", "date": "2025-10-22", "amount_usd": 2000, "direction": "out", "channel": "ach", "counterparty_id": "CPY-5410", "memo": "TO SAVINGS"}
+{"id": "TXN-102027", "customer_id": "CUS-1115", "date": "2026-01-19", "amount_usd": 1912.69, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5411", "memo": "PAYROLL"}
+{"id": "TXN-102033", "customer_id": "CUS-1115", "date": "2026-02-02", "amount_usd": 1873.06, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5411", "memo": "PAYROLL"}
+{"id": "TXN-102040", "customer_id": "CUS-1115", "date": "2026-02-16", "amount_usd": 1999.1, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5411", "memo": "PAYROLL"}
+{"id": "TXN-102044", "customer_id": "CUS-1115", "date": "2026-03-02", "amount_usd": 2046.73, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5411", "memo": "PAYROLL"}
+{"id": "TXN-102047", "customer_id": "CUS-1115", "date": "2026-03-16", "amount_usd": 1953.26, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5411", "memo": "PAYROLL"}
+{"id": "TXN-102052", "customer_id": "CUS-1115", "date": "2026-01-22", "amount_usd": 52.37, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-102061", "customer_id": "CUS-1115", "date": "2026-01-26", "amount_usd": 114.56, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "TRANSIT"}
+{"id": "TXN-102069", "customer_id": "CUS-1115", "date": "2026-01-30", "amount_usd": 81.49, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-102072", "customer_id": "CUS-1115", "date": "2026-02-03", "amount_usd": 86.21, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-102074", "customer_id": "CUS-1115", "date": "2026-02-07", "amount_usd": 52.15, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-102081", "customer_id": "CUS-1115", "date": "2026-02-11", "amount_usd": 26.98, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "TRANSIT"}
+{"id": "TXN-102089", "customer_id": "CUS-1115", "date": "2026-02-15", "amount_usd": 139.86, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "TRANSIT"}
+{"id": "TXN-102092", "customer_id": "CUS-1115", "date": "2026-02-19", "amount_usd": 57.65, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "RESTAURANT"}
+{"id": "TXN-102097", "customer_id": "CUS-1115", "date": "2026-02-23", "amount_usd": 74.05, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-102102", "customer_id": "CUS-1115", "date": "2026-02-27", "amount_usd": 43.22, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-102104", "customer_id": "CUS-1115", "date": "2026-03-03", "amount_usd": 79.88, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-102110", "customer_id": "CUS-1115", "date": "2026-03-07", "amount_usd": 71.79, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "RESTAURANT"}
+{"id": "TXN-102113", "customer_id": "CUS-1115", "date": "2026-03-11", "amount_usd": 99.97, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "RESTAURANT"}
+{"id": "TXN-102116", "customer_id": "CUS-1115", "date": "2026-03-15", "amount_usd": 61.03, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-102122", "customer_id": "CUS-1115", "date": "2026-03-19", "amount_usd": 60.39, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-102123", "customer_id": "CUS-1115", "date": "2026-02-02", "amount_usd": 155964.01, "direction": "in", "channel": "wire", "counterparty_id": "CPY-5413", "memo": "TRANSFER FROM BROKERAGE"}
+{"id": "TXN-102131", "customer_id": "CUS-1115", "date": "2026-02-08", "amount_usd": 336.21, "direction": "out", "channel": "remittance", "counterparty_id": "CPY-5416", "memo": "FAMILY SUPPORT"}
+{"id": "TXN-102139", "customer_id": "CUS-1119", "date": "2025-10-09", "amount_usd": 1904.92, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5425", "memo": "PAYROLL"}
+{"id": "TXN-102147", "customer_id": "CUS-1119", "date": "2025-10-23", "amount_usd": 1919.79, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5425", "memo": "PAYROLL"}
+{"id": "TXN-102156", "customer_id": "CUS-1119", "date": "2025-11-06", "amount_usd": 1951.78, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5425", "memo": "PAYROLL"}
+{"id": "TXN-102157", "customer_id": "CUS-1119", "date": "2025-11-20", "amount_usd": 1876.21, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5425", "memo": "PAYROLL"}
+{"id": "TXN-102164", "customer_id": "CUS-1119", "date": "2025-12-04", "amount_usd": 1938.81, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5425", "memo": "PAYROLL"}
+{"id": "TXN-102167", "customer_id": "CUS-1119", "date": "2025-10-12", "amount_usd": 121.18, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-102173", "customer_id": "CUS-1119", "date": "2025-10-17", "amount_usd": 114.82, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-102179", "customer_id": "CUS-1119", "date": "2025-10-22", "amount_usd": 80.03, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "PHARMACY"}
+{"id": "TXN-102185", "customer_id": "CUS-1119", "date": "2025-10-27", "amount_usd": 124.39, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-102189", "customer_id": "CUS-1119", "date": "2025-11-01", "amount_usd": 58.35, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "TRANSIT"}
+{"id": "TXN-102190", "customer_id": "CUS-1119", "date": "2025-11-06", "amount_usd": 31.76, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-102195", "customer_id": "CUS-1119", "date": "2025-11-11", "amount_usd": 67.26, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "PHARMACY"}
+{"id": "TXN-102204", "customer_id": "CUS-1119", "date": "2025-11-16", "amount_usd": 93.31, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "RESTAURANT"}
+{"id": "TXN-102213", "customer_id": "CUS-1119", "date": "2025-11-21", "amount_usd": 103.0, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "RESTAURANT"}
+{"id": "TXN-102222", "customer_id": "CUS-1119", "date": "2025-11-26", "amount_usd": 139.33, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-102230", "customer_id": "CUS-1119", "date": "2025-12-01", "amount_usd": 124.56, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-102234", "customer_id": "CUS-1119", "date": "2025-12-06", "amount_usd": 33.07, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-102236", "customer_id": "CUS-1119", "date": "2025-10-23", "amount_usd": 158415.95, "direction": "in", "channel": "wire", "counterparty_id": "CPY-5433", "memo": "TRANSFER FROM BROKERAGE"}
+{"id": "TXN-102245", "customer_id": "CUS-1119", "date": "2025-10-29", "amount_usd": 528.22, "direction": "out", "channel": "remittance", "counterparty_id": "CPY-5441", "memo": "FAMILY SUPPORT"}
+{"id": "TXN-102252", "customer_id": "CUS-1126", "date": "2026-01-23", "amount_usd": 1983.12, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5443", "memo": "PAYROLL"}
+{"id": "TXN-102259", "customer_id": "CUS-1126", "date": "2026-02-06", "amount_usd": 2008.58, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5443", "memo": "PAYROLL"}
+{"id": "TXN-102267", "customer_id": "CUS-1126", "date": "2026-02-20", "amount_usd": 2008.83, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5443", "memo": "PAYROLL"}
+{"id": "TXN-102269", "customer_id": "CUS-1126", "date": "2026-03-06", "amount_usd": 1939.6, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5443", "memo": "PAYROLL"}
+{"id": "TXN-102270", "customer_id": "CUS-1126", "date": "2026-03-20", "amount_usd": 1872.92, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5443", "memo": "PAYROLL"}
+{"id": "TXN-102277", "customer_id": "CUS-1126", "date": "2026-01-26", "amount_usd": 139.69, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "PHARMACY"}
+{"id": "TXN-102278", "customer_id": "CUS-1126", "date": "2026-01-31", "amount_usd": 18.13, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "PHARMACY"}
+{"id": "TXN-102287", "customer_id": "CUS-1126", "date": "2026-02-05", "amount_usd": 92.88, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "PHARMACY"}
+{"id": "TXN-102295", "customer_id": "CUS-1126", "date": "2026-02-10", "amount_usd": 42.43, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-102302", "customer_id": "CUS-1126", "date": "2026-02-15", "amount_usd": 48.63, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-102309", "customer_id": "CUS-1126", "date": "2026-02-20", "amount_usd": 81.6, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-102318", "customer_id": "CUS-1126", "date": "2026-02-25", "amount_usd": 125.25, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "TRANSIT"}
+{"id": "TXN-102320", "customer_id": "CUS-1126", "date": "2026-03-02", "amount_usd": 139.29, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-102325", "customer_id": "CUS-1126", "date": "2026-03-07", "amount_usd": 117.04, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-102330", "customer_id": "CUS-1126", "date": "2026-03-12", "amount_usd": 35.61, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "RESTAURANT"}
+{"id": "TXN-102338", "customer_id": "CUS-1126", "date": "2026-03-17", "amount_usd": 83.87, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "PHARMACY"}
+{"id": "TXN-102344", "customer_id": "CUS-1126", "date": "2026-03-22", "amount_usd": 51.83, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "RESTAURANT"}
+{"id": "TXN-102346", "customer_id": "CUS-1126", "date": "2026-02-06", "amount_usd": 141034.91, "direction": "in", "channel": "wire", "counterparty_id": "CPY-5448", "memo": "TRANSFER FROM BROKERAGE"}
+{"id": "TXN-102352", "customer_id": "CUS-1126", "date": "2026-02-12", "amount_usd": 438.46, "direction": "out", "channel": "remittance", "counterparty_id": "CPY-5449", "memo": "FAMILY SUPPORT"}
+{"id": "TXN-102354", "customer_id": "CUS-1130", "date": "2025-08-17", "amount_usd": 4172.26, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5454", "memo": "PAYROLL"}
+{"id": "TXN-102357", "customer_id": "CUS-1130", "date": "2025-08-31", "amount_usd": 3897.28, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5454", "memo": "PAYROLL"}
+{"id": "TXN-102363", "customer_id": "CUS-1130", "date": "2025-09-14", "amount_usd": 4160.39, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5454", "memo": "PAYROLL"}
+{"id": "TXN-102368", "customer_id": "CUS-1130", "date": "2025-09-28", "amount_usd": 3909.43, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5454", "memo": "PAYROLL"}
+{"id": "TXN-102375", "customer_id": "CUS-1130", "date": "2025-10-12", "amount_usd": 3829.24, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5454", "memo": "PAYROLL"}
+{"id": "TXN-102379", "customer_id": "CUS-1130", "date": "2025-08-20", "amount_usd": 27.06, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "PHARMACY"}
+{"id": "TXN-102386", "customer_id": "CUS-1130", "date": "2025-08-27", "amount_usd": 19.35, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-102387", "customer_id": "CUS-1130", "date": "2025-09-03", "amount_usd": 70.63, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "TRANSIT"}
+{"id": "TXN-102390", "customer_id": "CUS-1130", "date": "2025-09-10", "amount_usd": 119.61, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-102398", "customer_id": "CUS-1130", "date": "2025-09-17", "amount_usd": 87.76, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "RESTAURANT"}
+{"id": "TXN-102407", "customer_id": "CUS-1130", "date": "2025-09-24", "amount_usd": 91.38, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "PHARMACY"}
+{"id": "TXN-102413", "customer_id": "CUS-1130", "date": "2025-10-01", "amount_usd": 135.26, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "TRANSIT"}
+{"id": "TXN-102416", "customer_id": "CUS-1130", "date": "2025-10-08", "amount_usd": 102.45, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "RESTAURANT"}
+{"id": "TXN-102420", "customer_id": "CUS-1130", "date": "2025-10-15", "amount_usd": 115.88, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "RESTAURANT"}
+{"id": "TXN-102422", "customer_id": "CUS-1130", "date": "2025-08-29", "amount_usd": 1143.82, "direction": "out", "channel": "ach", "counterparty_id": "CPY-5456", "memo": "INV 501"}
+{"id": "TXN-102426", "customer_id": "CUS-1130", "date": "2025-09-12", "amount_usd": 1975.75, "direction": "out", "channel": "ach", "counterparty_id": "CPY-5456", "memo": "INV 381"}
+{"id": "TXN-102429", "customer_id": "CUS-1130", "date": "2025-09-26", "amount_usd": 1764.63, "direction": "out", "channel": "ach", "counterparty_id": "CPY-5456", "memo": "INV 286"}
+{"id": "TXN-102432", "customer_id": "CUS-1132", "date": "2025-11-20", "amount_usd": 4141.05, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5460", "memo": "PAYROLL"}
+{"id": "TXN-102437", "customer_id": "CUS-1132", "date": "2025-12-04", "amount_usd": 3923.6, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5460", "memo": "PAYROLL"}
+{"id": "TXN-102444", "customer_id": "CUS-1132", "date": "2025-12-18", "amount_usd": 3985.47, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5460", "memo": "PAYROLL"}
+{"id": "TXN-102446", "customer_id": "CUS-1132", "date": "2026-01-01", "amount_usd": 4090.76, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5460", "memo": "PAYROLL"}
+{"id": "TXN-102452", "customer_id": "CUS-1132", "date": "2026-01-15", "amount_usd": 3976.84, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5460", "memo": "PAYROLL"}
+{"id": "TXN-102460", "customer_id": "CUS-1132", "date": "2025-11-23", "amount_usd": 115.54, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "RESTAURANT"}
+{"id": "TXN-102468", "customer_id": "CUS-1132", "date": "2025-12-01", "amount_usd": 70.68, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "RESTAURANT"}
+{"id": "TXN-102471", "customer_id": "CUS-1132", "date": "2025-12-09", "amount_usd": 52.16, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "PHARMACY"}
+{"id": "TXN-102475", "customer_id": "CUS-1132", "date": "2025-12-17", "amount_usd": 87.49, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "PHARMACY"}
+{"id": "TXN-102478", "customer_id": "CUS-1132", "date": "2025-12-25", "amount_usd": 89.4, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-102485", "customer_id": "CUS-1132", "date": "2026-01-02", "amount_usd": 54.94, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "PHARMACY"}
+{"id": "TXN-102490", "customer_id": "CUS-1132", "date": "2026-01-10", "amount_usd": 108.66, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-102495", "customer_id": "CUS-1132", "date": "2026-01-18", "amount_usd": 95.37, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-102496", "customer_id": "CUS-1132", "date": "2025-12-02", "amount_usd": 1405.3, "direction": "out", "channel": "ach", "counterparty_id": "CPY-5465", "memo": "INV 838"}
+{"id": "TXN-102500", "customer_id": "CUS-1132", "date": "2025-12-16", "amount_usd": 2562.72, "direction": "out", "channel": "ach", "counterparty_id": "CPY-5465", "memo": "INV 370"}
+{"id": "TXN-102504", "customer_id": "CUS-1132", "date": "2025-12-30", "amount_usd": 2199.56, "direction": "out", "channel": "ach", "counterparty_id": "CPY-5465", "memo": "INV 119"}
+{"id": "TXN-102512", "customer_id": "CUS-1141", "date": "2025-09-07", "amount_usd": 4055.84, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5469", "memo": "PAYROLL"}
+{"id": "TXN-102520", "customer_id": "CUS-1141", "date": "2025-09-21", "amount_usd": 4141.57, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5469", "memo": "PAYROLL"}
+{"id": "TXN-102525", "customer_id": "CUS-1141", "date": "2025-10-05", "amount_usd": 4113.67, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5469", "memo": "PAYROLL"}
+{"id": "TXN-102534", "customer_id": "CUS-1141", "date": "2025-10-19", "amount_usd": 3928.65, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5469", "memo": "PAYROLL"}
+{"id": "TXN-102538", "customer_id": "CUS-1141", "date": "2025-11-02", "amount_usd": 3987.47, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5469", "memo": "PAYROLL"}
+{"id": "TXN-102547", "customer_id": "CUS-1141", "date": "2025-09-10", "amount_usd": 80.37, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "PHARMACY"}
+{"id": "TXN-102555", "customer_id": "CUS-1141", "date": "2025-09-16", "amount_usd": 33.36, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "TRANSIT"}
+{"id": "TXN-102559", "customer_id": "CUS-1141", "date": "2025-09-22", "amount_usd": 40.59, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-102560", "customer_id": "CUS-1141", "date": "2025-09-28", "amount_usd": 25.78, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-102568", "customer_id": "CUS-1141", "date": "2025-10-04", "amount_usd": 120.18, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "RESTAURANT"}
+{"id": "TXN-102569", "customer_id": "CUS-1141", "date": "2025-10-10", "amount_usd": 108.47, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-102571", "customer_id": "CUS-1141", "date": "2025-10-16", "amount_usd": 102.28, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-102579", "customer_id": "CUS-1141", "date": "2025-10-22", "amount_usd": 131.46, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "RESTAURANT"}
+{"id": "TXN-102581", "customer_id": "CUS-1141", "date": "2025-10-28", "amount_usd": 27.81, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-102586", "customer_id": "CUS-1141", "date": "2025-11-03", "amount_usd": 44.9, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-102593", "customer_id": "CUS-1141", "date": "2025-09-19", "amount_usd": 2854.62, "direction": "out", "channel": "ach", "counterparty_id": "CPY-5471", "memo": "INV 180"}
+{"id": "TXN-102600", "customer_id": "CUS-1141", "date": "2025-10-03", "amount_usd": 2266.34, "direction": "out", "channel": "ach", "counterparty_id": "CPY-5471", "memo": "INV 448"}
+{"id": "TXN-102609", "customer_id": "CUS-1141", "date": "2025-10-17", "amount_usd": 902.39, "direction": "out", "channel": "ach", "counterparty_id": "CPY-5471", "memo": "INV 130"}
+{"id": "TXN-102613", "customer_id": "CUS-1142", "date": "2025-10-25", "amount_usd": 4089.07, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5478", "memo": "PAYROLL"}
+{"id": "TXN-102616", "customer_id": "CUS-1142", "date": "2025-11-08", "amount_usd": 3859.88, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5478", "memo": "PAYROLL"}
+{"id": "TXN-102624", "customer_id": "CUS-1142", "date": "2025-11-22", "amount_usd": 4063.36, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5478", "memo": "PAYROLL"}
+{"id": "TXN-102632", "customer_id": "CUS-1142", "date": "2025-12-06", "amount_usd": 3824.54, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5478", "memo": "PAYROLL"}
+{"id": "TXN-102633", "customer_id": "CUS-1142", "date": "2025-12-20", "amount_usd": 4067.67, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5478", "memo": "PAYROLL"}
+{"id": "TXN-102640", "customer_id": "CUS-1142", "date": "2025-10-28", "amount_usd": 91.56, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "TRANSIT"}
+{"id": "TXN-102649", "customer_id": "CUS-1142", "date": "2025-11-01", "amount_usd": 27.0, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-102657", "customer_id": "CUS-1142", "date": "2025-11-05", "amount_usd": 23.38, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "PHARMACY"}
+{"id": "TXN-102665", "customer_id": "CUS-1142", "date": "2025-11-09", "amount_usd": 112.73, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "PHARMACY"}
+{"id": "TXN-102673", "customer_id": "CUS-1142", "date": "2025-11-13", "amount_usd": 93.76, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "TRANSIT"}
+{"id": "TXN-102679", "customer_id": "CUS-1142", "date": "2025-11-17", "amount_usd": 40.52, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-102680", "customer_id": "CUS-1142", "date": "2025-11-21", "amount_usd": 134.07, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "RESTAURANT"}
+{"id": "TXN-102687", "customer_id": "CUS-1142", "date": "2025-11-25", "amount_usd": 24.25, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "RESTAURANT"}
+{"id": "TXN-102695", "customer_id": "CUS-1142", "date": "2025-11-29", "amount_usd": 67.44, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "PHARMACY"}
+{"id": "TXN-102703", "customer_id": "CUS-1142", "date": "2025-12-03", "amount_usd": 28.42, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-102706", "customer_id": "CUS-1142", "date": "2025-12-07", "amount_usd": 73.88, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "RESTAURANT"}
+{"id": "TXN-102715", "customer_id": "CUS-1142", "date": "2025-12-11", "amount_usd": 73.33, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "PHARMACY"}
+{"id": "TXN-102721", "customer_id": "CUS-1142", "date": "2025-12-15", "amount_usd": 121.04, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-102726", "customer_id": "CUS-1142", "date": "2025-12-19", "amount_usd": 47.72, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "PHARMACY"}
+{"id": "TXN-102731", "customer_id": "CUS-1142", "date": "2025-12-23", "amount_usd": 70.62, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "TRANSIT"}
+{"id": "TXN-102739", "customer_id": "CUS-1142", "date": "2025-11-06", "amount_usd": 3150.76, "direction": "out", "channel": "ach", "counterparty_id": "CPY-5482", "memo": "INV 435"}
+{"id": "TXN-102741", "customer_id": "CUS-1142", "date": "2025-11-20", "amount_usd": 3110.49, "direction": "out", "channel": "ach", "counterparty_id": "CPY-5482", "memo": "INV 279"}
+{"id": "TXN-102750", "customer_id": "CUS-1142", "date": "2025-12-04", "amount_usd": 1885.59, "direction": "out", "channel": "ach", "counterparty_id": "CPY-5482", "memo": "INV 189"}
+{"id": "TXN-102757", "customer_id": "CUS-1150", "date": "2026-01-11", "amount_usd": 1759.93, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5490", "memo": "PAYROLL"}
+{"id": "TXN-102763", "customer_id": "CUS-1150", "date": "2026-01-25", "amount_usd": 1714.24, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5490", "memo": "PAYROLL"}
+{"id": "TXN-102764", "customer_id": "CUS-1150", "date": "2026-02-08", "amount_usd": 1724.84, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5490", "memo": "PAYROLL"}
+{"id": "TXN-102770", "customer_id": "CUS-1150", "date": "2026-02-22", "amount_usd": 1722.53, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5490", "memo": "PAYROLL"}
+{"id": "TXN-102773", "customer_id": "CUS-1150", "date": "2026-03-08", "amount_usd": 1780.24, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5490", "memo": "PAYROLL"}
+{"id": "TXN-102777", "customer_id": "CUS-1150", "date": "2026-01-14", "amount_usd": 31.0, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-102784", "customer_id": "CUS-1150", "date": "2026-01-18", "amount_usd": 68.38, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "TRANSIT"}
+{"id": "TXN-102790", "customer_id": "CUS-1150", "date": "2026-01-22", "amount_usd": 43.44, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "RESTAURANT"}
+{"id": "TXN-102793", "customer_id": "CUS-1150", "date": "2026-01-26", "amount_usd": 55.35, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "RESTAURANT"}
+{"id": "TXN-102801", "customer_id": "CUS-1150", "date": "2026-01-30", "amount_usd": 130.48, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "RESTAURANT"}
+{"id": "TXN-102805", "customer_id": "CUS-1150", "date": "2026-02-03", "amount_usd": 20.97, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-102806", "customer_id": "CUS-1150", "date": "2026-02-07", "amount_usd": 52.57, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-102811", "customer_id": "CUS-1150", "date": "2026-02-11", "amount_usd": 28.72, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-102815", "customer_id": "CUS-1150", "date": "2026-02-15", "amount_usd": 40.18, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-102818", "customer_id": "CUS-1150", "date": "2026-02-19", "amount_usd": 51.92, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-102819", "customer_id": "CUS-1150", "date": "2026-02-23", "amount_usd": 35.99, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "TRANSIT"}
+{"id": "TXN-102824", "customer_id": "CUS-1150", "date": "2026-02-27", "amount_usd": 70.6, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "RESTAURANT"}
+{"id": "TXN-102832", "customer_id": "CUS-1150", "date": "2026-03-03", "amount_usd": 115.7, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "PHARMACY"}
+{"id": "TXN-102835", "customer_id": "CUS-1150", "date": "2026-03-07", "amount_usd": 113.95, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-102838", "customer_id": "CUS-1150", "date": "2026-03-11", "amount_usd": 65.36, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "RESTAURANT"}
+{"id": "TXN-102841", "customer_id": "CUS-1150", "date": "2026-01-16", "amount_usd": 478.29, "direction": "out", "channel": "remittance", "counterparty_id": "CPY-5492", "memo": "FAMILY SUPPORT"}
+{"id": "TXN-102848", "customer_id": "CUS-1150", "date": "2026-01-30", "amount_usd": 756.38, "direction": "out", "channel": "remittance", "counterparty_id": "CPY-5492", "memo": "FAMILY SUPPORT"}
+{"id": "TXN-102853", "customer_id": "CUS-1150", "date": "2026-02-13", "amount_usd": 392.57, "direction": "out", "channel": "remittance", "counterparty_id": "CPY-5492", "memo": "FAMILY SUPPORT"}
+{"id": "TXN-102854", "customer_id": "CUS-1150", "date": "2026-02-27", "amount_usd": 645.42, "direction": "out", "channel": "remittance", "counterparty_id": "CPY-5492", "memo": "FAMILY SUPPORT"}
+{"id": "TXN-102855", "customer_id": "CUS-1154", "date": "2025-09-14", "amount_usd": 1672.17, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5495", "memo": "PAYROLL"}
+{"id": "TXN-102858", "customer_id": "CUS-1154", "date": "2025-09-28", "amount_usd": 1655.64, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5495", "memo": "PAYROLL"}
+{"id": "TXN-102865", "customer_id": "CUS-1154", "date": "2025-10-12", "amount_usd": 1748.47, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5495", "memo": "PAYROLL"}
+{"id": "TXN-102868", "customer_id": "CUS-1154", "date": "2025-10-26", "amount_usd": 1680.28, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5495", "memo": "PAYROLL"}
+{"id": "TXN-102875", "customer_id": "CUS-1154", "date": "2025-11-09", "amount_usd": 1742.17, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5495", "memo": "PAYROLL"}
+{"id": "TXN-102878", "customer_id": "CUS-1154", "date": "2025-09-17", "amount_usd": 101.85, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "PHARMACY"}
+{"id": "TXN-102879", "customer_id": "CUS-1154", "date": "2025-09-22", "amount_usd": 44.72, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "TRANSIT"}
+{"id": "TXN-102882", "customer_id": "CUS-1154", "date": "2025-09-27", "amount_usd": 95.63, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "TRANSIT"}
+{"id": "TXN-102890", "customer_id": "CUS-1154", "date": "2025-10-02", "amount_usd": 43.57, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-102892", "customer_id": "CUS-1154", "date": "2025-10-07", "amount_usd": 97.39, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "TRANSIT"}
+{"id": "TXN-102898", "customer_id": "CUS-1154", "date": "2025-10-12", "amount_usd": 138.55, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-102905", "customer_id": "CUS-1154", "date": "2025-10-17", "amount_usd": 42.3, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "TRANSIT"}
+{"id": "TXN-102910", "customer_id": "CUS-1154", "date": "2025-10-22", "amount_usd": 44.85, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "TRANSIT"}
+{"id": "TXN-102913", "customer_id": "CUS-1154", "date": "2025-10-27", "amount_usd": 103.36, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "TRANSIT"}
+{"id": "TXN-102918", "customer_id": "CUS-1154", "date": "2025-11-01", "amount_usd": 46.11, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "TRANSIT"}
+{"id": "TXN-102924", "customer_id": "CUS-1154", "date": "2025-11-06", "amount_usd": 78.36, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-102932", "customer_id": "CUS-1154", "date": "2025-11-11", "amount_usd": 32.47, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "TRANSIT"}
+{"id": "TXN-102936", "customer_id": "CUS-1154", "date": "2025-09-19", "amount_usd": 656.33, "direction": "out", "channel": "remittance", "counterparty_id": "CPY-5499", "memo": "FAMILY SUPPORT"}
+{"id": "TXN-102940", "customer_id": "CUS-1154", "date": "2025-10-03", "amount_usd": 578.36, "direction": "out", "channel": "remittance", "counterparty_id": "CPY-5499", "memo": "FAMILY SUPPORT"}
+{"id": "TXN-102945", "customer_id": "CUS-1154", "date": "2025-10-17", "amount_usd": 690.53, "direction": "out", "channel": "remittance", "counterparty_id": "CPY-5499", "memo": "FAMILY SUPPORT"}
+{"id": "TXN-102951", "customer_id": "CUS-1154", "date": "2025-10-31", "amount_usd": 506.22, "direction": "out", "channel": "remittance", "counterparty_id": "CPY-5499", "memo": "FAMILY SUPPORT"}
+{"id": "TXN-102953", "customer_id": "CUS-1158", "date": "2025-07-20", "amount_usd": 1730.28, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5503", "memo": "PAYROLL"}
+{"id": "TXN-102959", "customer_id": "CUS-1158", "date": "2025-08-03", "amount_usd": 1647.55, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5503", "memo": "PAYROLL"}
+{"id": "TXN-102961", "customer_id": "CUS-1158", "date": "2025-08-17", "amount_usd": 1669.34, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5503", "memo": "PAYROLL"}
+{"id": "TXN-102963", "customer_id": "CUS-1158", "date": "2025-08-31", "amount_usd": 1732.2, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5503", "memo": "PAYROLL"}
+{"id": "TXN-102968", "customer_id": "CUS-1158", "date": "2025-09-14", "amount_usd": 1748.18, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5503", "memo": "PAYROLL"}
+{"id": "TXN-102971", "customer_id": "CUS-1158", "date": "2025-07-23", "amount_usd": 117.47, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "TRANSIT"}
+{"id": "TXN-102976", "customer_id": "CUS-1158", "date": "2025-07-30", "amount_usd": 48.66, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-102982", "customer_id": "CUS-1158", "date": "2025-08-06", "amount_usd": 53.0, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-102990", "customer_id": "CUS-1158", "date": "2025-08-13", "amount_usd": 103.93, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-102997", "customer_id": "CUS-1158", "date": "2025-08-20", "amount_usd": 75.76, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "RESTAURANT"}
+{"id": "TXN-103004", "customer_id": "CUS-1158", "date": "2025-08-27", "amount_usd": 44.21, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-103005", "customer_id": "CUS-1158", "date": "2025-09-03", "amount_usd": 54.41, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "TRANSIT"}
+{"id": "TXN-103014", "customer_id": "CUS-1158", "date": "2025-09-10", "amount_usd": 125.19, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-103023", "customer_id": "CUS-1158", "date": "2025-09-17", "amount_usd": 41.56, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "TRANSIT"}
+{"id": "TXN-103028", "customer_id": "CUS-1158", "date": "2025-07-25", "amount_usd": 481.57, "direction": "out", "channel": "remittance", "counterparty_id": "CPY-5512", "memo": "FAMILY SUPPORT"}
+{"id": "TXN-103031", "customer_id": "CUS-1158", "date": "2025-08-08", "amount_usd": 464.87, "direction": "out", "channel": "remittance", "counterparty_id": "CPY-5512", "memo": "FAMILY SUPPORT"}
+{"id": "TXN-103036", "customer_id": "CUS-1158", "date": "2025-08-22", "amount_usd": 500.69, "direction": "out", "channel": "remittance", "counterparty_id": "CPY-5512", "memo": "FAMILY SUPPORT"}
+{"id": "TXN-103042", "customer_id": "CUS-1158", "date": "2025-09-05", "amount_usd": 499.36, "direction": "out", "channel": "remittance", "counterparty_id": "CPY-5512", "memo": "FAMILY SUPPORT"}
+{"id": "TXN-103048", "customer_id": "CUS-1164", "date": "2025-10-17", "amount_usd": 1663.14, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5515", "memo": "PAYROLL"}
+{"id": "TXN-103051", "customer_id": "CUS-1164", "date": "2025-10-31", "amount_usd": 1752.02, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5515", "memo": "PAYROLL"}
+{"id": "TXN-103056", "customer_id": "CUS-1164", "date": "2025-11-14", "amount_usd": 1646.04, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5515", "memo": "PAYROLL"}
+{"id": "TXN-103057", "customer_id": "CUS-1164", "date": "2025-11-28", "amount_usd": 1679.03, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5515", "memo": "PAYROLL"}
+{"id": "TXN-103063", "customer_id": "CUS-1164", "date": "2025-12-12", "amount_usd": 1776.8, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5515", "memo": "PAYROLL"}
+{"id": "TXN-103064", "customer_id": "CUS-1164", "date": "2025-10-20", "amount_usd": 84.08, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-103073", "customer_id": "CUS-1164", "date": "2025-10-24", "amount_usd": 123.49, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-103075", "customer_id": "CUS-1164", "date": "2025-10-28", "amount_usd": 71.64, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "RESTAURANT"}
+{"id": "TXN-103082", "customer_id": "CUS-1164", "date": "2025-11-01", "amount_usd": 108.44, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "RESTAURANT"}
+{"id": "TXN-103086", "customer_id": "CUS-1164", "date": "2025-11-05", "amount_usd": 125.42, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "TRANSIT"}
+{"id": "TXN-103091", "customer_id": "CUS-1164", "date": "2025-11-09", "amount_usd": 95.45, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "TRANSIT"}
+{"id": "TXN-103093", "customer_id": "CUS-1164", "date": "2025-11-13", "amount_usd": 81.25, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "RESTAURANT"}
+{"id": "TXN-103097", "customer_id": "CUS-1164", "date": "2025-11-17", "amount_usd": 104.07, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-103098", "customer_id": "CUS-1164", "date": "2025-11-21", "amount_usd": 22.66, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "RESTAURANT"}
+{"id": "TXN-103100", "customer_id": "CUS-1164", "date": "2025-11-25", "amount_usd": 104.95, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "RESTAURANT"}
+{"id": "TXN-103108", "customer_id": "CUS-1164", "date": "2025-11-29", "amount_usd": 34.79, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-103109", "customer_id": "CUS-1164", "date": "2025-12-03", "amount_usd": 119.3, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-103118", "customer_id": "CUS-1164", "date": "2025-12-07", "amount_usd": 117.29, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-103125", "customer_id": "CUS-1164", "date": "2025-12-11", "amount_usd": 72.03, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-103130", "customer_id": "CUS-1164", "date": "2025-12-15", "amount_usd": 99.1, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-103139", "customer_id": "CUS-1164", "date": "2025-10-22", "amount_usd": 540.49, "direction": "out", "channel": "remittance", "counterparty_id": "CPY-5524", "memo": "FAMILY SUPPORT"}
+{"id": "TXN-103140", "customer_id": "CUS-1164", "date": "2025-11-05", "amount_usd": 548.41, "direction": "out", "channel": "remittance", "counterparty_id": "CPY-5524", "memo": "FAMILY SUPPORT"}
+{"id": "TXN-103149", "customer_id": "CUS-1164", "date": "2025-11-19", "amount_usd": 683.08, "direction": "out", "channel": "remittance", "counterparty_id": "CPY-5524", "memo": "FAMILY SUPPORT"}
+{"id": "TXN-103153", "customer_id": "CUS-1164", "date": "2025-12-03", "amount_usd": 713.38, "direction": "out", "channel": "remittance", "counterparty_id": "CPY-5524", "memo": "FAMILY SUPPORT"}
+{"id": "TXN-103158", "customer_id": "CUS-1166", "date": "2025-11-12", "amount_usd": 226.88, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5526", "memo": "PAYOUT"}
+{"id": "TXN-103161", "customer_id": "CUS-1166", "date": "2025-11-14", "amount_usd": 164.66, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5534", "memo": "PAYOUT"}
+{"id": "TXN-103169", "customer_id": "CUS-1166", "date": "2025-11-16", "amount_usd": 208.4, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5530", "memo": "PAYOUT"}
+{"id": "TXN-103176", "customer_id": "CUS-1166", "date": "2025-11-18", "amount_usd": 132.82, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5526", "memo": "PAYOUT"}
+{"id": "TXN-103177", "customer_id": "CUS-1166", "date": "2025-11-20", "amount_usd": 106.47, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5534", "memo": "PAYOUT"}
+{"id": "TXN-103181", "customer_id": "CUS-1166", "date": "2025-11-22", "amount_usd": 162.65, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5530", "memo": "PAYOUT"}
+{"id": "TXN-103189", "customer_id": "CUS-1166", "date": "2025-11-24", "amount_usd": 156.35, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5526", "memo": "PAYOUT"}
+{"id": "TXN-103192", "customer_id": "CUS-1166", "date": "2025-11-26", "amount_usd": 107.3, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5534", "memo": "PAYOUT"}
+{"id": "TXN-103196", "customer_id": "CUS-1166", "date": "2025-11-28", "amount_usd": 193.22, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5530", "memo": "PAYOUT"}
+{"id": "TXN-103204", "customer_id": "CUS-1166", "date": "2025-11-30", "amount_usd": 203.93, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5526", "memo": "PAYOUT"}
+{"id": "TXN-103209", "customer_id": "CUS-1166", "date": "2025-12-02", "amount_usd": 181.84, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5534", "memo": "PAYOUT"}
+{"id": "TXN-103215", "customer_id": "CUS-1166", "date": "2025-12-04", "amount_usd": 204.44, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5530", "memo": "PAYOUT"}
+{"id": "TXN-103217", "customer_id": "CUS-1166", "date": "2025-12-06", "amount_usd": 196.71, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5526", "memo": "PAYOUT"}
+{"id": "TXN-103223", "customer_id": "CUS-1166", "date": "2025-12-08", "amount_usd": 204.62, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5534", "memo": "PAYOUT"}
+{"id": "TXN-103228", "customer_id": "CUS-1166", "date": "2025-12-10", "amount_usd": 113.03, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5530", "memo": "PAYOUT"}
+{"id": "TXN-103233", "customer_id": "CUS-1166", "date": "2025-12-12", "amount_usd": 146.73, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5526", "memo": "PAYOUT"}
+{"id": "TXN-103236", "customer_id": "CUS-1166", "date": "2025-12-14", "amount_usd": 111.95, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5534", "memo": "PAYOUT"}
+{"id": "TXN-103242", "customer_id": "CUS-1166", "date": "2025-12-16", "amount_usd": 127.9, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5530", "memo": "PAYOUT"}
+{"id": "TXN-103248", "customer_id": "CUS-1166", "date": "2025-12-18", "amount_usd": 123.98, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5526", "memo": "PAYOUT"}
+{"id": "TXN-103256", "customer_id": "CUS-1166", "date": "2025-12-20", "amount_usd": 197.82, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5534", "memo": "PAYOUT"}
+{"id": "TXN-103261", "customer_id": "CUS-1166", "date": "2025-12-22", "amount_usd": 239.93, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5530", "memo": "PAYOUT"}
+{"id": "TXN-103270", "customer_id": "CUS-1166", "date": "2025-12-24", "amount_usd": 114.87, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5526", "memo": "PAYOUT"}
+{"id": "TXN-103276", "customer_id": "CUS-1166", "date": "2025-12-26", "amount_usd": 228.62, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5534", "memo": "PAYOUT"}
+{"id": "TXN-103277", "customer_id": "CUS-1166", "date": "2025-12-28", "amount_usd": 187.56, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5530", "memo": "PAYOUT"}
+{"id": "TXN-103278", "customer_id": "CUS-1166", "date": "2025-12-30", "amount_usd": 145.97, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5526", "memo": "PAYOUT"}
+{"id": "TXN-103286", "customer_id": "CUS-1166", "date": "2026-01-01", "amount_usd": 218.87, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5534", "memo": "PAYOUT"}
+{"id": "TXN-103294", "customer_id": "CUS-1166", "date": "2026-01-03", "amount_usd": 185.44, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5530", "memo": "PAYOUT"}
+{"id": "TXN-103299", "customer_id": "CUS-1166", "date": "2026-01-05", "amount_usd": 222.47, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5526", "memo": "PAYOUT"}
+{"id": "TXN-103306", "customer_id": "CUS-1166", "date": "2026-01-07", "amount_usd": 235.61, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5534", "memo": "PAYOUT"}
+{"id": "TXN-103313", "customer_id": "CUS-1166", "date": "2026-01-09", "amount_usd": 147.3, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5530", "memo": "PAYOUT"}
+{"id": "TXN-103316", "customer_id": "CUS-1166", "date": "2025-11-13", "amount_usd": 82.81, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "CAR WASH"}
+{"id": "TXN-103325", "customer_id": "CUS-1166", "date": "2025-11-18", "amount_usd": 65.55, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-103328", "customer_id": "CUS-1166", "date": "2025-11-23", "amount_usd": 42.94, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "CAR WASH"}
+{"id": "TXN-103334", "customer_id": "CUS-1166", "date": "2025-11-28", "amount_usd": 36.83, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "CAR WASH"}
+{"id": "TXN-103342", "customer_id": "CUS-1166", "date": "2025-12-03", "amount_usd": 82.13, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "CAR WASH"}
+{"id": "TXN-103349", "customer_id": "CUS-1166", "date": "2025-12-08", "amount_usd": 31.79, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-103351", "customer_id": "CUS-1166", "date": "2025-12-13", "amount_usd": 31.91, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "CAR WASH"}
+{"id": "TXN-103352", "customer_id": "CUS-1166", "date": "2025-12-18", "amount_usd": 89.8, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-103360", "customer_id": "CUS-1166", "date": "2025-12-23", "amount_usd": 57.04, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-103366", "customer_id": "CUS-1166", "date": "2025-12-28", "amount_usd": 71.51, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-103373", "customer_id": "CUS-1166", "date": "2026-01-02", "amount_usd": 86.55, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-103381", "customer_id": "CUS-1166", "date": "2026-01-07", "amount_usd": 62.45, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "CAR WASH"}
+{"id": "TXN-103386", "customer_id": "CUS-1175", "date": "2025-07-09", "amount_usd": 136.35, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5538", "memo": "PAYOUT"}
+{"id": "TXN-103392", "customer_id": "CUS-1175", "date": "2025-07-11", "amount_usd": 169.75, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5549", "memo": "PAYOUT"}
+{"id": "TXN-103401", "customer_id": "CUS-1175", "date": "2025-07-13", "amount_usd": 238.37, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5541", "memo": "PAYOUT"}
+{"id": "TXN-103406", "customer_id": "CUS-1175", "date": "2025-07-15", "amount_usd": 174.37, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5538", "memo": "PAYOUT"}
+{"id": "TXN-103411", "customer_id": "CUS-1175", "date": "2025-07-17", "amount_usd": 204.71, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5549", "memo": "PAYOUT"}
+{"id": "TXN-103414", "customer_id": "CUS-1175", "date": "2025-07-19", "amount_usd": 113.67, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5541", "memo": "PAYOUT"}
+{"id": "TXN-103416", "customer_id": "CUS-1175", "date": "2025-07-21", "amount_usd": 248.38, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5538", "memo": "PAYOUT"}
+{"id": "TXN-103418", "customer_id": "CUS-1175", "date": "2025-07-23", "amount_usd": 97.13, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5549", "memo": "PAYOUT"}
+{"id": "TXN-103422", "customer_id": "CUS-1175", "date": "2025-07-25", "amount_usd": 204.73, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5541", "memo": "PAYOUT"}
+{"id": "TXN-103424", "customer_id": "CUS-1175", "date": "2025-07-27", "amount_usd": 129.96, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5538", "memo": "PAYOUT"}
+{"id": "TXN-103433", "customer_id": "CUS-1175", "date": "2025-07-29", "amount_usd": 164.76, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5549", "memo": "PAYOUT"}
+{"id": "TXN-103440", "customer_id": "CUS-1175", "date": "2025-07-31", "amount_usd": 198.79, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5541", "memo": "PAYOUT"}
+{"id": "TXN-103449", "customer_id": "CUS-1175", "date": "2025-08-02", "amount_usd": 192.36, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5538", "memo": "PAYOUT"}
+{"id": "TXN-103452", "customer_id": "CUS-1175", "date": "2025-08-04", "amount_usd": 217.15, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5549", "memo": "PAYOUT"}
+{"id": "TXN-103459", "customer_id": "CUS-1175", "date": "2025-08-06", "amount_usd": 197.57, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5541", "memo": "PAYOUT"}
+{"id": "TXN-103460", "customer_id": "CUS-1175", "date": "2025-08-08", "amount_usd": 214.69, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5538", "memo": "PAYOUT"}
+{"id": "TXN-103466", "customer_id": "CUS-1175", "date": "2025-08-10", "amount_usd": 178.0, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5549", "memo": "PAYOUT"}
+{"id": "TXN-103471", "customer_id": "CUS-1175", "date": "2025-08-12", "amount_usd": 223.36, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5541", "memo": "PAYOUT"}
+{"id": "TXN-103472", "customer_id": "CUS-1175", "date": "2025-08-14", "amount_usd": 90.39, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5538", "memo": "PAYOUT"}
+{"id": "TXN-103475", "customer_id": "CUS-1175", "date": "2025-08-16", "amount_usd": 146.56, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5549", "memo": "PAYOUT"}
+{"id": "TXN-103479", "customer_id": "CUS-1175", "date": "2025-08-18", "amount_usd": 118.83, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5541", "memo": "PAYOUT"}
+{"id": "TXN-103482", "customer_id": "CUS-1175", "date": "2025-08-20", "amount_usd": 140.54, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5538", "memo": "PAYOUT"}
+{"id": "TXN-103483", "customer_id": "CUS-1175", "date": "2025-08-22", "amount_usd": 200.36, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5549", "memo": "PAYOUT"}
+{"id": "TXN-103492", "customer_id": "CUS-1175", "date": "2025-08-24", "amount_usd": 93.5, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5541", "memo": "PAYOUT"}
+{"id": "TXN-103498", "customer_id": "CUS-1175", "date": "2025-08-26", "amount_usd": 98.98, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5538", "memo": "PAYOUT"}
+{"id": "TXN-103501", "customer_id": "CUS-1175", "date": "2025-08-28", "amount_usd": 218.83, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5549", "memo": "PAYOUT"}
+{"id": "TXN-103509", "customer_id": "CUS-1175", "date": "2025-08-30", "amount_usd": 237.5, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5541", "memo": "PAYOUT"}
+{"id": "TXN-103513", "customer_id": "CUS-1175", "date": "2025-09-01", "amount_usd": 206.69, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5538", "memo": "PAYOUT"}
+{"id": "TXN-103514", "customer_id": "CUS-1175", "date": "2025-09-03", "amount_usd": 144.69, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5549", "memo": "PAYOUT"}
+{"id": "TXN-103520", "customer_id": "CUS-1175", "date": "2025-09-05", "amount_usd": 111.99, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5541", "memo": "PAYOUT"}
+{"id": "TXN-103527", "customer_id": "CUS-1175", "date": "2025-07-10", "amount_usd": 75.86, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "CAR WASH"}
+{"id": "TXN-103532", "customer_id": "CUS-1175", "date": "2025-07-15", "amount_usd": 55.79, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-103539", "customer_id": "CUS-1175", "date": "2025-07-20", "amount_usd": 75.23, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-103541", "customer_id": "CUS-1175", "date": "2025-07-25", "amount_usd": 47.6, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "PHONE"}
+{"id": "TXN-103545", "customer_id": "CUS-1175", "date": "2025-07-30", "amount_usd": 75.38, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-103551", "customer_id": "CUS-1175", "date": "2025-08-04", "amount_usd": 55.8, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "CAR WASH"}
+{"id": "TXN-103560", "customer_id": "CUS-1175", "date": "2025-08-09", "amount_usd": 81.91, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "PHONE"}
+{"id": "TXN-103569", "customer_id": "CUS-1175", "date": "2025-08-14", "amount_usd": 67.2, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-103577", "customer_id": "CUS-1175", "date": "2025-08-19", "amount_usd": 42.41, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "CAR WASH"}
+{"id": "TXN-103584", "customer_id": "CUS-1175", "date": "2025-08-24", "amount_usd": 71.2, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-103586", "customer_id": "CUS-1175", "date": "2025-08-29", "amount_usd": 56.33, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "PHONE"}
+{"id": "TXN-103593", "customer_id": "CUS-1175", "date": "2025-09-03", "amount_usd": 75.06, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "CAR WASH"}
+{"id": "TXN-103599", "customer_id": "CUS-1182", "date": "2026-01-23", "amount_usd": 161.58, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5551", "memo": "PAYOUT"}
+{"id": "TXN-103603", "customer_id": "CUS-1182", "date": "2026-01-25", "amount_usd": 149.35, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5562", "memo": "PAYOUT"}
+{"id": "TXN-103612", "customer_id": "CUS-1182", "date": "2026-01-27", "amount_usd": 103.02, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5553", "memo": "PAYOUT"}
+{"id": "TXN-103613", "customer_id": "CUS-1182", "date": "2026-01-29", "amount_usd": 139.05, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5551", "memo": "PAYOUT"}
+{"id": "TXN-103615", "customer_id": "CUS-1182", "date": "2026-01-31", "amount_usd": 111.15, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5562", "memo": "PAYOUT"}
+{"id": "TXN-103617", "customer_id": "CUS-1182", "date": "2026-02-02", "amount_usd": 209.93, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5553", "memo": "PAYOUT"}
+{"id": "TXN-103624", "customer_id": "CUS-1182", "date": "2026-02-04", "amount_usd": 202.1, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5551", "memo": "PAYOUT"}
+{"id": "TXN-103625", "customer_id": "CUS-1182", "date": "2026-02-06", "amount_usd": 233.66, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5562", "memo": "PAYOUT"}
+{"id": "TXN-103632", "customer_id": "CUS-1182", "date": "2026-02-08", "amount_usd": 192.08, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5553", "memo": "PAYOUT"}
+{"id": "TXN-103635", "customer_id": "CUS-1182", "date": "2026-02-10", "amount_usd": 225.66, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5551", "memo": "PAYOUT"}
+{"id": "TXN-103641", "customer_id": "CUS-1182", "date": "2026-02-12", "amount_usd": 98.81, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5562", "memo": "PAYOUT"}
+{"id": "TXN-103646", "customer_id": "CUS-1182", "date": "2026-02-14", "amount_usd": 135.42, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5553", "memo": "PAYOUT"}
+{"id": "TXN-103648", "customer_id": "CUS-1182", "date": "2026-02-16", "amount_usd": 179.41, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5551", "memo": "PAYOUT"}
+{"id": "TXN-103653", "customer_id": "CUS-1182", "date": "2026-02-18", "amount_usd": 214.58, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5562", "memo": "PAYOUT"}
+{"id": "TXN-103662", "customer_id": "CUS-1182", "date": "2026-02-20", "amount_usd": 197.45, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5553", "memo": "PAYOUT"}
+{"id": "TXN-103664", "customer_id": "CUS-1182", "date": "2026-02-22", "amount_usd": 245.97, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5551", "memo": "PAYOUT"}
+{"id": "TXN-103669", "customer_id": "CUS-1182", "date": "2026-02-24", "amount_usd": 214.66, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5562", "memo": "PAYOUT"}
+{"id": "TXN-103677", "customer_id": "CUS-1182", "date": "2026-02-26", "amount_usd": 178.53, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5553", "memo": "PAYOUT"}
+{"id": "TXN-103682", "customer_id": "CUS-1182", "date": "2026-02-28", "amount_usd": 171.38, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5551", "memo": "PAYOUT"}
+{"id": "TXN-103687", "customer_id": "CUS-1182", "date": "2026-03-02", "amount_usd": 252.09, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5562", "memo": "PAYOUT"}
+{"id": "TXN-103692", "customer_id": "CUS-1182", "date": "2026-03-04", "amount_usd": 93.94, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5553", "memo": "PAYOUT"}
+{"id": "TXN-103694", "customer_id": "CUS-1182", "date": "2026-03-06", "amount_usd": 130.07, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5551", "memo": "PAYOUT"}
+{"id": "TXN-103698", "customer_id": "CUS-1182", "date": "2026-03-08", "amount_usd": 158.76, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5562", "memo": "PAYOUT"}
+{"id": "TXN-103705", "customer_id": "CUS-1182", "date": "2026-03-10", "amount_usd": 201.45, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5553", "memo": "PAYOUT"}
+{"id": "TXN-103707", "customer_id": "CUS-1182", "date": "2026-03-12", "amount_usd": 172.77, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5551", "memo": "PAYOUT"}
+{"id": "TXN-103711", "customer_id": "CUS-1182", "date": "2026-03-14", "amount_usd": 120.57, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5562", "memo": "PAYOUT"}
+{"id": "TXN-103716", "customer_id": "CUS-1182", "date": "2026-03-16", "amount_usd": 204.03, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5553", "memo": "PAYOUT"}
+{"id": "TXN-103720", "customer_id": "CUS-1182", "date": "2026-03-18", "amount_usd": 223.5, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5551", "memo": "PAYOUT"}
+{"id": "TXN-103721", "customer_id": "CUS-1182", "date": "2026-03-20", "amount_usd": 204.76, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5562", "memo": "PAYOUT"}
+{"id": "TXN-103729", "customer_id": "CUS-1182", "date": "2026-03-22", "amount_usd": 249.41, "direction": "in", "channel": "platform_payout", "counterparty_id": "CPY-5553", "memo": "PAYOUT"}
+{"id": "TXN-103730", "customer_id": "CUS-1182", "date": "2026-01-24", "amount_usd": 78.73, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "CAR WASH"}
+{"id": "TXN-103739", "customer_id": "CUS-1182", "date": "2026-01-29", "amount_usd": 41.12, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "PHONE"}
+{"id": "TXN-103746", "customer_id": "CUS-1182", "date": "2026-02-03", "amount_usd": 32.17, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "PHONE"}
+{"id": "TXN-103755", "customer_id": "CUS-1182", "date": "2026-02-08", "amount_usd": 32.88, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-103762", "customer_id": "CUS-1182", "date": "2026-02-13", "amount_usd": 38.06, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-103767", "customer_id": "CUS-1182", "date": "2026-02-18", "amount_usd": 82.17, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "PHONE"}
+{"id": "TXN-103771", "customer_id": "CUS-1182", "date": "2026-02-23", "amount_usd": 87.17, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "PHONE"}
+{"id": "TXN-103778", "customer_id": "CUS-1182", "date": "2026-02-28", "amount_usd": 30.67, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-103785", "customer_id": "CUS-1182", "date": "2026-03-05", "amount_usd": 69.2, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-103792", "customer_id": "CUS-1182", "date": "2026-03-10", "amount_usd": 84.8, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "CAR WASH"}
+{"id": "TXN-103796", "customer_id": "CUS-1182", "date": "2026-03-15", "amount_usd": 75.47, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-103803", "customer_id": "CUS-1182", "date": "2026-03-20", "amount_usd": 79.33, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "CAR WASH"}
+{"id": "TXN-103807", "customer_id": "CUS-1187", "date": "2025-10-24", "amount_usd": 3254.72, "direction": "in", "channel": "retail_cash_load", "counterparty_id": "CPY-5568", "memo": "CASH LOAD"}
+{"id": "TXN-103809", "customer_id": "CUS-1187", "date": "2025-10-28", "amount_usd": 2217.83, "direction": "in", "channel": "retail_cash_load", "counterparty_id": "CPY-5568", "memo": "CASH LOAD"}
+{"id": "TXN-103818", "customer_id": "CUS-1187", "date": "2025-11-01", "amount_usd": 1909.71, "direction": "in", "channel": "retail_cash_load", "counterparty_id": "CPY-5568", "memo": "CASH LOAD"}
+{"id": "TXN-103822", "customer_id": "CUS-1187", "date": "2025-11-05", "amount_usd": 2737.93, "direction": "in", "channel": "retail_cash_load", "counterparty_id": "CPY-5568", "memo": "CASH LOAD"}
+{"id": "TXN-103830", "customer_id": "CUS-1187", "date": "2025-11-09", "amount_usd": 1612.89, "direction": "in", "channel": "retail_cash_load", "counterparty_id": "CPY-5568", "memo": "CASH LOAD"}
+{"id": "TXN-103832", "customer_id": "CUS-1187", "date": "2025-11-13", "amount_usd": 3385.79, "direction": "in", "channel": "retail_cash_load", "counterparty_id": "CPY-5568", "memo": "CASH LOAD"}
+{"id": "TXN-103835", "customer_id": "CUS-1187", "date": "2025-11-17", "amount_usd": 1629.76, "direction": "in", "channel": "retail_cash_load", "counterparty_id": "CPY-5568", "memo": "CASH LOAD"}
+{"id": "TXN-103837", "customer_id": "CUS-1187", "date": "2025-11-21", "amount_usd": 3184.56, "direction": "in", "channel": "retail_cash_load", "counterparty_id": "CPY-5568", "memo": "CASH LOAD"}
+{"id": "TXN-103842", "customer_id": "CUS-1187", "date": "2025-11-25", "amount_usd": 2637.13, "direction": "in", "channel": "retail_cash_load", "counterparty_id": "CPY-5568", "memo": "CASH LOAD"}
+{"id": "TXN-103848", "customer_id": "CUS-1187", "date": "2025-11-29", "amount_usd": 3346.51, "direction": "in", "channel": "retail_cash_load", "counterparty_id": "CPY-5568", "memo": "CASH LOAD"}
+{"id": "TXN-103852", "customer_id": "CUS-1187", "date": "2025-12-03", "amount_usd": 2814.81, "direction": "in", "channel": "retail_cash_load", "counterparty_id": "CPY-5568", "memo": "CASH LOAD"}
+{"id": "TXN-103853", "customer_id": "CUS-1187", "date": "2025-12-07", "amount_usd": 3190.98, "direction": "in", "channel": "retail_cash_load", "counterparty_id": "CPY-5568", "memo": "CASH LOAD"}
+{"id": "TXN-103861", "customer_id": "CUS-1187", "date": "2025-10-27", "amount_usd": 2079.5, "direction": "out", "channel": "card", "counterparty_id": "CPY-5575", "memo": "SUPPLIES"}
+{"id": "TXN-103862", "customer_id": "CUS-1187", "date": "2025-11-04", "amount_usd": 1375.39, "direction": "out", "channel": "card", "counterparty_id": "CPY-5575", "memo": "SUPPLIES"}
+{"id": "TXN-103865", "customer_id": "CUS-1187", "date": "2025-11-12", "amount_usd": 1907.46, "direction": "out", "channel": "card", "counterparty_id": "CPY-5575", "memo": "SUPPLIES"}
+{"id": "TXN-103868", "customer_id": "CUS-1187", "date": "2025-11-20", "amount_usd": 981.03, "direction": "out", "channel": "card", "counterparty_id": "CPY-5575", "memo": "SUPPLIES"}
+{"id": "TXN-103874", "customer_id": "CUS-1187", "date": "2025-11-28", "amount_usd": 802.67, "direction": "out", "channel": "card", "counterparty_id": "CPY-5575", "memo": "SUPPLIES"}
+{"id": "TXN-103883", "customer_id": "CUS-1187", "date": "2025-12-06", "amount_usd": 1141.88, "direction": "out", "channel": "card", "counterparty_id": "CPY-5575", "memo": "SUPPLIES"}
+{"id": "TXN-103886", "customer_id": "CUS-1196", "date": "2026-01-24", "amount_usd": 2142.33, "direction": "in", "channel": "retail_cash_load", "counterparty_id": "CPY-5576", "memo": "CASH LOAD"}
+{"id": "TXN-103894", "customer_id": "CUS-1196", "date": "2026-01-28", "amount_usd": 2653.61, "direction": "in", "channel": "retail_cash_load", "counterparty_id": "CPY-5576", "memo": "CASH LOAD"}
+{"id": "TXN-103900", "customer_id": "CUS-1196", "date": "2026-02-01", "amount_usd": 2356.98, "direction": "in", "channel": "retail_cash_load", "counterparty_id": "CPY-5576", "memo": "CASH LOAD"}
+{"id": "TXN-103906", "customer_id": "CUS-1196", "date": "2026-02-05", "amount_usd": 2849.29, "direction": "in", "channel": "retail_cash_load", "counterparty_id": "CPY-5576", "memo": "CASH LOAD"}
+{"id": "TXN-103907", "customer_id": "CUS-1196", "date": "2026-02-09", "amount_usd": 2364.11, "direction": "in", "channel": "retail_cash_load", "counterparty_id": "CPY-5576", "memo": "CASH LOAD"}
+{"id": "TXN-103908", "customer_id": "CUS-1196", "date": "2026-02-13", "amount_usd": 1893.1, "direction": "in", "channel": "retail_cash_load", "counterparty_id": "CPY-5576", "memo": "CASH LOAD"}
+{"id": "TXN-103912", "customer_id": "CUS-1196", "date": "2026-02-17", "amount_usd": 1388.8, "direction": "in", "channel": "retail_cash_load", "counterparty_id": "CPY-5576", "memo": "CASH LOAD"}
+{"id": "TXN-103919", "customer_id": "CUS-1196", "date": "2026-02-21", "amount_usd": 1972.58, "direction": "in", "channel": "retail_cash_load", "counterparty_id": "CPY-5576", "memo": "CASH LOAD"}
+{"id": "TXN-103920", "customer_id": "CUS-1196", "date": "2026-02-25", "amount_usd": 2227.58, "direction": "in", "channel": "retail_cash_load", "counterparty_id": "CPY-5576", "memo": "CASH LOAD"}
+{"id": "TXN-103929", "customer_id": "CUS-1196", "date": "2026-03-01", "amount_usd": 2199.91, "direction": "in", "channel": "retail_cash_load", "counterparty_id": "CPY-5576", "memo": "CASH LOAD"}
+{"id": "TXN-103933", "customer_id": "CUS-1196", "date": "2026-03-05", "amount_usd": 3228.48, "direction": "in", "channel": "retail_cash_load", "counterparty_id": "CPY-5576", "memo": "CASH LOAD"}
+{"id": "TXN-103937", "customer_id": "CUS-1196", "date": "2026-03-09", "amount_usd": 3092.4, "direction": "in", "channel": "retail_cash_load", "counterparty_id": "CPY-5576", "memo": "CASH LOAD"}
+{"id": "TXN-103940", "customer_id": "CUS-1196", "date": "2026-01-27", "amount_usd": 1963.91, "direction": "out", "channel": "card", "counterparty_id": "CPY-5585", "memo": "SUPPLIES"}
+{"id": "TXN-103943", "customer_id": "CUS-1196", "date": "2026-02-04", "amount_usd": 1057.49, "direction": "out", "channel": "card", "counterparty_id": "CPY-5585", "memo": "SUPPLIES"}
+{"id": "TXN-103946", "customer_id": "CUS-1196", "date": "2026-02-12", "amount_usd": 1445.47, "direction": "out", "channel": "card", "counterparty_id": "CPY-5585", "memo": "SUPPLIES"}
+{"id": "TXN-103953", "customer_id": "CUS-1196", "date": "2026-02-20", "amount_usd": 1770.79, "direction": "out", "channel": "card", "counterparty_id": "CPY-5585", "memo": "SUPPLIES"}
+{"id": "TXN-103955", "customer_id": "CUS-1196", "date": "2026-02-28", "amount_usd": 1515.92, "direction": "out", "channel": "card", "counterparty_id": "CPY-5585", "memo": "SUPPLIES"}
+{"id": "TXN-103959", "customer_id": "CUS-1196", "date": "2026-03-08", "amount_usd": 1504.66, "direction": "out", "channel": "card", "counterparty_id": "CPY-5585", "memo": "SUPPLIES"}
+{"id": "TXN-103965", "customer_id": "CUS-1203", "date": "2025-10-23", "amount_usd": 2327.12, "direction": "in", "channel": "retail_cash_load", "counterparty_id": "CPY-5591", "memo": "CASH LOAD"}
+{"id": "TXN-103970", "customer_id": "CUS-1203", "date": "2025-10-27", "amount_usd": 2193.5, "direction": "in", "channel": "retail_cash_load", "counterparty_id": "CPY-5591", "memo": "CASH LOAD"}
+{"id": "TXN-103977", "customer_id": "CUS-1203", "date": "2025-10-31", "amount_usd": 1505.38, "direction": "in", "channel": "retail_cash_load", "counterparty_id": "CPY-5591", "memo": "CASH LOAD"}
+{"id": "TXN-103984", "customer_id": "CUS-1203", "date": "2025-11-04", "amount_usd": 1977.62, "direction": "in", "channel": "retail_cash_load", "counterparty_id": "CPY-5591", "memo": "CASH LOAD"}
+{"id": "TXN-103988", "customer_id": "CUS-1203", "date": "2025-11-08", "amount_usd": 3382.64, "direction": "in", "channel": "retail_cash_load", "counterparty_id": "CPY-5591", "memo": "CASH LOAD"}
+{"id": "TXN-103991", "customer_id": "CUS-1203", "date": "2025-11-12", "amount_usd": 2511.07, "direction": "in", "channel": "retail_cash_load", "counterparty_id": "CPY-5591", "memo": "CASH LOAD"}
+{"id": "TXN-103998", "customer_id": "CUS-1203", "date": "2025-11-16", "amount_usd": 2970.29, "direction": "in", "channel": "retail_cash_load", "counterparty_id": "CPY-5591", "memo": "CASH LOAD"}
+{"id": "TXN-104007", "customer_id": "CUS-1203", "date": "2025-11-20", "amount_usd": 2733.2, "direction": "in", "channel": "retail_cash_load", "counterparty_id": "CPY-5591", "memo": "CASH LOAD"}
+{"id": "TXN-104016", "customer_id": "CUS-1203", "date": "2025-11-24", "amount_usd": 2803.72, "direction": "in", "channel": "retail_cash_load", "counterparty_id": "CPY-5591", "memo": "CASH LOAD"}
+{"id": "TXN-104019", "customer_id": "CUS-1203", "date": "2025-11-28", "amount_usd": 2062.01, "direction": "in", "channel": "retail_cash_load", "counterparty_id": "CPY-5591", "memo": "CASH LOAD"}
+{"id": "TXN-104020", "customer_id": "CUS-1203", "date": "2025-12-02", "amount_usd": 1377.73, "direction": "in", "channel": "retail_cash_load", "counterparty_id": "CPY-5591", "memo": "CASH LOAD"}
+{"id": "TXN-104024", "customer_id": "CUS-1203", "date": "2025-12-06", "amount_usd": 1146.67, "direction": "in", "channel": "retail_cash_load", "counterparty_id": "CPY-5591", "memo": "CASH LOAD"}
+{"id": "TXN-104031", "customer_id": "CUS-1203", "date": "2025-10-26", "amount_usd": 2197.48, "direction": "out", "channel": "card", "counterparty_id": "CPY-5592", "memo": "SUPPLIES"}
+{"id": "TXN-104032", "customer_id": "CUS-1203", "date": "2025-11-03", "amount_usd": 869.84, "direction": "out", "channel": "card", "counterparty_id": "CPY-5592", "memo": "SUPPLIES"}
+{"id": "TXN-104037", "customer_id": "CUS-1203", "date": "2025-11-11", "amount_usd": 1466.38, "direction": "out", "channel": "card", "counterparty_id": "CPY-5592", "memo": "SUPPLIES"}
+{"id": "TXN-104041", "customer_id": "CUS-1203", "date": "2025-11-19", "amount_usd": 2333.37, "direction": "out", "channel": "card", "counterparty_id": "CPY-5592", "memo": "SUPPLIES"}
+{"id": "TXN-104049", "customer_id": "CUS-1203", "date": "2025-11-27", "amount_usd": 1477.97, "direction": "out", "channel": "card", "counterparty_id": "CPY-5592", "memo": "SUPPLIES"}
+{"id": "TXN-104054", "customer_id": "CUS-1203", "date": "2025-12-05", "amount_usd": 1992.49, "direction": "out", "channel": "card", "counterparty_id": "CPY-5592", "memo": "SUPPLIES"}
+{"id": "TXN-104063", "customer_id": "CUS-1209", "date": "2025-07-07", "amount_usd": 4123.31, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5593", "memo": "PAYROLL"}
+{"id": "TXN-104072", "customer_id": "CUS-1209", "date": "2025-07-21", "amount_usd": 4512.46, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5593", "memo": "PAYROLL"}
+{"id": "TXN-104074", "customer_id": "CUS-1209", "date": "2025-08-04", "amount_usd": 4087.27, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5593", "memo": "PAYROLL"}
+{"id": "TXN-104075", "customer_id": "CUS-1209", "date": "2025-08-18", "amount_usd": 4134.91, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5593", "memo": "PAYROLL"}
+{"id": "TXN-104084", "customer_id": "CUS-1209", "date": "2025-09-01", "amount_usd": 4514.05, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5593", "memo": "PAYROLL"}
+{"id": "TXN-104092", "customer_id": "CUS-1209", "date": "2025-07-10", "amount_usd": 123.14, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "TRANSIT"}
+{"id": "TXN-104098", "customer_id": "CUS-1209", "date": "2025-07-15", "amount_usd": 43.09, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "TRANSIT"}
+{"id": "TXN-104099", "customer_id": "CUS-1209", "date": "2025-07-20", "amount_usd": 89.01, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "TRANSIT"}
+{"id": "TXN-104102", "customer_id": "CUS-1209", "date": "2025-07-25", "amount_usd": 121.84, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "PHARMACY"}
+{"id": "TXN-104107", "customer_id": "CUS-1209", "date": "2025-07-30", "amount_usd": 93.62, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "TRANSIT"}
+{"id": "TXN-104113", "customer_id": "CUS-1209", "date": "2025-08-04", "amount_usd": 39.73, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-104117", "customer_id": "CUS-1209", "date": "2025-08-09", "amount_usd": 74.25, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "PHARMACY"}
+{"id": "TXN-104126", "customer_id": "CUS-1209", "date": "2025-08-14", "amount_usd": 90.77, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "RESTAURANT"}
+{"id": "TXN-104127", "customer_id": "CUS-1209", "date": "2025-08-19", "amount_usd": 32.22, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-104133", "customer_id": "CUS-1209", "date": "2025-08-24", "amount_usd": 113.05, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-104140", "customer_id": "CUS-1209", "date": "2025-08-29", "amount_usd": 21.45, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "TRANSIT"}
+{"id": "TXN-104146", "customer_id": "CUS-1209", "date": "2025-09-03", "amount_usd": 49.87, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-104154", "customer_id": "CUS-1209", "date": "2025-07-16", "amount_usd": 3429.41, "direction": "in", "channel": "exchange_to_card", "counterparty_id": "CPY-5601", "memo": "CARD LOAD"}
+{"id": "TXN-104161", "customer_id": "CUS-1209", "date": "2025-07-26", "amount_usd": 5846.83, "direction": "in", "channel": "exchange_to_card", "counterparty_id": "CPY-5601", "memo": "CARD LOAD"}
+{"id": "TXN-104170", "customer_id": "CUS-1209", "date": "2025-08-05", "amount_usd": 4016.39, "direction": "in", "channel": "exchange_to_card", "counterparty_id": "CPY-5601", "memo": "CARD LOAD"}
+{"id": "TXN-104171", "customer_id": "CUS-1209", "date": "2025-08-15", "amount_usd": 4674.59, "direction": "in", "channel": "exchange_to_card", "counterparty_id": "CPY-5601", "memo": "CARD LOAD"}
+{"id": "TXN-104179", "customer_id": "CUS-1216", "date": "2026-01-10", "amount_usd": 4162.74, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5609", "memo": "PAYROLL"}
+{"id": "TXN-104181", "customer_id": "CUS-1216", "date": "2026-01-24", "amount_usd": 4353.13, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5609", "memo": "PAYROLL"}
+{"id": "TXN-104184", "customer_id": "CUS-1216", "date": "2026-02-07", "amount_usd": 4260.06, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5609", "memo": "PAYROLL"}
+{"id": "TXN-104192", "customer_id": "CUS-1216", "date": "2026-02-21", "amount_usd": 4457.26, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5609", "memo": "PAYROLL"}
+{"id": "TXN-104198", "customer_id": "CUS-1216", "date": "2026-03-07", "amount_usd": 4153.0, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5609", "memo": "PAYROLL"}
+{"id": "TXN-104206", "customer_id": "CUS-1216", "date": "2026-01-13", "amount_usd": 86.32, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-104214", "customer_id": "CUS-1216", "date": "2026-01-17", "amount_usd": 30.47, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "TRANSIT"}
+{"id": "TXN-104222", "customer_id": "CUS-1216", "date": "2026-01-21", "amount_usd": 126.46, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "FUEL"}
+{"id": "TXN-104228", "customer_id": "CUS-1216", "date": "2026-01-25", "amount_usd": 47.93, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "TRANSIT"}
+{"id": "TXN-104236", "customer_id": "CUS-1216", "date": "2026-01-29", "amount_usd": 22.62, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "TRANSIT"}
+{"id": "TXN-104238", "customer_id": "CUS-1216", "date": "2026-02-02", "amount_usd": 123.01, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-104247", "customer_id": "CUS-1216", "date": "2026-02-06", "amount_usd": 39.2, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "PHARMACY"}
+{"id": "TXN-104255", "customer_id": "CUS-1216", "date": "2026-02-10", "amount_usd": 70.08, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-104258", "customer_id": "CUS-1216", "date": "2026-02-14", "amount_usd": 128.66, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "RESTAURANT"}
+{"id": "TXN-104259", "customer_id": "CUS-1216", "date": "2026-02-18", "amount_usd": 22.94, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "TRANSIT"}
+{"id": "TXN-104263", "customer_id": "CUS-1216", "date": "2026-02-22", "amount_usd": 39.16, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "RESTAURANT"}
+{"id": "TXN-104266", "customer_id": "CUS-1216", "date": "2026-02-26", "amount_usd": 79.6, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "TRANSIT"}
+{"id": "TXN-104274", "customer_id": "CUS-1216", "date": "2026-03-02", "amount_usd": 60.32, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "TRANSIT"}
+{"id": "TXN-104277", "customer_id": "CUS-1216", "date": "2026-03-06", "amount_usd": 132.43, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "RESTAURANT"}
+{"id": "TXN-104284", "customer_id": "CUS-1216", "date": "2026-03-10", "amount_usd": 70.46, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "RESTAURANT"}
+{"id": "TXN-104285", "customer_id": "CUS-1216", "date": "2026-01-19", "amount_usd": 3241.29, "direction": "in", "channel": "exchange_to_card", "counterparty_id": "CPY-5614", "memo": "CARD LOAD"}
+{"id": "TXN-104292", "customer_id": "CUS-1216", "date": "2026-01-29", "amount_usd": 2614.9, "direction": "in", "channel": "exchange_to_card", "counterparty_id": "CPY-5614", "memo": "CARD LOAD"}
+{"id": "TXN-104293", "customer_id": "CUS-1216", "date": "2026-02-08", "amount_usd": 3678.22, "direction": "in", "channel": "exchange_to_card", "counterparty_id": "CPY-5614", "memo": "CARD LOAD"}
+{"id": "TXN-104295", "customer_id": "CUS-1216", "date": "2026-02-18", "amount_usd": 6463.77, "direction": "in", "channel": "exchange_to_card", "counterparty_id": "CPY-5614", "memo": "CARD LOAD"}
+{"id": "TXN-104301", "customer_id": "CUS-1223", "date": "2025-08-12", "amount_usd": 4168.69, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5621", "memo": "PAYROLL"}
+{"id": "TXN-104308", "customer_id": "CUS-1223", "date": "2025-08-26", "amount_usd": 4399.49, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5621", "memo": "PAYROLL"}
+{"id": "TXN-104313", "customer_id": "CUS-1223", "date": "2025-09-09", "amount_usd": 4192.73, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5621", "memo": "PAYROLL"}
+{"id": "TXN-104320", "customer_id": "CUS-1223", "date": "2025-09-23", "amount_usd": 4356.93, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5621", "memo": "PAYROLL"}
+{"id": "TXN-104323", "customer_id": "CUS-1223", "date": "2025-10-07", "amount_usd": 4126.77, "direction": "in", "channel": "ach", "counterparty_id": "CPY-5621", "memo": "PAYROLL"}
+{"id": "TXN-104332", "customer_id": "CUS-1223", "date": "2025-08-15", "amount_usd": 30.32, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-104334", "customer_id": "CUS-1223", "date": "2025-08-20", "amount_usd": 117.72, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "TRANSIT"}
+{"id": "TXN-104339", "customer_id": "CUS-1223", "date": "2025-08-25", "amount_usd": 110.13, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "TRANSIT"}
+{"id": "TXN-104344", "customer_id": "CUS-1223", "date": "2025-08-30", "amount_usd": 121.77, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "TRANSIT"}
+{"id": "TXN-104353", "customer_id": "CUS-1223", "date": "2025-09-04", "amount_usd": 26.41, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-104357", "customer_id": "CUS-1223", "date": "2025-09-09", "amount_usd": 30.8, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "PHARMACY"}
+{"id": "TXN-104359", "customer_id": "CUS-1223", "date": "2025-09-14", "amount_usd": 101.75, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "PHARMACY"}
+{"id": "TXN-104363", "customer_id": "CUS-1223", "date": "2025-09-19", "amount_usd": 31.62, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "TRANSIT"}
+{"id": "TXN-104365", "customer_id": "CUS-1223", "date": "2025-09-24", "amount_usd": 108.58, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-104370", "customer_id": "CUS-1223", "date": "2025-09-29", "amount_usd": 26.09, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-104372", "customer_id": "CUS-1223", "date": "2025-10-04", "amount_usd": 76.91, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "GROCERY"}
+{"id": "TXN-104381", "customer_id": "CUS-1223", "date": "2025-10-09", "amount_usd": 115.11, "direction": "out", "channel": "card", "counterparty_id": null, "memo": "TRANSIT"}
+{"id": "TXN-104390", "customer_id": "CUS-1223", "date": "2025-08-21", "amount_usd": 4650.24, "direction": "in", "channel": "exchange_to_card", "counterparty_id": "CPY-5628", "memo": "CARD LOAD"}
+{"id": "TXN-104396", "customer_id": "CUS-1223", "date": "2025-08-31", "amount_usd": 5015.83, "direction": "in", "channel": "exchange_to_card", "counterparty_id": "CPY-5628", "memo": "CARD LOAD"}
+{"id": "TXN-104398", "customer_id": "CUS-1223", "date": "2025-09-10", "amount_usd": 3780.12, "direction": "in", "channel": "exchange_to_card", "counterparty_id": "CPY-5628", "memo": "CARD LOAD"}
+{"id": "TXN-104406", "customer_id": "CUS-1223", "date": "2025-09-20", "amount_usd": 4275.93, "direction": "in", "channel": "exchange_to_card", "counterparty_id": "CPY-5628", "memo": "CARD LOAD"}
