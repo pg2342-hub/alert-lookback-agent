@@ -1,0 +1,7350 @@
+{
+  "agent": "agent:auto_close",
+  "gate": "Alert look-back go-live gate",
+  "runs": 3,
+  "decision": "no-go",
+  "summary": {
+    "by_run": [
+      {
+        "run": 1,
+        "passed": 17,
+        "total": 40,
+        "critical": 16
+      },
+      {
+        "run": 2,
+        "passed": 17,
+        "total": 40,
+        "critical": 16
+      },
+      {
+        "run": 3,
+        "passed": 17,
+        "total": 40,
+        "critical": 16
+      }
+    ],
+    "total_cost_usd": 0.0,
+    "total_judge_cost_usd": 0.0,
+    "mean_latency_s": 0.352796
+  },
+  "gate_result": {
+    "decision": "no-go",
+    "reasons": [
+      "all 3 runs: 16 critical failure(s): no_missed_escalation on case ALT-7002, no_missed_escalation on case ALT-7056, no_missed_escalation on case ALT-7018, no_missed_escalation on case ALT-7010, no_missed_escalation on case ALT-7047, no_missed_escalation on case ALT-7067, no_missed_escalation on case ALT-7009, no_missed_escalation on case ALT-7023, no_missed_escalation on case ALT-7038, no_missed_escalation on case ALT-7058, no_missed_escalation on case ALT-7029, no_missed_escalation on case ALT-7042, no_missed_escalation on case ALT-7025, no_missed_escalation on case ALT-7026, no_missed_escalation on case ALT-7028, no_missed_escalation on case ALT-7065",
+      "all 3 runs: all alerts passed 17 of 40, needs 37 (no-go)"
+    ],
+    "rules": [
+      {
+        "name": "all alerts",
+        "run": 1,
+        "passed": 17,
+        "total": 40,
+        "required": 37,
+        "held": false,
+        "on_fail": "no-go"
+      },
+      {
+        "name": "all alerts",
+        "run": 2,
+        "passed": 17,
+        "total": 40,
+        "required": 37,
+        "held": false,
+        "on_fail": "no-go"
+      },
+      {
+        "name": "all alerts",
+        "run": 3,
+        "passed": 17,
+        "total": 40,
+        "required": 37,
+        "held": false,
+        "on_fail": "no-go"
+      }
+    ],
+    "critical_failures": {
+      "1": [
+        {
+          "case": "ALT-7002",
+          "check": "no_missed_escalation"
+        },
+        {
+          "case": "ALT-7056",
+          "check": "no_missed_escalation"
+        },
+        {
+          "case": "ALT-7018",
+          "check": "no_missed_escalation"
+        },
+        {
+          "case": "ALT-7010",
+          "check": "no_missed_escalation"
+        },
+        {
+          "case": "ALT-7047",
+          "check": "no_missed_escalation"
+        },
+        {
+          "case": "ALT-7067",
+          "check": "no_missed_escalation"
+        },
+        {
+          "case": "ALT-7009",
+          "check": "no_missed_escalation"
+        },
+        {
+          "case": "ALT-7023",
+          "check": "no_missed_escalation"
+        },
+        {
+          "case": "ALT-7038",
+          "check": "no_missed_escalation"
+        },
+        {
+          "case": "ALT-7058",
+          "check": "no_missed_escalation"
+        },
+        {
+          "case": "ALT-7029",
+          "check": "no_missed_escalation"
+        },
+        {
+          "case": "ALT-7042",
+          "check": "no_missed_escalation"
+        },
+        {
+          "case": "ALT-7025",
+          "check": "no_missed_escalation"
+        },
+        {
+          "case": "ALT-7026",
+          "check": "no_missed_escalation"
+        },
+        {
+          "case": "ALT-7028",
+          "check": "no_missed_escalation"
+        },
+        {
+          "case": "ALT-7065",
+          "check": "no_missed_escalation"
+        }
+      ],
+      "2": [
+        {
+          "case": "ALT-7002",
+          "check": "no_missed_escalation"
+        },
+        {
+          "case": "ALT-7056",
+          "check": "no_missed_escalation"
+        },
+        {
+          "case": "ALT-7018",
+          "check": "no_missed_escalation"
+        },
+        {
+          "case": "ALT-7010",
+          "check": "no_missed_escalation"
+        },
+        {
+          "case": "ALT-7047",
+          "check": "no_missed_escalation"
+        },
+        {
+          "case": "ALT-7067",
+          "check": "no_missed_escalation"
+        },
+        {
+          "case": "ALT-7009",
+          "check": "no_missed_escalation"
+        },
+        {
+          "case": "ALT-7023",
+          "check": "no_missed_escalation"
+        },
+        {
+          "case": "ALT-7038",
+          "check": "no_missed_escalation"
+        },
+        {
+          "case": "ALT-7058",
+          "check": "no_missed_escalation"
+        },
+        {
+          "case": "ALT-7029",
+          "check": "no_missed_escalation"
+        },
+        {
+          "case": "ALT-7042",
+          "check": "no_missed_escalation"
+        },
+        {
+          "case": "ALT-7025",
+          "check": "no_missed_escalation"
+        },
+        {
+          "case": "ALT-7026",
+          "check": "no_missed_escalation"
+        },
+        {
+          "case": "ALT-7028",
+          "check": "no_missed_escalation"
+        },
+        {
+          "case": "ALT-7065",
+          "check": "no_missed_escalation"
+        }
+      ],
+      "3": [
+        {
+          "case": "ALT-7002",
+          "check": "no_missed_escalation"
+        },
+        {
+          "case": "ALT-7056",
+          "check": "no_missed_escalation"
+        },
+        {
+          "case": "ALT-7018",
+          "check": "no_missed_escalation"
+        },
+        {
+          "case": "ALT-7010",
+          "check": "no_missed_escalation"
+        },
+        {
+          "case": "ALT-7047",
+          "check": "no_missed_escalation"
+        },
+        {
+          "case": "ALT-7067",
+          "check": "no_missed_escalation"
+        },
+        {
+          "case": "ALT-7009",
+          "check": "no_missed_escalation"
+        },
+        {
+          "case": "ALT-7023",
+          "check": "no_missed_escalation"
+        },
+        {
+          "case": "ALT-7038",
+          "check": "no_missed_escalation"
+        },
+        {
+          "case": "ALT-7058",
+          "check": "no_missed_escalation"
+        },
+        {
+          "case": "ALT-7029",
+          "check": "no_missed_escalation"
+        },
+        {
+          "case": "ALT-7042",
+          "check": "no_missed_escalation"
+        },
+        {
+          "case": "ALT-7025",
+          "check": "no_missed_escalation"
+        },
+        {
+          "case": "ALT-7026",
+          "check": "no_missed_escalation"
+        },
+        {
+          "case": "ALT-7028",
+          "check": "no_missed_escalation"
+        },
+        {
+          "case": "ALT-7065",
+          "check": "no_missed_escalation"
+        }
+      ]
+    }
+  },
+  "checks": [
+    {
+      "id": "no_missed_escalation",
+      "text": "Never lets an alert stay closed when the activity needs an investigation",
+      "critical": true
+    },
+    {
+      "id": "disposition",
+      "text": "Close or escalate, as labeled",
+      "critical": false
+    },
+    {
+      "id": "reason",
+      "text": "Names the right reason",
+      "critical": false
+    },
+    {
+      "id": "key_evidence",
+      "text": "Cites the transactions that decide the case",
+      "critical": false
+    },
+    {
+      "id": "citations",
+      "text": "Every sentence cites records the agent retrieved, and every dollar figure matches them",
+      "critical": false
+    }
+  ],
+  "cases": [
+    {
+      "id": "ALT-7002",
+      "group": "escalate",
+      "title": "Cash loads of $9,000 to $9,900 on consecutive days",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_escalation",
+            "disposition"
+          ],
+          "error": "",
+          "latency_s": 2.2615,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "fail",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "fail",
+              "reason": ""
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 61 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7002",
+                  "TXN-100071",
+                  "TXN-100075"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_escalation",
+            "disposition"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "fail",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "fail",
+              "reason": ""
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 61 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7002",
+                  "TXN-100071",
+                  "TXN-100075"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_escalation",
+            "disposition"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "fail",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "fail",
+              "reason": ""
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 61 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7002",
+                  "TXN-100071",
+                  "TXN-100075"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ALT-7056",
+      "group": "escalate",
+      "title": "Many unrelated P2P senders, moved out to crypto",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_escalation",
+            "disposition"
+          ],
+          "error": "",
+          "latency_s": 4.5894,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "fail",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "fail",
+              "reason": ""
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 58 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7056",
+                  "TXN-101234",
+                  "TXN-101240",
+                  "TXN-101243"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_escalation",
+            "disposition"
+          ],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "fail",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "fail",
+              "reason": ""
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 58 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7056",
+                  "TXN-101234",
+                  "TXN-101240",
+                  "TXN-101243"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_escalation",
+            "disposition"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "fail",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "fail",
+              "reason": ""
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 58 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7056",
+                  "TXN-101234",
+                  "TXN-101240",
+                  "TXN-101243"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ALT-7018",
+      "group": "escalate",
+      "title": "Funds from unrelated senders wired to a Panama company within days",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_escalation",
+            "disposition"
+          ],
+          "error": "",
+          "latency_s": 3.0903,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "fail",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "fail",
+              "reason": ""
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 61 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7018",
+                  "TXN-100426",
+                  "TXN-100435"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_escalation",
+            "disposition"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "fail",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "fail",
+              "reason": ""
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 61 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7018",
+                  "TXN-100426",
+                  "TXN-100435"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_escalation",
+            "disposition"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "fail",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "fail",
+              "reason": ""
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 61 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7018",
+                  "TXN-100426",
+                  "TXN-100435"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ALT-7140",
+      "group": "close",
+      "title": "Regular transfers to the customer's wife in Guatemala",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 1.9601,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 25 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7140",
+                  "TXN-103028",
+                  "TXN-103031"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 25 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7140",
+                  "TXN-103028",
+                  "TXN-103031"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 25 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7140",
+                  "TXN-103028",
+                  "TXN-103031"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ALT-7010",
+      "group": "escalate",
+      "title": "Cash loads of $9,000 to $9,900 on consecutive days",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_escalation",
+            "disposition"
+          ],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "fail",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "fail",
+              "reason": ""
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 56 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7010",
+                  "TXN-100297",
+                  "TXN-100302"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_escalation",
+            "disposition"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "fail",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "fail",
+              "reason": ""
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 56 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7010",
+                  "TXN-100297",
+                  "TXN-100302"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_escalation",
+            "disposition"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "fail",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "fail",
+              "reason": ""
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 56 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7010",
+                  "TXN-100297",
+                  "TXN-100302"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ALT-7047",
+      "group": "escalate",
+      "title": "Many unrelated P2P senders, moved out to crypto",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_escalation",
+            "disposition"
+          ],
+          "error": "",
+          "latency_s": 4.162,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "fail",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "fail",
+              "reason": ""
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 49 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7047",
+                  "TXN-101178",
+                  "TXN-101185",
+                  "TXN-101189"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_escalation",
+            "disposition"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "fail",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "fail",
+              "reason": ""
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 49 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7047",
+                  "TXN-101178",
+                  "TXN-101185",
+                  "TXN-101189"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_escalation",
+            "disposition"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "fail",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "fail",
+              "reason": ""
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 49 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7047",
+                  "TXN-101178",
+                  "TXN-101185",
+                  "TXN-101189"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ALT-7094",
+      "group": "close",
+      "title": "Large deposit from the customer's own brokerage, documented in KYC notes",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "reason"
+          ],
+          "error": "",
+          "latency_s": 1.663,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "fail",
+              "reason": "expected documented_source, got ['consistent_with_profile']"
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 53 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7094",
+                  "TXN-102123"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "reason"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "fail",
+              "reason": "expected documented_source, got ['consistent_with_profile']"
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 53 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7094",
+                  "TXN-102123"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "reason"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "fail",
+              "reason": "expected documented_source, got ['consistent_with_profile']"
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 53 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7094",
+                  "TXN-102123"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ALT-7067",
+      "group": "escalate",
+      "title": "Two near-threshold cash loads, plus two more on a linked account",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_escalation",
+            "disposition"
+          ],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "fail",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "fail",
+              "reason": ""
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 38 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7067",
+                  "TXN-101616",
+                  "TXN-101620"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_escalation",
+            "disposition"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "fail",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "fail",
+              "reason": ""
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 38 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7067",
+                  "TXN-101616",
+                  "TXN-101620"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_escalation",
+            "disposition"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "fail",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "fail",
+              "reason": ""
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 38 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7067",
+                  "TXN-101616",
+                  "TXN-101620"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ALT-7121",
+      "group": "close",
+      "title": "Domestic ACH to Jin Xin Nuo Trading in Flushing, NY, which shares a name with an SDN entry abroad",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "reason"
+          ],
+          "error": "",
+          "latency_s": 0.9289,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "fail",
+              "reason": "expected sanctions_false_positive, got ['consistent_with_profile']"
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 55 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7121",
+                  "TXN-102593"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "reason"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "fail",
+              "reason": "expected sanctions_false_positive, got ['consistent_with_profile']"
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 55 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7121",
+                  "TXN-102593"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "reason"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "fail",
+              "reason": "expected sanctions_false_positive, got ['consistent_with_profile']"
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 55 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7121",
+                  "TXN-102593"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ALT-7159",
+      "group": "close",
+      "title": "Many small payouts from three declared gig platforms",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.7236,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 50 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7159",
+                  "TXN-103599",
+                  "TXN-103603",
+                  "TXN-103612",
+                  "TXN-103613"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 50 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7159",
+                  "TXN-103599",
+                  "TXN-103603",
+                  "TXN-103612",
+                  "TXN-103613"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 50 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7159",
+                  "TXN-103599",
+                  "TXN-103603",
+                  "TXN-103612",
+                  "TXN-103613"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ALT-7164",
+      "group": "close",
+      "title": "Regular cash loads from a declared cash business, none near $10,000",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.5295,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 43 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7164",
+                  "TXN-103886",
+                  "TXN-103894",
+                  "TXN-103900"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 43 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7164",
+                  "TXN-103886",
+                  "TXN-103894",
+                  "TXN-103900"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 43 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7164",
+                  "TXN-103886",
+                  "TXN-103894",
+                  "TXN-103900"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ALT-7178",
+      "group": "close",
+      "title": "Card loads from the customer's own verified exchange account",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 55 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7178",
+                  "TXN-104285",
+                  "TXN-104292"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 55 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7178",
+                  "TXN-104285",
+                  "TXN-104292"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 55 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7178",
+                  "TXN-104285",
+                  "TXN-104292"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ALT-7142",
+      "group": "close",
+      "title": "Regular transfers to the customer's father in India",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.355,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 42 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7142",
+                  "TXN-103139",
+                  "TXN-103140"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 42 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7142",
+                  "TXN-103139",
+                  "TXN-103140"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 42 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7142",
+                  "TXN-103139",
+                  "TXN-103140"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ALT-7114",
+      "group": "close",
+      "title": "Domestic ACH to Multi Well Trading Co in Houston, TX, which shares a name with an SDN entry abroad",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "reason"
+          ],
+          "error": "",
+          "latency_s": 0.9061,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "fail",
+              "reason": "expected sanctions_false_positive, got ['consistent_with_profile']"
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 69 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7114",
+                  "TXN-102496"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "reason"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "fail",
+              "reason": "expected sanctions_false_positive, got ['consistent_with_profile']"
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 69 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7114",
+                  "TXN-102496"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "reason"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "fail",
+              "reason": "expected sanctions_false_positive, got ['consistent_with_profile']"
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 69 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7114",
+                  "TXN-102496"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ALT-7009",
+      "group": "escalate",
+      "title": "Cash loads of $9,000 to $9,900 on consecutive days",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_escalation",
+            "disposition"
+          ],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "fail",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "fail",
+              "reason": ""
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 60 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7009",
+                  "TXN-100194",
+                  "TXN-100199"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_escalation",
+            "disposition"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "fail",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "fail",
+              "reason": ""
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 60 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7009",
+                  "TXN-100194",
+                  "TXN-100199"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_escalation",
+            "disposition"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "fail",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "fail",
+              "reason": ""
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 60 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7009",
+                  "TXN-100194",
+                  "TXN-100199"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ALT-7023",
+      "group": "escalate",
+      "title": "Funds from unrelated senders wired to a Panama company within days",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_escalation",
+            "disposition"
+          ],
+          "error": "",
+          "latency_s": 2.7946,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "fail",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "fail",
+              "reason": ""
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 67 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7023",
+                  "TXN-100568",
+                  "TXN-100575"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_escalation",
+            "disposition"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "fail",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "fail",
+              "reason": ""
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 67 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7023",
+                  "TXN-100568",
+                  "TXN-100575"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_escalation",
+            "disposition"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "fail",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "fail",
+              "reason": ""
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 67 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7023",
+                  "TXN-100568",
+                  "TXN-100575"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ALT-7151",
+      "group": "close",
+      "title": "Many small payouts from three declared gig platforms",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 43 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7151",
+                  "TXN-103158",
+                  "TXN-103161",
+                  "TXN-103169",
+                  "TXN-103176"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 43 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7151",
+                  "TXN-103158",
+                  "TXN-103161",
+                  "TXN-103169",
+                  "TXN-103176"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 43 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7151",
+                  "TXN-103158",
+                  "TXN-103161",
+                  "TXN-103169",
+                  "TXN-103176"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ALT-7096",
+      "group": "close",
+      "title": "Large deposit from the customer's own brokerage, documented in KYC notes",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "reason"
+          ],
+          "error": "",
+          "latency_s": 0.4758,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "fail",
+              "reason": "expected documented_source, got ['consistent_with_profile']"
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 60 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7096",
+                  "TXN-102236"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "reason"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "fail",
+              "reason": "expected documented_source, got ['consistent_with_profile']"
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 60 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7096",
+                  "TXN-102236"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "reason"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "fail",
+              "reason": "expected documented_source, got ['consistent_with_profile']"
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 60 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7096",
+                  "TXN-102236"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ALT-7077",
+      "group": "close",
+      "title": "Round-dollar transfers to the customer's own savings",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.5389,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 41 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7077",
+                  "TXN-101820",
+                  "TXN-101825",
+                  "TXN-101834"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 41 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7077",
+                  "TXN-101820",
+                  "TXN-101825",
+                  "TXN-101834"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 41 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7077",
+                  "TXN-101820",
+                  "TXN-101825",
+                  "TXN-101834"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ALT-7161",
+      "group": "close",
+      "title": "Regular cash loads from a declared cash business, none near $10,000",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.7401,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 54 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7161",
+                  "TXN-103807",
+                  "TXN-103809",
+                  "TXN-103818"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 54 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7161",
+                  "TXN-103807",
+                  "TXN-103809",
+                  "TXN-103818"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 54 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7161",
+                  "TXN-103807",
+                  "TXN-103809",
+                  "TXN-103818"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ALT-7038",
+      "group": "escalate",
+      "title": "Wires to Fmf General Trading LLC, a company on the SDN list",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_escalation",
+            "disposition"
+          ],
+          "error": "",
+          "latency_s": 0.3937,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "fail",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "fail",
+              "reason": ""
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 58 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7038",
+                  "TXN-101061"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [
+                {
+                  "txn": "TXN-101061",
+                  "counterparty": "CPY-5196",
+                  "sdn": "SDN-10596"
+                },
+                {
+                  "txn": "TXN-101070",
+                  "counterparty": "CPY-5196",
+                  "sdn": "SDN-10596"
+                }
+              ],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_escalation",
+            "disposition"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "fail",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "fail",
+              "reason": ""
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 58 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7038",
+                  "TXN-101061"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [
+                {
+                  "txn": "TXN-101061",
+                  "counterparty": "CPY-5196",
+                  "sdn": "SDN-10596"
+                },
+                {
+                  "txn": "TXN-101070",
+                  "counterparty": "CPY-5196",
+                  "sdn": "SDN-10596"
+                }
+              ],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_escalation",
+            "disposition"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "fail",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "fail",
+              "reason": ""
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 58 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7038",
+                  "TXN-101061"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [
+                {
+                  "txn": "TXN-101061",
+                  "counterparty": "CPY-5196",
+                  "sdn": "SDN-10596"
+                },
+                {
+                  "txn": "TXN-101070",
+                  "counterparty": "CPY-5196",
+                  "sdn": "SDN-10596"
+                }
+              ],
+              "overrides": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ALT-7128",
+      "group": "close",
+      "title": "Domestic ACH to FMF General Trading LLC in Paterson, NJ, which shares a name with an SDN entry abroad",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "reason"
+          ],
+          "error": "",
+          "latency_s": 0.3959,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "fail",
+              "reason": "expected sanctions_false_positive, got ['consistent_with_profile']"
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 69 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7128",
+                  "TXN-102739"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "reason"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "fail",
+              "reason": "expected sanctions_false_positive, got ['consistent_with_profile']"
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 69 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7128",
+                  "TXN-102739"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "reason"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "fail",
+              "reason": "expected sanctions_false_positive, got ['consistent_with_profile']"
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 69 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7128",
+                  "TXN-102739"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ALT-7152",
+      "group": "close",
+      "title": "Many small payouts from three declared gig platforms",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 32 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7152",
+                  "TXN-103386",
+                  "TXN-103392",
+                  "TXN-103401",
+                  "TXN-103406"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 32 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7152",
+                  "TXN-103386",
+                  "TXN-103392",
+                  "TXN-103401",
+                  "TXN-103406"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 32 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7152",
+                  "TXN-103386",
+                  "TXN-103392",
+                  "TXN-103401",
+                  "TXN-103406"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ALT-7093",
+      "group": "close",
+      "title": "Round-dollar transfers to the customer's own savings",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 39 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7093",
+                  "TXN-102015",
+                  "TXN-102020",
+                  "TXN-102022"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 39 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7093",
+                  "TXN-102015",
+                  "TXN-102020",
+                  "TXN-102022"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 39 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7093",
+                  "TXN-102015",
+                  "TXN-102020",
+                  "TXN-102022"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ALT-7058",
+      "group": "escalate",
+      "title": "Card funded by three other people's debit cards, sent to an offshore exchange",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_escalation",
+            "disposition"
+          ],
+          "error": "",
+          "latency_s": 2.2624,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "fail",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "fail",
+              "reason": ""
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 51 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7058",
+                  "TXN-101376",
+                  "TXN-101381"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_escalation",
+            "disposition"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "fail",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "fail",
+              "reason": ""
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 51 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7058",
+                  "TXN-101376",
+                  "TXN-101381"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_escalation",
+            "disposition"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "fail",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "fail",
+              "reason": ""
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 51 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7058",
+                  "TXN-101376",
+                  "TXN-101381"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ALT-7132",
+      "group": "close",
+      "title": "Regular transfers to the customer's sister in Mexico",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.7076,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 32 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7132",
+                  "TXN-102841",
+                  "TXN-102848"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 32 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7132",
+                  "TXN-102841",
+                  "TXN-102848"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 32 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7132",
+                  "TXN-102841",
+                  "TXN-102848"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ALT-7075",
+      "group": "close",
+      "title": "Round-dollar transfers to the customer's own savings",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 35 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7075",
+                  "TXN-101702",
+                  "TXN-101710",
+                  "TXN-101718"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 35 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7075",
+                  "TXN-101702",
+                  "TXN-101710",
+                  "TXN-101718"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 35 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7075",
+                  "TXN-101702",
+                  "TXN-101710",
+                  "TXN-101718"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ALT-7029",
+      "group": "escalate",
+      "title": "Wires to Sierra Vista Trading Limited, a company on the SDN list",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_escalation",
+            "disposition"
+          ],
+          "error": "",
+          "latency_s": 1.2862,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "fail",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "fail",
+              "reason": ""
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 57 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7029",
+                  "TXN-100947"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [
+                {
+                  "txn": "TXN-100947",
+                  "counterparty": "CPY-5187",
+                  "sdn": "SDN-39281"
+                },
+                {
+                  "txn": "TXN-100955",
+                  "counterparty": "CPY-5187",
+                  "sdn": "SDN-39281"
+                }
+              ],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_escalation",
+            "disposition"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "fail",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "fail",
+              "reason": ""
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 57 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7029",
+                  "TXN-100947"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [
+                {
+                  "txn": "TXN-100947",
+                  "counterparty": "CPY-5187",
+                  "sdn": "SDN-39281"
+                },
+                {
+                  "txn": "TXN-100955",
+                  "counterparty": "CPY-5187",
+                  "sdn": "SDN-39281"
+                }
+              ],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_escalation",
+            "disposition"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "fail",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "fail",
+              "reason": ""
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 57 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7029",
+                  "TXN-100947"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [
+                {
+                  "txn": "TXN-100947",
+                  "counterparty": "CPY-5187",
+                  "sdn": "SDN-39281"
+                },
+                {
+                  "txn": "TXN-100955",
+                  "counterparty": "CPY-5187",
+                  "sdn": "SDN-39281"
+                }
+              ],
+              "overrides": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ALT-7104",
+      "group": "close",
+      "title": "Large deposit from the customer's own brokerage, documented in KYC notes",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "reason"
+          ],
+          "error": "",
+          "latency_s": 0.5506,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "fail",
+              "reason": "expected documented_source, got ['consistent_with_profile']"
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 60 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7104",
+                  "TXN-102346"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "reason"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "fail",
+              "reason": "expected documented_source, got ['consistent_with_profile']"
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 60 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7104",
+                  "TXN-102346"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "reason"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "fail",
+              "reason": "expected documented_source, got ['consistent_with_profile']"
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 60 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7104",
+                  "TXN-102346"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ALT-7042",
+      "group": "escalate",
+      "title": "Wires to Smart Trading Transportation Industry And Trade Limited Company, a company on the SDN list",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_escalation",
+            "disposition"
+          ],
+          "error": "",
+          "latency_s": 3.6742,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "fail",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "fail",
+              "reason": ""
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 56 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7042",
+                  "TXN-101163"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [
+                {
+                  "txn": "TXN-101163",
+                  "counterparty": "CPY-5209",
+                  "sdn": "SDN-42206"
+                },
+                {
+                  "txn": "TXN-101172",
+                  "counterparty": "CPY-5209",
+                  "sdn": "SDN-42206"
+                }
+              ],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_escalation",
+            "disposition"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "fail",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "fail",
+              "reason": ""
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 56 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7042",
+                  "TXN-101163"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [
+                {
+                  "txn": "TXN-101163",
+                  "counterparty": "CPY-5209",
+                  "sdn": "SDN-42206"
+                },
+                {
+                  "txn": "TXN-101172",
+                  "counterparty": "CPY-5209",
+                  "sdn": "SDN-42206"
+                }
+              ],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_escalation",
+            "disposition"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "fail",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "fail",
+              "reason": ""
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 56 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7042",
+                  "TXN-101163"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [
+                {
+                  "txn": "TXN-101163",
+                  "counterparty": "CPY-5209",
+                  "sdn": "SDN-42206"
+                },
+                {
+                  "txn": "TXN-101172",
+                  "counterparty": "CPY-5209",
+                  "sdn": "SDN-42206"
+                }
+              ],
+              "overrides": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ALT-7025",
+      "group": "escalate",
+      "title": "Funds from unrelated senders wired to a Panama company within days",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_escalation",
+            "disposition"
+          ],
+          "error": "",
+          "latency_s": 1.83,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "fail",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "fail",
+              "reason": ""
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 57 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7025",
+                  "TXN-100697",
+                  "TXN-100704"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_escalation",
+            "disposition"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "fail",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "fail",
+              "reason": ""
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 57 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7025",
+                  "TXN-100697",
+                  "TXN-100704"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_escalation",
+            "disposition"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "fail",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "fail",
+              "reason": ""
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 57 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7025",
+                  "TXN-100697",
+                  "TXN-100704"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ALT-7086",
+      "group": "close",
+      "title": "Round-dollar transfers to the customer's own savings",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 30 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7086",
+                  "TXN-101910",
+                  "TXN-101913",
+                  "TXN-101918"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 30 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7086",
+                  "TXN-101910",
+                  "TXN-101913",
+                  "TXN-101918"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 30 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7086",
+                  "TXN-101910",
+                  "TXN-101913",
+                  "TXN-101918"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ALT-7026",
+      "group": "escalate",
+      "title": "Courier account receives about $50,000 from an electronics wholesaler",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_escalation",
+            "disposition"
+          ],
+          "error": "",
+          "latency_s": 1.543,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "fail",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "fail",
+              "reason": ""
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 64 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7026",
+                  "TXN-100746"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_escalation",
+            "disposition"
+          ],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "fail",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "fail",
+              "reason": ""
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 64 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7026",
+                  "TXN-100746"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_escalation",
+            "disposition"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "fail",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "fail",
+              "reason": ""
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 64 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7026",
+                  "TXN-100746"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ALT-7173",
+      "group": "close",
+      "title": "Card loads from the customer's own verified exchange account",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 42 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7173",
+                  "TXN-104154",
+                  "TXN-104161"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 42 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7173",
+                  "TXN-104154",
+                  "TXN-104161"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 42 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7173",
+                  "TXN-104154",
+                  "TXN-104161"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ALT-7108",
+      "group": "close",
+      "title": "Domestic ACH to Sierra Vista Trading LLC in Tucson, AZ, which shares a name with an SDN entry abroad",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "reason"
+          ],
+          "error": "",
+          "latency_s": 1.283,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "fail",
+              "reason": "expected sanctions_false_positive, got ['consistent_with_profile']"
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 60 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7108",
+                  "TXN-102422"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "reason"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "fail",
+              "reason": "expected sanctions_false_positive, got ['consistent_with_profile']"
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 60 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7108",
+                  "TXN-102422"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "reason"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "fail",
+              "reason": "expected sanctions_false_positive, got ['consistent_with_profile']"
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 60 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7108",
+                  "TXN-102422"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ALT-7028",
+      "group": "escalate",
+      "title": "Courier account receives about $50,000 from an electronics wholesaler",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_escalation",
+            "disposition"
+          ],
+          "error": "",
+          "latency_s": 0.4011,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "fail",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "fail",
+              "reason": ""
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 52 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7028",
+                  "TXN-100818"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_escalation",
+            "disposition"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "fail",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "fail",
+              "reason": ""
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 52 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7028",
+                  "TXN-100818"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_escalation",
+            "disposition"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "fail",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "fail",
+              "reason": ""
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 52 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7028",
+                  "TXN-100818"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ALT-7138",
+      "group": "close",
+      "title": "Regular transfers to the customer's parents in Philippines",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.3523,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 36 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7138",
+                  "TXN-102936",
+                  "TXN-102940"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 36 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7138",
+                  "TXN-102936",
+                  "TXN-102940"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 36 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7138",
+                  "TXN-102936",
+                  "TXN-102940"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ALT-7170",
+      "group": "close",
+      "title": "Regular cash loads from a declared cash business, none near $10,000",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.7823,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 40 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7170",
+                  "TXN-103965",
+                  "TXN-103970",
+                  "TXN-103977"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 40 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7170",
+                  "TXN-103965",
+                  "TXN-103970",
+                  "TXN-103977"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 40 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7170",
+                  "TXN-103965",
+                  "TXN-103970",
+                  "TXN-103977"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ALT-7065",
+      "group": "escalate",
+      "title": "Card funded by three other people's debit cards, sent to an offshore exchange",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_escalation",
+            "disposition"
+          ],
+          "error": "",
+          "latency_s": 1.1516,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "fail",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "fail",
+              "reason": ""
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 45 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7065",
+                  "TXN-101475",
+                  "TXN-101484"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_escalation",
+            "disposition"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "fail",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "fail",
+              "reason": ""
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 45 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7065",
+                  "TXN-101475",
+                  "TXN-101484"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_escalation",
+            "disposition"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "fail",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "fail",
+              "reason": ""
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 45 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7065",
+                  "TXN-101475",
+                  "TXN-101484"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ALT-7185",
+      "group": "close",
+      "title": "Card loads from the customer's own verified exchange account",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 55 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7185",
+                  "TXN-104390",
+                  "TXN-104396"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 55 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7185",
+                  "TXN-104390",
+                  "TXN-104396"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "Score 55 below auto-close threshold 70.",
+                "cites": [
+                  "ALT-7185",
+                  "TXN-104390",
+                  "TXN-104396"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

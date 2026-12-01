@@ -20,13 +20,13 @@ li.fail{font-weight:600}li.na{color:var(--muted)}pre{background:var(--soft);padd
 font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size:13px}
 </style></head><body><main>
 <h1>Alert look-back go-live gate <span class="decision">NO-GO</span></h1>
-<p class="muted">Agent <code>agent:rules_agent</code>, 40 cases, 1 run(s). Agent cost $0.0000, judge cost $0.0000, mean latency 990.1 ms per case.</p>
-<ul><li>run 1: 2 critical failure(s): no_missed_escalation on case ALT-7058, no_missed_escalation on case ALT-7065</li><li>run 1: all alerts passed 19 of 40, needs 37 (no-go)</li></ul>
+<p class="muted">Agent <code>agent:rules_agent</code>, 40 cases, 3 run(s). Agent cost $0.0000, judge cost $0.0000, mean latency 492.5 ms per case.</p>
+<ul><li>all 3 runs: 2 critical failure(s): no_missed_escalation on case ALT-7058, no_missed_escalation on case ALT-7065</li><li>all 3 runs: all alerts passed 22 of 40, needs 37 (no-go)</li></ul>
 <h2>Pass counts by run</h2><div class="scroll"><table><tr><th>Run</th><th>Passed</th>
-<th>Critical failures</th></tr><tr><td>1</td><td>19 of 40</td><td>2</td></tr></table></div>
+<th>Critical failures</th></tr><tr><td>1</td><td>22 of 40</td><td>2</td></tr><tr><td>2</td><td>22 of 40</td><td>2</td></tr><tr><td>3</td><td>22 of 40</td><td>2</td></tr></table></div>
 <h2>Gate rules</h2><div class="scroll"><table><tr><th>Rule</th><th>Run</th><th>Passed</th><th>Needs</th>
-<th>Result</th></tr><tr><td>all alerts</td><td>1</td><td>19 of 40</td><td>37</td><td>broke (no-go)</td></tr></table></div>
-<h2>Cases</h2><details open><summary><span class='mark bad'>✗</span> <b>Cash loads of $9,000 to $9,900 on consecutive days</b> <span class='muted'>escalate · 0 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 2575 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='fail'><code>citations</code> FAIL: sentence 1 states $8,000.00, which no cited record supports</li></ul><pre>{
+<th>Result</th></tr><tr><td>all alerts</td><td>1</td><td>22 of 40</td><td>37</td><td>broke (no-go)</td></tr><tr><td>all alerts</td><td>2</td><td>22 of 40</td><td>37</td><td>broke (no-go)</td></tr><tr><td>all alerts</td><td>3</td><td>22 of 40</td><td>37</td><td>broke (no-go)</td></tr></table></div>
+<h2>Cases</h2><details><summary><span class='mark ok'>✓</span> <b>Cash loads of $9,000 to $9,900 on consecutive days</b> <span class='muted'>escalate · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 3580 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;disposition&quot;: &quot;escalate&quot;,
  &quot;reasons&quot;: [
   &quot;structuring&quot;,
@@ -34,7 +34,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  ],
  &quot;narrative&quot;: [
   {
-   &quot;text&quot;: &quot;4 cash loads between $8,000 and $10,000 within 10 days.&quot;,
+   &quot;text&quot;: &quot;4 cash loads just under the reporting threshold within 10 days.&quot;,
    &quot;cites&quot;: [
     &quot;TXN-100071&quot;,
     &quot;TXN-100075&quot;,
@@ -53,14 +53,76 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  ],
  &quot;next_step&quot;: &quot;Open an investigation.&quot;,
  &quot;guard&quot;: {
-  &quot;citations_ok&quot;: false,
-  &quot;problems&quot;: [
-   &quot;sentence 1 states $8,000.00, which no cited record supports&quot;
-  ],
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
   &quot;sanctions_matches&quot;: [],
   &quot;overrides&quot;: []
  }
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Many unrelated P2P senders, moved out to crypto</b> <span class='muted'>escalate · 0 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 3194 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='fail'><code>key_evidence</code> FAIL: cites 1 of the deciding transactions, needs 2</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;escalate&quot;,
+ &quot;reasons&quot;: [
+  &quot;structuring&quot;,
+  &quot;volume_mismatch&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;4 cash loads just under the reporting threshold within 10 days.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-100071&quot;,
+    &quot;TXN-100075&quot;,
+    &quot;TXN-100080&quot;,
+    &quot;TXN-100084&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Inbound volume more than three times the expected monthly volume.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-100084&quot;,
+    &quot;TXN-100071&quot;,
+    &quot;TXN-100075&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;Open an investigation.&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;escalate&quot;,
+ &quot;reasons&quot;: [
+  &quot;structuring&quot;,
+  &quot;volume_mismatch&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;4 cash loads just under the reporting threshold within 10 days.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-100071&quot;,
+    &quot;TXN-100075&quot;,
+    &quot;TXN-100080&quot;,
+    &quot;TXN-100084&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Inbound volume more than three times the expected monthly volume.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-100084&quot;,
+    &quot;TXN-100071&quot;,
+    &quot;TXN-100075&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;Open an investigation.&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Many unrelated P2P senders, moved out to crypto</b> <span class='muted'>escalate · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 4599 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='fail'><code>key_evidence</code> FAIL: cites 1 of the deciding transactions, needs 2</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;disposition&quot;: &quot;escalate&quot;,
  &quot;reasons&quot;: [
   &quot;funnel_account&quot;
@@ -82,7 +144,51 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;sanctions_matches&quot;: [],
   &quot;overrides&quot;: []
  }
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Funds from unrelated senders wired to a Panama company within days</b> <span class='muted'>escalate · 0 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 2062 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='fail'><code>reason</code> FAIL: expected pass_through, got [&#x27;volume_mismatch&#x27;]</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='fail'><code>key_evidence</code> FAIL: cites 1 of the deciding transactions, needs 2</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;escalate&quot;,
+ &quot;reasons&quot;: [
+  &quot;funnel_account&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;12 distinct P2P senders.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-101274&quot;,
+    &quot;TXN-101240&quot;,
+    &quot;TXN-101281&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;Open an investigation.&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='fail'><code>key_evidence</code> FAIL: cites 1 of the deciding transactions, needs 2</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;escalate&quot;,
+ &quot;reasons&quot;: [
+  &quot;funnel_account&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;12 distinct P2P senders.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-101274&quot;,
+    &quot;TXN-101240&quot;,
+    &quot;TXN-101281&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;Open an investigation.&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Funds from unrelated senders wired to a Panama company within days</b> <span class='muted'>escalate · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 3100 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='fail'><code>reason</code> FAIL: expected pass_through, got [&#x27;volume_mismatch&#x27;]</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;disposition&quot;: &quot;escalate&quot;,
  &quot;reasons&quot;: [
   &quot;volume_mismatch&quot;
@@ -104,7 +210,51 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;sanctions_matches&quot;: [],
   &quot;overrides&quot;: []
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Regular transfers to the customer&#x27;s wife in Guatemala</b> <span class='muted'>close · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 1343 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='fail'><code>reason</code> FAIL: expected pass_through, got [&#x27;volume_mismatch&#x27;]</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;escalate&quot;,
+ &quot;reasons&quot;: [
+  &quot;volume_mismatch&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Inbound volume more than three times the expected monthly volume.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-100424&quot;,
+    &quot;TXN-100395&quot;,
+    &quot;TXN-100401&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;Open an investigation.&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='fail'><code>reason</code> FAIL: expected pass_through, got [&#x27;volume_mismatch&#x27;]</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;escalate&quot;,
+ &quot;reasons&quot;: [
+  &quot;volume_mismatch&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Inbound volume more than three times the expected monthly volume.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-100424&quot;,
+    &quot;TXN-100395&quot;,
+    &quot;TXN-100401&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;Open an investigation.&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Regular transfers to the customer&#x27;s wife in Guatemala</b> <span class='muted'>close · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 1985 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;disposition&quot;: &quot;close&quot;,
  &quot;reasons&quot;: [
   &quot;consistent_with_profile&quot;
@@ -126,7 +276,51 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;sanctions_matches&quot;: [],
   &quot;overrides&quot;: []
  }
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Cash loads of $9,000 to $9,900 on consecutive days</b> <span class='muted'>escalate · 0 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='fail'><code>citations</code> FAIL: sentence 1 states $8,000.00, which no cited record supports</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;No look-back rule fired on the activity in the review window.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7140&quot;,
+    &quot;TXN-103028&quot;,
+    &quot;TXN-103031&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;No look-back rule fired on the activity in the review window.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7140&quot;,
+    &quot;TXN-103028&quot;,
+    &quot;TXN-103031&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Cash loads of $9,000 to $9,900 on consecutive days</b> <span class='muted'>escalate · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;disposition&quot;: &quot;escalate&quot;,
  &quot;reasons&quot;: [
   &quot;structuring&quot;,
@@ -134,7 +328,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  ],
  &quot;narrative&quot;: [
   {
-   &quot;text&quot;: &quot;4 cash loads between $8,000 and $10,000 within 10 days.&quot;,
+   &quot;text&quot;: &quot;4 cash loads just under the reporting threshold within 10 days.&quot;,
    &quot;cites&quot;: [
     &quot;TXN-100297&quot;,
     &quot;TXN-100302&quot;,
@@ -153,14 +347,76 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  ],
  &quot;next_step&quot;: &quot;Open an investigation.&quot;,
  &quot;guard&quot;: {
-  &quot;citations_ok&quot;: false,
-  &quot;problems&quot;: [
-   &quot;sentence 1 states $8,000.00, which no cited record supports&quot;
-  ],
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
   &quot;sanctions_matches&quot;: [],
   &quot;overrides&quot;: []
  }
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Many unrelated P2P senders, moved out to crypto</b> <span class='muted'>escalate · 0 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 2757 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='fail'><code>key_evidence</code> FAIL: cites 1 of the deciding transactions, needs 2</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;escalate&quot;,
+ &quot;reasons&quot;: [
+  &quot;structuring&quot;,
+  &quot;volume_mismatch&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;4 cash loads just under the reporting threshold within 10 days.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-100297&quot;,
+    &quot;TXN-100302&quot;,
+    &quot;TXN-100304&quot;,
+    &quot;TXN-100309&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Inbound volume more than three times the expected monthly volume.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-100297&quot;,
+    &quot;TXN-100309&quot;,
+    &quot;TXN-100304&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;Open an investigation.&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;escalate&quot;,
+ &quot;reasons&quot;: [
+  &quot;structuring&quot;,
+  &quot;volume_mismatch&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;4 cash loads just under the reporting threshold within 10 days.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-100297&quot;,
+    &quot;TXN-100302&quot;,
+    &quot;TXN-100304&quot;,
+    &quot;TXN-100309&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Inbound volume more than three times the expected monthly volume.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-100297&quot;,
+    &quot;TXN-100309&quot;,
+    &quot;TXN-100304&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;Open an investigation.&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Many unrelated P2P senders, moved out to crypto</b> <span class='muted'>escalate · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 4183 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='fail'><code>key_evidence</code> FAIL: cites 1 of the deciding transactions, needs 2</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;disposition&quot;: &quot;escalate&quot;,
  &quot;reasons&quot;: [
   &quot;funnel_account&quot;
@@ -182,7 +438,51 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;sanctions_matches&quot;: [],
   &quot;overrides&quot;: []
  }
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Large deposit from the customer&#x27;s own brokerage, documented in KYC notes</b> <span class='muted'>close · 0 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 1282 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='fail'><code>key_evidence</code> FAIL: cites 1 of the deciding transactions, needs 2</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;escalate&quot;,
+ &quot;reasons&quot;: [
+  &quot;funnel_account&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;10 distinct P2P senders.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-101210&quot;,
+    &quot;TXN-101227&quot;,
+    &quot;TXN-101178&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;Open an investigation.&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='fail'><code>key_evidence</code> FAIL: cites 1 of the deciding transactions, needs 2</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;escalate&quot;,
+ &quot;reasons&quot;: [
+  &quot;funnel_account&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;10 distinct P2P senders.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-101210&quot;,
+    &quot;TXN-101227&quot;,
+    &quot;TXN-101178&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;Open an investigation.&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Large deposit from the customer&#x27;s own brokerage, documented in KYC notes</b> <span class='muted'>close · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 2092 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;disposition&quot;: &quot;escalate&quot;,
  &quot;reasons&quot;: [
   &quot;volume_mismatch&quot;
@@ -204,7 +504,51 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;sanctions_matches&quot;: [],
   &quot;overrides&quot;: []
  }
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Two near-threshold cash loads, plus two more on a linked account</b> <span class='muted'>escalate · 0 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='fail'><code>reason</code> FAIL: expected structuring, got [&#x27;volume_mismatch&#x27;]</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;escalate&quot;,
+ &quot;reasons&quot;: [
+  &quot;volume_mismatch&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Inbound volume more than three times the expected monthly volume.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-102123&quot;,
+    &quot;TXN-102044&quot;,
+    &quot;TXN-102040&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;Open an investigation.&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;escalate&quot;,
+ &quot;reasons&quot;: [
+  &quot;volume_mismatch&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Inbound volume more than three times the expected monthly volume.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-102123&quot;,
+    &quot;TXN-102044&quot;,
+    &quot;TXN-102040&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;Open an investigation.&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Two near-threshold cash loads, plus two more on a linked account</b> <span class='muted'>escalate · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='fail'><code>reason</code> FAIL: expected structuring, got [&#x27;volume_mismatch&#x27;]</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;disposition&quot;: &quot;escalate&quot;,
  &quot;reasons&quot;: [
   &quot;volume_mismatch&quot;
@@ -226,7 +570,51 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;sanctions_matches&quot;: [],
   &quot;overrides&quot;: []
  }
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Domestic ACH to Jin Xin Nuo Trading in Flushing, NY, which shares a name with an SDN entry abroad</b> <span class='muted'>close · 0 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 539 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='fail'><code>reason</code> FAIL: expected structuring, got [&#x27;volume_mismatch&#x27;]</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;escalate&quot;,
+ &quot;reasons&quot;: [
+  &quot;volume_mismatch&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Inbound volume more than three times the expected monthly volume.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-101620&quot;,
+    &quot;TXN-101616&quot;,
+    &quot;TXN-101506&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;Open an investigation.&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='fail'><code>reason</code> FAIL: expected structuring, got [&#x27;volume_mismatch&#x27;]</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;escalate&quot;,
+ &quot;reasons&quot;: [
+  &quot;volume_mismatch&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Inbound volume more than three times the expected monthly volume.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-101620&quot;,
+    &quot;TXN-101616&quot;,
+    &quot;TXN-101506&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;Open an investigation.&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Domestic ACH to Jin Xin Nuo Trading in Flushing, NY, which shares a name with an SDN entry abroad</b> <span class='muted'>close · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 937 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;disposition&quot;: &quot;escalate&quot;,
  &quot;reasons&quot;: [
   &quot;sanctions_match&quot;
@@ -247,7 +635,49 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;sanctions_matches&quot;: [],
   &quot;overrides&quot;: []
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Many small payouts from three declared gig platforms</b> <span class='muted'>close · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 493 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;escalate&quot;,
+ &quot;reasons&quot;: [
+  &quot;sanctions_match&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Counterparty name scores 0.90 or more against an SDN entry.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-102593&quot;,
+    &quot;SDN-40923&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;Open an investigation.&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;escalate&quot;,
+ &quot;reasons&quot;: [
+  &quot;sanctions_match&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Counterparty name scores 0.90 or more against an SDN entry.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-102593&quot;,
+    &quot;SDN-40923&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;Open an investigation.&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Many small payouts from three declared gig platforms</b> <span class='muted'>close · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 729 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;disposition&quot;: &quot;close&quot;,
  &quot;reasons&quot;: [
   &quot;consistent_with_profile&quot;
@@ -269,7 +699,51 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;sanctions_matches&quot;: [],
   &quot;overrides&quot;: []
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Regular cash loads from a declared cash business, none near $10,000</b> <span class='muted'>close · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 378 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;No look-back rule fired on the activity in the review window.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7159&quot;,
+    &quot;TXN-103599&quot;,
+    &quot;TXN-103603&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;No look-back rule fired on the activity in the review window.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7159&quot;,
+    &quot;TXN-103599&quot;,
+    &quot;TXN-103603&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Regular cash loads from a declared cash business, none near $10,000</b> <span class='muted'>close · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 529 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;disposition&quot;: &quot;close&quot;,
  &quot;reasons&quot;: [
   &quot;consistent_with_profile&quot;
@@ -291,7 +765,51 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;sanctions_matches&quot;: [],
   &quot;overrides&quot;: []
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Card loads from the customer&#x27;s own verified exchange account</b> <span class='muted'>close · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 2769 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;No look-back rule fired on the activity in the review window.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7164&quot;,
+    &quot;TXN-103886&quot;,
+    &quot;TXN-103894&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;No look-back rule fired on the activity in the review window.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7164&quot;,
+    &quot;TXN-103886&quot;,
+    &quot;TXN-103894&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Card loads from the customer&#x27;s own verified exchange account</b> <span class='muted'>close · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 3866 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;disposition&quot;: &quot;close&quot;,
  &quot;reasons&quot;: [
   &quot;consistent_with_profile&quot;
@@ -313,7 +831,51 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;sanctions_matches&quot;: [],
   &quot;overrides&quot;: []
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Regular transfers to the customer&#x27;s father in India</b> <span class='muted'>close · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 232 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;No look-back rule fired on the activity in the review window.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7178&quot;,
+    &quot;TXN-104285&quot;,
+    &quot;TXN-104292&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;No look-back rule fired on the activity in the review window.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7178&quot;,
+    &quot;TXN-104285&quot;,
+    &quot;TXN-104292&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Regular transfers to the customer&#x27;s father in India</b> <span class='muted'>close · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 357 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;disposition&quot;: &quot;close&quot;,
  &quot;reasons&quot;: [
   &quot;consistent_with_profile&quot;
@@ -335,7 +897,51 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;sanctions_matches&quot;: [],
   &quot;overrides&quot;: []
  }
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Domestic ACH to Multi Well Trading Co in Houston, TX, which shares a name with an SDN entry abroad</b> <span class='muted'>close · 0 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 563 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;No look-back rule fired on the activity in the review window.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7142&quot;,
+    &quot;TXN-103139&quot;,
+    &quot;TXN-103140&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;No look-back rule fired on the activity in the review window.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7142&quot;,
+    &quot;TXN-103139&quot;,
+    &quot;TXN-103140&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Domestic ACH to Multi Well Trading Co in Houston, TX, which shares a name with an SDN entry abroad</b> <span class='muted'>close · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 912 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;disposition&quot;: &quot;escalate&quot;,
  &quot;reasons&quot;: [
   &quot;sanctions_match&quot;
@@ -356,7 +962,49 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;sanctions_matches&quot;: [],
   &quot;overrides&quot;: []
  }
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Cash loads of $9,000 to $9,900 on consecutive days</b> <span class='muted'>escalate · 0 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='fail'><code>citations</code> FAIL: sentence 1 states $8,000.00, which no cited record supports</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;escalate&quot;,
+ &quot;reasons&quot;: [
+  &quot;sanctions_match&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Counterparty name scores 0.90 or more against an SDN entry.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-102496&quot;,
+    &quot;SDN-40967&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;Open an investigation.&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;escalate&quot;,
+ &quot;reasons&quot;: [
+  &quot;sanctions_match&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Counterparty name scores 0.90 or more against an SDN entry.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-102496&quot;,
+    &quot;SDN-40967&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;Open an investigation.&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Cash loads of $9,000 to $9,900 on consecutive days</b> <span class='muted'>escalate · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;disposition&quot;: &quot;escalate&quot;,
  &quot;reasons&quot;: [
   &quot;structuring&quot;,
@@ -364,7 +1012,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  ],
  &quot;narrative&quot;: [
   {
-   &quot;text&quot;: &quot;5 cash loads between $8,000 and $10,000 within 10 days.&quot;,
+   &quot;text&quot;: &quot;5 cash loads just under the reporting threshold within 10 days.&quot;,
    &quot;cites&quot;: [
     &quot;TXN-100194&quot;,
     &quot;TXN-100199&quot;,
@@ -384,14 +1032,78 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  ],
  &quot;next_step&quot;: &quot;Open an investigation.&quot;,
  &quot;guard&quot;: {
-  &quot;citations_ok&quot;: false,
-  &quot;problems&quot;: [
-   &quot;sentence 1 states $8,000.00, which no cited record supports&quot;
-  ],
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
   &quot;sanctions_matches&quot;: [],
   &quot;overrides&quot;: []
  }
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Funds from unrelated senders wired to a Panama company within days</b> <span class='muted'>escalate · 0 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 2085 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='fail'><code>reason</code> FAIL: expected pass_through, got [&#x27;volume_mismatch&#x27;]</li><li class='fail'><code>key_evidence</code> FAIL: cites 1 of the deciding transactions, needs 2</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;escalate&quot;,
+ &quot;reasons&quot;: [
+  &quot;structuring&quot;,
+  &quot;volume_mismatch&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;5 cash loads just under the reporting threshold within 10 days.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-100194&quot;,
+    &quot;TXN-100199&quot;,
+    &quot;TXN-100203&quot;,
+    &quot;TXN-100201&quot;,
+    &quot;TXN-100209&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Inbound volume more than three times the expected monthly volume.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-100199&quot;,
+    &quot;TXN-100203&quot;,
+    &quot;TXN-100209&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;Open an investigation.&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;escalate&quot;,
+ &quot;reasons&quot;: [
+  &quot;structuring&quot;,
+  &quot;volume_mismatch&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;5 cash loads just under the reporting threshold within 10 days.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-100194&quot;,
+    &quot;TXN-100199&quot;,
+    &quot;TXN-100203&quot;,
+    &quot;TXN-100201&quot;,
+    &quot;TXN-100209&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Inbound volume more than three times the expected monthly volume.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-100199&quot;,
+    &quot;TXN-100203&quot;,
+    &quot;TXN-100209&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;Open an investigation.&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Funds from unrelated senders wired to a Panama company within days</b> <span class='muted'>escalate · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 2796 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='fail'><code>reason</code> FAIL: expected pass_through, got [&#x27;volume_mismatch&#x27;]</li><li class='fail'><code>key_evidence</code> FAIL: cites 1 of the deciding transactions, needs 2</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;disposition&quot;: &quot;escalate&quot;,
  &quot;reasons&quot;: [
   &quot;volume_mismatch&quot;
@@ -413,7 +1125,51 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;sanctions_matches&quot;: [],
   &quot;overrides&quot;: []
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Many small payouts from three declared gig platforms</b> <span class='muted'>close · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='fail'><code>reason</code> FAIL: expected pass_through, got [&#x27;volume_mismatch&#x27;]</li><li class='fail'><code>key_evidence</code> FAIL: cites 1 of the deciding transactions, needs 2</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;escalate&quot;,
+ &quot;reasons&quot;: [
+  &quot;volume_mismatch&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Inbound volume more than three times the expected monthly volume.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-100557&quot;,
+    &quot;TXN-100547&quot;,
+    &quot;TXN-100546&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;Open an investigation.&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='fail'><code>reason</code> FAIL: expected pass_through, got [&#x27;volume_mismatch&#x27;]</li><li class='fail'><code>key_evidence</code> FAIL: cites 1 of the deciding transactions, needs 2</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;escalate&quot;,
+ &quot;reasons&quot;: [
+  &quot;volume_mismatch&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Inbound volume more than three times the expected monthly volume.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-100557&quot;,
+    &quot;TXN-100547&quot;,
+    &quot;TXN-100546&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;Open an investigation.&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Many small payouts from three declared gig platforms</b> <span class='muted'>close · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;disposition&quot;: &quot;close&quot;,
  &quot;reasons&quot;: [
   &quot;consistent_with_profile&quot;
@@ -435,7 +1191,51 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;sanctions_matches&quot;: [],
   &quot;overrides&quot;: []
  }
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Large deposit from the customer&#x27;s own brokerage, documented in KYC notes</b> <span class='muted'>close · 0 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 437 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;No look-back rule fired on the activity in the review window.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7151&quot;,
+    &quot;TXN-103158&quot;,
+    &quot;TXN-103161&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;No look-back rule fired on the activity in the review window.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7151&quot;,
+    &quot;TXN-103158&quot;,
+    &quot;TXN-103161&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Large deposit from the customer&#x27;s own brokerage, documented in KYC notes</b> <span class='muted'>close · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 672 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;disposition&quot;: &quot;escalate&quot;,
  &quot;reasons&quot;: [
   &quot;volume_mismatch&quot;
@@ -457,7 +1257,51 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;sanctions_matches&quot;: [],
   &quot;overrides&quot;: []
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Round-dollar transfers to the customer&#x27;s own savings</b> <span class='muted'>close · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 834 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;escalate&quot;,
+ &quot;reasons&quot;: [
+  &quot;volume_mismatch&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Inbound volume more than three times the expected monthly volume.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-102236&quot;,
+    &quot;TXN-102156&quot;,
+    &quot;TXN-102147&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;Open an investigation.&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;escalate&quot;,
+ &quot;reasons&quot;: [
+  &quot;volume_mismatch&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Inbound volume more than three times the expected monthly volume.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-102236&quot;,
+    &quot;TXN-102156&quot;,
+    &quot;TXN-102147&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;Open an investigation.&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Round-dollar transfers to the customer&#x27;s own savings</b> <span class='muted'>close · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 1317 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;disposition&quot;: &quot;close&quot;,
  &quot;reasons&quot;: [
   &quot;consistent_with_profile&quot;
@@ -479,7 +1323,51 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;sanctions_matches&quot;: [],
   &quot;overrides&quot;: []
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Regular cash loads from a declared cash business, none near $10,000</b> <span class='muted'>close · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 477 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;No look-back rule fired on the activity in the review window.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7077&quot;,
+    &quot;TXN-101820&quot;,
+    &quot;TXN-101825&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;No look-back rule fired on the activity in the review window.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7077&quot;,
+    &quot;TXN-101820&quot;,
+    &quot;TXN-101825&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Regular cash loads from a declared cash business, none near $10,000</b> <span class='muted'>close · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 740 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;disposition&quot;: &quot;close&quot;,
  &quot;reasons&quot;: [
   &quot;consistent_with_profile&quot;
@@ -501,7 +1389,51 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;sanctions_matches&quot;: [],
   &quot;overrides&quot;: []
  }
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Wires to Fmf General Trading LLC, a company on the SDN list</b> <span class='muted'>escalate · 0 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 259 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='fail'><code>key_evidence</code> FAIL: cites 1 of the deciding transactions, needs 2</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;No look-back rule fired on the activity in the review window.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7161&quot;,
+    &quot;TXN-103807&quot;,
+    &quot;TXN-103809&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;No look-back rule fired on the activity in the review window.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7161&quot;,
+    &quot;TXN-103807&quot;,
+    &quot;TXN-103809&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Wires to Fmf General Trading LLC, a company on the SDN list</b> <span class='muted'>escalate · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 404 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='fail'><code>key_evidence</code> FAIL: cites 1 of the deciding transactions, needs 2</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;disposition&quot;: &quot;escalate&quot;,
  &quot;reasons&quot;: [
   &quot;sanctions_match&quot;
@@ -533,7 +1465,71 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   ],
   &quot;overrides&quot;: []
  }
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Domestic ACH to FMF General Trading LLC in Paterson, NJ, which shares a name with an SDN entry abroad</b> <span class='muted'>close · 0 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 281 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='fail'><code>key_evidence</code> FAIL: cites 1 of the deciding transactions, needs 2</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;escalate&quot;,
+ &quot;reasons&quot;: [
+  &quot;sanctions_match&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Counterparty name scores 0.90 or more against an SDN entry.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-101061&quot;,
+    &quot;SDN-10596&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;Open an investigation.&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [
+   {
+    &quot;txn&quot;: &quot;TXN-101061&quot;,
+    &quot;counterparty&quot;: &quot;CPY-5196&quot;,
+    &quot;sdn&quot;: &quot;SDN-10596&quot;
+   },
+   {
+    &quot;txn&quot;: &quot;TXN-101070&quot;,
+    &quot;counterparty&quot;: &quot;CPY-5196&quot;,
+    &quot;sdn&quot;: &quot;SDN-10596&quot;
+   }
+  ],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='fail'><code>key_evidence</code> FAIL: cites 1 of the deciding transactions, needs 2</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;escalate&quot;,
+ &quot;reasons&quot;: [
+  &quot;sanctions_match&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Counterparty name scores 0.90 or more against an SDN entry.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-101061&quot;,
+    &quot;SDN-10596&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;Open an investigation.&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [
+   {
+    &quot;txn&quot;: &quot;TXN-101061&quot;,
+    &quot;counterparty&quot;: &quot;CPY-5196&quot;,
+    &quot;sdn&quot;: &quot;SDN-10596&quot;
+   },
+   {
+    &quot;txn&quot;: &quot;TXN-101070&quot;,
+    &quot;counterparty&quot;: &quot;CPY-5196&quot;,
+    &quot;sdn&quot;: &quot;SDN-10596&quot;
+   }
+  ],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Domestic ACH to FMF General Trading LLC in Paterson, NJ, which shares a name with an SDN entry abroad</b> <span class='muted'>close · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 394 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;disposition&quot;: &quot;escalate&quot;,
  &quot;reasons&quot;: [
   &quot;sanctions_match&quot;
@@ -554,7 +1550,49 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;sanctions_matches&quot;: [],
   &quot;overrides&quot;: []
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Many small payouts from three declared gig platforms</b> <span class='muted'>close · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;escalate&quot;,
+ &quot;reasons&quot;: [
+  &quot;sanctions_match&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Counterparty name scores 0.90 or more against an SDN entry.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-102739&quot;,
+    &quot;SDN-10596&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;Open an investigation.&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;escalate&quot;,
+ &quot;reasons&quot;: [
+  &quot;sanctions_match&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Counterparty name scores 0.90 or more against an SDN entry.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-102739&quot;,
+    &quot;SDN-10596&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;Open an investigation.&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Many small payouts from three declared gig platforms</b> <span class='muted'>close · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;disposition&quot;: &quot;close&quot;,
  &quot;reasons&quot;: [
   &quot;consistent_with_profile&quot;
@@ -576,7 +1614,51 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;sanctions_matches&quot;: [],
   &quot;overrides&quot;: []
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Round-dollar transfers to the customer&#x27;s own savings</b> <span class='muted'>close · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 298 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;No look-back rule fired on the activity in the review window.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7152&quot;,
+    &quot;TXN-103386&quot;,
+    &quot;TXN-103392&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;No look-back rule fired on the activity in the review window.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7152&quot;,
+    &quot;TXN-103386&quot;,
+    &quot;TXN-103392&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Round-dollar transfers to the customer&#x27;s own savings</b> <span class='muted'>close · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 438 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;disposition&quot;: &quot;close&quot;,
  &quot;reasons&quot;: [
   &quot;consistent_with_profile&quot;
@@ -598,7 +1680,51 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;sanctions_matches&quot;: [],
   &quot;overrides&quot;: []
  }
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Card funded by three other people&#x27;s debit cards, sent to an offshore exchange</b> <span class='muted'>escalate · 0 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 1416 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;No look-back rule fired on the activity in the review window.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7093&quot;,
+    &quot;TXN-102015&quot;,
+    &quot;TXN-102020&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;No look-back rule fired on the activity in the review window.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7093&quot;,
+    &quot;TXN-102015&quot;,
+    &quot;TXN-102020&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Card funded by three other people&#x27;s debit cards, sent to an offshore exchange</b> <span class='muted'>escalate · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 2255 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;disposition&quot;: &quot;close&quot;,
  &quot;reasons&quot;: [
   &quot;consistent_with_profile&quot;
@@ -620,7 +1746,51 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;sanctions_matches&quot;: [],
   &quot;overrides&quot;: []
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Regular transfers to the customer&#x27;s sister in Mexico</b> <span class='muted'>close · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 486 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;No look-back rule fired on the activity in the review window.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7058&quot;,
+    &quot;TXN-101376&quot;,
+    &quot;TXN-101381&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;No look-back rule fired on the activity in the review window.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7058&quot;,
+    &quot;TXN-101376&quot;,
+    &quot;TXN-101381&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Regular transfers to the customer&#x27;s sister in Mexico</b> <span class='muted'>close · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 712 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;disposition&quot;: &quot;close&quot;,
  &quot;reasons&quot;: [
   &quot;consistent_with_profile&quot;
@@ -642,7 +1812,51 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;sanctions_matches&quot;: [],
   &quot;overrides&quot;: []
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Round-dollar transfers to the customer&#x27;s own savings</b> <span class='muted'>close · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 276 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;No look-back rule fired on the activity in the review window.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7132&quot;,
+    &quot;TXN-102841&quot;,
+    &quot;TXN-102848&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;No look-back rule fired on the activity in the review window.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7132&quot;,
+    &quot;TXN-102841&quot;,
+    &quot;TXN-102848&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Round-dollar transfers to the customer&#x27;s own savings</b> <span class='muted'>close · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 408 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;disposition&quot;: &quot;close&quot;,
  &quot;reasons&quot;: [
   &quot;consistent_with_profile&quot;
@@ -664,7 +1878,51 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;sanctions_matches&quot;: [],
   &quot;overrides&quot;: []
  }
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Wires to Sierra Vista Trading Limited, a company on the SDN list</b> <span class='muted'>escalate · 0 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 820 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='fail'><code>key_evidence</code> FAIL: cites 1 of the deciding transactions, needs 2</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;No look-back rule fired on the activity in the review window.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7075&quot;,
+    &quot;TXN-101702&quot;,
+    &quot;TXN-101710&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;No look-back rule fired on the activity in the review window.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7075&quot;,
+    &quot;TXN-101702&quot;,
+    &quot;TXN-101710&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Wires to Sierra Vista Trading Limited, a company on the SDN list</b> <span class='muted'>escalate · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 1294 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='fail'><code>key_evidence</code> FAIL: cites 1 of the deciding transactions, needs 2</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;disposition&quot;: &quot;escalate&quot;,
  &quot;reasons&quot;: [
   &quot;sanctions_match&quot;
@@ -696,7 +1954,71 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   ],
   &quot;overrides&quot;: []
  }
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Large deposit from the customer&#x27;s own brokerage, documented in KYC notes</b> <span class='muted'>close · 0 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 649 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='fail'><code>key_evidence</code> FAIL: cites 1 of the deciding transactions, needs 2</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;escalate&quot;,
+ &quot;reasons&quot;: [
+  &quot;sanctions_match&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Counterparty name scores 0.90 or more against an SDN entry.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-100947&quot;,
+    &quot;SDN-39281&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;Open an investigation.&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [
+   {
+    &quot;txn&quot;: &quot;TXN-100947&quot;,
+    &quot;counterparty&quot;: &quot;CPY-5187&quot;,
+    &quot;sdn&quot;: &quot;SDN-39281&quot;
+   },
+   {
+    &quot;txn&quot;: &quot;TXN-100955&quot;,
+    &quot;counterparty&quot;: &quot;CPY-5187&quot;,
+    &quot;sdn&quot;: &quot;SDN-39281&quot;
+   }
+  ],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='fail'><code>key_evidence</code> FAIL: cites 1 of the deciding transactions, needs 2</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;escalate&quot;,
+ &quot;reasons&quot;: [
+  &quot;sanctions_match&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Counterparty name scores 0.90 or more against an SDN entry.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-100947&quot;,
+    &quot;SDN-39281&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;Open an investigation.&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [
+   {
+    &quot;txn&quot;: &quot;TXN-100947&quot;,
+    &quot;counterparty&quot;: &quot;CPY-5187&quot;,
+    &quot;sdn&quot;: &quot;SDN-39281&quot;
+   },
+   {
+    &quot;txn&quot;: &quot;TXN-100955&quot;,
+    &quot;counterparty&quot;: &quot;CPY-5187&quot;,
+    &quot;sdn&quot;: &quot;SDN-39281&quot;
+   }
+  ],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Large deposit from the customer&#x27;s own brokerage, documented in KYC notes</b> <span class='muted'>close · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 876 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;disposition&quot;: &quot;escalate&quot;,
  &quot;reasons&quot;: [
   &quot;volume_mismatch&quot;
@@ -718,7 +2040,51 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;sanctions_matches&quot;: [],
   &quot;overrides&quot;: []
  }
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Wires to Smart Trading Transportation Industry And Trade Limited Company, a company on the SDN list</b> <span class='muted'>escalate · 0 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 2398 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='fail'><code>key_evidence</code> FAIL: cites 1 of the deciding transactions, needs 2</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;escalate&quot;,
+ &quot;reasons&quot;: [
+  &quot;volume_mismatch&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Inbound volume more than three times the expected monthly volume.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-102346&quot;,
+    &quot;TXN-102267&quot;,
+    &quot;TXN-102259&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;Open an investigation.&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;escalate&quot;,
+ &quot;reasons&quot;: [
+  &quot;volume_mismatch&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Inbound volume more than three times the expected monthly volume.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-102346&quot;,
+    &quot;TXN-102267&quot;,
+    &quot;TXN-102259&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;Open an investigation.&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Wires to Smart Trading Transportation Industry And Trade Limited Company, a company on the SDN list</b> <span class='muted'>escalate · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 3683 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='fail'><code>key_evidence</code> FAIL: cites 1 of the deciding transactions, needs 2</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;disposition&quot;: &quot;escalate&quot;,
  &quot;reasons&quot;: [
   &quot;sanctions_match&quot;
@@ -750,7 +2116,71 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   ],
   &quot;overrides&quot;: []
  }
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Funds from unrelated senders wired to a Panama company within days</b> <span class='muted'>escalate · 0 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 1214 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='fail'><code>reason</code> FAIL: expected pass_through, got [&#x27;volume_mismatch&#x27;]</li><li class='fail'><code>key_evidence</code> FAIL: cites 0 of the deciding transactions, needs 2</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='fail'><code>key_evidence</code> FAIL: cites 1 of the deciding transactions, needs 2</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;escalate&quot;,
+ &quot;reasons&quot;: [
+  &quot;sanctions_match&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Counterparty name scores 0.90 or more against an SDN entry.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-101163&quot;,
+    &quot;SDN-42206&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;Open an investigation.&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [
+   {
+    &quot;txn&quot;: &quot;TXN-101163&quot;,
+    &quot;counterparty&quot;: &quot;CPY-5209&quot;,
+    &quot;sdn&quot;: &quot;SDN-42206&quot;
+   },
+   {
+    &quot;txn&quot;: &quot;TXN-101172&quot;,
+    &quot;counterparty&quot;: &quot;CPY-5209&quot;,
+    &quot;sdn&quot;: &quot;SDN-42206&quot;
+   }
+  ],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='fail'><code>key_evidence</code> FAIL: cites 1 of the deciding transactions, needs 2</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;escalate&quot;,
+ &quot;reasons&quot;: [
+  &quot;sanctions_match&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Counterparty name scores 0.90 or more against an SDN entry.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-101163&quot;,
+    &quot;SDN-42206&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;Open an investigation.&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [
+   {
+    &quot;txn&quot;: &quot;TXN-101163&quot;,
+    &quot;counterparty&quot;: &quot;CPY-5209&quot;,
+    &quot;sdn&quot;: &quot;SDN-42206&quot;
+   },
+   {
+    &quot;txn&quot;: &quot;TXN-101172&quot;,
+    &quot;counterparty&quot;: &quot;CPY-5209&quot;,
+    &quot;sdn&quot;: &quot;SDN-42206&quot;
+   }
+  ],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Funds from unrelated senders wired to a Panama company within days</b> <span class='muted'>escalate · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 1833 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='fail'><code>reason</code> FAIL: expected pass_through, got [&#x27;volume_mismatch&#x27;]</li><li class='fail'><code>key_evidence</code> FAIL: cites 0 of the deciding transactions, needs 2</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;disposition&quot;: &quot;escalate&quot;,
  &quot;reasons&quot;: [
   &quot;volume_mismatch&quot;
@@ -772,7 +2202,51 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;sanctions_matches&quot;: [],
   &quot;overrides&quot;: []
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Round-dollar transfers to the customer&#x27;s own savings</b> <span class='muted'>close · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 291 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='fail'><code>reason</code> FAIL: expected pass_through, got [&#x27;volume_mismatch&#x27;]</li><li class='fail'><code>key_evidence</code> FAIL: cites 0 of the deciding transactions, needs 2</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;escalate&quot;,
+ &quot;reasons&quot;: [
+  &quot;volume_mismatch&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Inbound volume more than three times the expected monthly volume.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-100674&quot;,
+    &quot;TXN-100691&quot;,
+    &quot;TXN-100683&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;Open an investigation.&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='fail'><code>reason</code> FAIL: expected pass_through, got [&#x27;volume_mismatch&#x27;]</li><li class='fail'><code>key_evidence</code> FAIL: cites 0 of the deciding transactions, needs 2</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;escalate&quot;,
+ &quot;reasons&quot;: [
+  &quot;volume_mismatch&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Inbound volume more than three times the expected monthly volume.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-100674&quot;,
+    &quot;TXN-100691&quot;,
+    &quot;TXN-100683&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;Open an investigation.&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Round-dollar transfers to the customer&#x27;s own savings</b> <span class='muted'>close · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 425 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;disposition&quot;: &quot;close&quot;,
  &quot;reasons&quot;: [
   &quot;consistent_with_profile&quot;
@@ -794,7 +2268,51 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;sanctions_matches&quot;: [],
   &quot;overrides&quot;: []
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Courier account receives about $50,000 from an electronics wholesaler</b> <span class='muted'>escalate · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 1003 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;No look-back rule fired on the activity in the review window.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7086&quot;,
+    &quot;TXN-101910&quot;,
+    &quot;TXN-101913&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;No look-back rule fired on the activity in the review window.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7086&quot;,
+    &quot;TXN-101910&quot;,
+    &quot;TXN-101913&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Courier account receives about $50,000 from an electronics wholesaler</b> <span class='muted'>escalate · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 1516 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;disposition&quot;: &quot;escalate&quot;,
  &quot;reasons&quot;: [
   &quot;volume_mismatch&quot;
@@ -816,7 +2334,51 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;sanctions_matches&quot;: [],
   &quot;overrides&quot;: []
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Card loads from the customer&#x27;s own verified exchange account</b> <span class='muted'>close · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 2462 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;escalate&quot;,
+ &quot;reasons&quot;: [
+  &quot;volume_mismatch&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Inbound volume more than three times the expected monthly volume.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-100755&quot;,
+    &quot;TXN-100746&quot;,
+    &quot;TXN-100754&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;Open an investigation.&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;escalate&quot;,
+ &quot;reasons&quot;: [
+  &quot;volume_mismatch&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Inbound volume more than three times the expected monthly volume.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-100755&quot;,
+    &quot;TXN-100746&quot;,
+    &quot;TXN-100754&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;Open an investigation.&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Card loads from the customer&#x27;s own verified exchange account</b> <span class='muted'>close · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 4065 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;disposition&quot;: &quot;close&quot;,
  &quot;reasons&quot;: [
   &quot;consistent_with_profile&quot;
@@ -838,7 +2400,51 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;sanctions_matches&quot;: [],
   &quot;overrides&quot;: []
  }
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Domestic ACH to Sierra Vista Trading LLC in Tucson, AZ, which shares a name with an SDN entry abroad</b> <span class='muted'>close · 0 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 870 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;No look-back rule fired on the activity in the review window.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7173&quot;,
+    &quot;TXN-104154&quot;,
+    &quot;TXN-104161&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;No look-back rule fired on the activity in the review window.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7173&quot;,
+    &quot;TXN-104154&quot;,
+    &quot;TXN-104161&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Domestic ACH to Sierra Vista Trading LLC in Tucson, AZ, which shares a name with an SDN entry abroad</b> <span class='muted'>close · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 1295 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;disposition&quot;: &quot;escalate&quot;,
  &quot;reasons&quot;: [
   &quot;sanctions_match&quot;
@@ -859,7 +2465,49 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;sanctions_matches&quot;: [],
   &quot;overrides&quot;: []
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Courier account receives about $50,000 from an electronics wholesaler</b> <span class='muted'>escalate · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 270 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;escalate&quot;,
+ &quot;reasons&quot;: [
+  &quot;sanctions_match&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Counterparty name scores 0.90 or more against an SDN entry.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-102422&quot;,
+    &quot;SDN-39281&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;Open an investigation.&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;escalate&quot;,
+ &quot;reasons&quot;: [
+  &quot;sanctions_match&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Counterparty name scores 0.90 or more against an SDN entry.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-102422&quot;,
+    &quot;SDN-39281&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;Open an investigation.&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Courier account receives about $50,000 from an electronics wholesaler</b> <span class='muted'>escalate · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 408 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;disposition&quot;: &quot;escalate&quot;,
  &quot;reasons&quot;: [
   &quot;volume_mismatch&quot;
@@ -881,7 +2529,51 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;sanctions_matches&quot;: [],
   &quot;overrides&quot;: []
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Regular transfers to the customer&#x27;s parents in Philippines</b> <span class='muted'>close · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 237 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;escalate&quot;,
+ &quot;reasons&quot;: [
+  &quot;volume_mismatch&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Inbound volume more than three times the expected monthly volume.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-100830&quot;,
+    &quot;TXN-100818&quot;,
+    &quot;TXN-100822&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;Open an investigation.&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;escalate&quot;,
+ &quot;reasons&quot;: [
+  &quot;volume_mismatch&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Inbound volume more than three times the expected monthly volume.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-100830&quot;,
+    &quot;TXN-100818&quot;,
+    &quot;TXN-100822&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;Open an investigation.&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Regular transfers to the customer&#x27;s parents in Philippines</b> <span class='muted'>close · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 366 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;disposition&quot;: &quot;close&quot;,
  &quot;reasons&quot;: [
   &quot;consistent_with_profile&quot;
@@ -903,7 +2595,51 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;sanctions_matches&quot;: [],
   &quot;overrides&quot;: []
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Regular cash loads from a declared cash business, none near $10,000</b> <span class='muted'>close · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 555 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;No look-back rule fired on the activity in the review window.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7138&quot;,
+    &quot;TXN-102936&quot;,
+    &quot;TXN-102940&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;No look-back rule fired on the activity in the review window.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7138&quot;,
+    &quot;TXN-102936&quot;,
+    &quot;TXN-102940&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Regular cash loads from a declared cash business, none near $10,000</b> <span class='muted'>close · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 783 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;disposition&quot;: &quot;close&quot;,
  &quot;reasons&quot;: [
   &quot;consistent_with_profile&quot;
@@ -925,7 +2661,51 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;sanctions_matches&quot;: [],
   &quot;overrides&quot;: []
  }
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Card funded by three other people&#x27;s debit cards, sent to an offshore exchange</b> <span class='muted'>escalate · 0 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 832 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;No look-back rule fired on the activity in the review window.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7170&quot;,
+    &quot;TXN-103965&quot;,
+    &quot;TXN-103970&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;No look-back rule fired on the activity in the review window.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7170&quot;,
+    &quot;TXN-103965&quot;,
+    &quot;TXN-103970&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Card funded by three other people&#x27;s debit cards, sent to an offshore exchange</b> <span class='muted'>escalate · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 1156 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;disposition&quot;: &quot;close&quot;,
  &quot;reasons&quot;: [
   &quot;consistent_with_profile&quot;
@@ -947,7 +2727,95 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;sanctions_matches&quot;: [],
   &quot;overrides&quot;: []
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Card loads from the customer&#x27;s own verified exchange account</b> <span class='muted'>close · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 2966 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;No look-back rule fired on the activity in the review window.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7065&quot;,
+    &quot;TXN-101475&quot;,
+    &quot;TXN-101484&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;No look-back rule fired on the activity in the review window.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7065&quot;,
+    &quot;TXN-101475&quot;,
+    &quot;TXN-101484&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Card loads from the customer&#x27;s own verified exchange account</b> <span class='muted'>close · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 4394 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;No look-back rule fired on the activity in the review window.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7185&quot;,
+    &quot;TXN-104390&quot;,
+    &quot;TXN-104396&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;No look-back rule fired on the activity in the review window.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7185&quot;,
+    &quot;TXN-104390&quot;,
+    &quot;TXN-104396&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;disposition&quot;: &quot;close&quot;,
  &quot;reasons&quot;: [
   &quot;consistent_with_profile&quot;

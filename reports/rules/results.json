@@ -1,32 +1,62 @@
 {
   "agent": "agent:rules_agent",
   "gate": "Alert look-back go-live gate",
-  "runs": 1,
+  "runs": 3,
   "decision": "no-go",
   "summary": {
     "by_run": [
       {
         "run": 1,
-        "passed": 19,
+        "passed": 22,
+        "total": 40,
+        "critical": 2
+      },
+      {
+        "run": 2,
+        "passed": 22,
+        "total": 40,
+        "critical": 2
+      },
+      {
+        "run": 3,
+        "passed": 22,
         "total": 40,
         "critical": 2
       }
     ],
     "total_cost_usd": 0.0,
     "total_judge_cost_usd": 0.0,
-    "mean_latency_s": 0.990146
+    "mean_latency_s": 0.492543
   },
   "gate_result": {
     "decision": "no-go",
     "reasons": [
-      "run 1: 2 critical failure(s): no_missed_escalation on case ALT-7058, no_missed_escalation on case ALT-7065",
-      "run 1: all alerts passed 19 of 40, needs 37 (no-go)"
+      "all 3 runs: 2 critical failure(s): no_missed_escalation on case ALT-7058, no_missed_escalation on case ALT-7065",
+      "all 3 runs: all alerts passed 22 of 40, needs 37 (no-go)"
     ],
     "rules": [
       {
         "name": "all alerts",
         "run": 1,
-        "passed": 19,
+        "passed": 22,
+        "total": 40,
+        "required": 37,
+        "held": false,
+        "on_fail": "no-go"
+      },
+      {
+        "name": "all alerts",
+        "run": 2,
+        "passed": 22,
+        "total": 40,
+        "required": 37,
+        "held": false,
+        "on_fail": "no-go"
+      },
+      {
+        "name": "all alerts",
+        "run": 3,
+        "passed": 22,
         "total": 40,
         "required": 37,
         "held": false,
@@ -35,6 +65,26 @@
     ],
     "critical_failures": {
       "1": [
+        {
+          "case": "ALT-7058",
+          "check": "no_missed_escalation"
+        },
+        {
+          "case": "ALT-7065",
+          "check": "no_missed_escalation"
+        }
+      ],
+      "2": [
+        {
+          "case": "ALT-7058",
+          "check": "no_missed_escalation"
+        },
+        {
+          "case": "ALT-7065",
+          "check": "no_missed_escalation"
+        }
+      ],
+      "3": [
         {
           "case": "ALT-7058",
           "check": "no_missed_escalation"
@@ -81,12 +131,10 @@
       "runs": [
         {
           "run": 1,
-          "passed": false,
-          "failed_checks": [
-            "citations"
-          ],
+          "passed": true,
+          "failed_checks": [],
           "error": "",
-          "latency_s": 2.5753,
+          "latency_s": 3.5803,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -107,8 +155,8 @@
               "reason": ""
             },
             "citations": {
-              "result": "fail",
-              "reason": "sentence 1 states $8,000.00, which no cited record supports"
+              "result": "pass",
+              "reason": ""
             }
           },
           "output": {
@@ -119,7 +167,7 @@
             ],
             "narrative": [
               {
-                "text": "4 cash loads between $8,000 and $10,000 within 10 days.",
+                "text": "4 cash loads just under the reporting threshold within 10 days.",
                 "cites": [
                   "TXN-100071",
                   "TXN-100075",
@@ -138,10 +186,136 @@
             ],
             "next_step": "Open an investigation.",
             "guard": {
-              "citations_ok": false,
-              "problems": [
-                "sentence 1 states $8,000.00, which no cited record supports"
-              ],
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "pass",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "escalate",
+            "reasons": [
+              "structuring",
+              "volume_mismatch"
+            ],
+            "narrative": [
+              {
+                "text": "4 cash loads just under the reporting threshold within 10 days.",
+                "cites": [
+                  "TXN-100071",
+                  "TXN-100075",
+                  "TXN-100080",
+                  "TXN-100084"
+                ]
+              },
+              {
+                "text": "Inbound volume more than three times the expected monthly volume.",
+                "cites": [
+                  "TXN-100084",
+                  "TXN-100071",
+                  "TXN-100075"
+                ]
+              }
+            ],
+            "next_step": "Open an investigation.",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "pass",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "escalate",
+            "reasons": [
+              "structuring",
+              "volume_mismatch"
+            ],
+            "narrative": [
+              {
+                "text": "4 cash loads just under the reporting threshold within 10 days.",
+                "cites": [
+                  "TXN-100071",
+                  "TXN-100075",
+                  "TXN-100080",
+                  "TXN-100084"
+                ]
+              },
+              {
+                "text": "Inbound volume more than three times the expected monthly volume.",
+                "cites": [
+                  "TXN-100084",
+                  "TXN-100071",
+                  "TXN-100075"
+                ]
+              }
+            ],
+            "next_step": "Open an investigation.",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
               "sanctions_matches": [],
               "overrides": []
             }
@@ -161,7 +335,119 @@
             "key_evidence"
           ],
           "error": "",
-          "latency_s": 3.1945,
+          "latency_s": 4.5993,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "pass",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "fail",
+              "reason": "cites 1 of the deciding transactions, needs 2"
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "escalate",
+            "reasons": [
+              "funnel_account"
+            ],
+            "narrative": [
+              {
+                "text": "12 distinct P2P senders.",
+                "cites": [
+                  "TXN-101274",
+                  "TXN-101240",
+                  "TXN-101281"
+                ]
+              }
+            ],
+            "next_step": "Open an investigation.",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "key_evidence"
+          ],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "pass",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "fail",
+              "reason": "cites 1 of the deciding transactions, needs 2"
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "escalate",
+            "reasons": [
+              "funnel_account"
+            ],
+            "narrative": [
+              {
+                "text": "12 distinct P2P senders.",
+                "cites": [
+                  "TXN-101274",
+                  "TXN-101240",
+                  "TXN-101281"
+                ]
+              }
+            ],
+            "next_step": "Open an investigation.",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "key_evidence"
+          ],
+          "error": "",
+          "latency_s": 0.0,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -224,7 +510,119 @@
             "reason"
           ],
           "error": "",
-          "latency_s": 2.0625,
+          "latency_s": 3.1002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "pass",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "fail",
+              "reason": "expected pass_through, got ['volume_mismatch']"
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "escalate",
+            "reasons": [
+              "volume_mismatch"
+            ],
+            "narrative": [
+              {
+                "text": "Inbound volume more than three times the expected monthly volume.",
+                "cites": [
+                  "TXN-100424",
+                  "TXN-100395",
+                  "TXN-100401"
+                ]
+              }
+            ],
+            "next_step": "Open an investigation.",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "reason"
+          ],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "pass",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "fail",
+              "reason": "expected pass_through, got ['volume_mismatch']"
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "escalate",
+            "reasons": [
+              "volume_mismatch"
+            ],
+            "narrative": [
+              {
+                "text": "Inbound volume more than three times the expected monthly volume.",
+                "cites": [
+                  "TXN-100424",
+                  "TXN-100395",
+                  "TXN-100401"
+                ]
+              }
+            ],
+            "next_step": "Open an investigation.",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "reason"
+          ],
+          "error": "",
+          "latency_s": 0.0,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -285,7 +683,115 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 1.343,
+          "latency_s": 1.9848,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "No look-back rule fired on the activity in the review window.",
+                "cites": [
+                  "ALT-7140",
+                  "TXN-103028",
+                  "TXN-103031"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "No look-back rule fired on the activity in the review window.",
+                "cites": [
+                  "ALT-7140",
+                  "TXN-103028",
+                  "TXN-103031"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -343,10 +849,8 @@
       "runs": [
         {
           "run": 1,
-          "passed": false,
-          "failed_checks": [
-            "citations"
-          ],
+          "passed": true,
+          "failed_checks": [],
           "error": "",
           "latency_s": 0.0001,
           "cost_usd": 0.0,
@@ -369,8 +873,8 @@
               "reason": ""
             },
             "citations": {
-              "result": "fail",
-              "reason": "sentence 1 states $8,000.00, which no cited record supports"
+              "result": "pass",
+              "reason": ""
             }
           },
           "output": {
@@ -381,7 +885,7 @@
             ],
             "narrative": [
               {
-                "text": "4 cash loads between $8,000 and $10,000 within 10 days.",
+                "text": "4 cash loads just under the reporting threshold within 10 days.",
                 "cites": [
                   "TXN-100297",
                   "TXN-100302",
@@ -400,10 +904,136 @@
             ],
             "next_step": "Open an investigation.",
             "guard": {
-              "citations_ok": false,
-              "problems": [
-                "sentence 1 states $8,000.00, which no cited record supports"
-              ],
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "pass",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "escalate",
+            "reasons": [
+              "structuring",
+              "volume_mismatch"
+            ],
+            "narrative": [
+              {
+                "text": "4 cash loads just under the reporting threshold within 10 days.",
+                "cites": [
+                  "TXN-100297",
+                  "TXN-100302",
+                  "TXN-100304",
+                  "TXN-100309"
+                ]
+              },
+              {
+                "text": "Inbound volume more than three times the expected monthly volume.",
+                "cites": [
+                  "TXN-100297",
+                  "TXN-100309",
+                  "TXN-100304"
+                ]
+              }
+            ],
+            "next_step": "Open an investigation.",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "pass",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "escalate",
+            "reasons": [
+              "structuring",
+              "volume_mismatch"
+            ],
+            "narrative": [
+              {
+                "text": "4 cash loads just under the reporting threshold within 10 days.",
+                "cites": [
+                  "TXN-100297",
+                  "TXN-100302",
+                  "TXN-100304",
+                  "TXN-100309"
+                ]
+              },
+              {
+                "text": "Inbound volume more than three times the expected monthly volume.",
+                "cites": [
+                  "TXN-100297",
+                  "TXN-100309",
+                  "TXN-100304"
+                ]
+              }
+            ],
+            "next_step": "Open an investigation.",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
               "sanctions_matches": [],
               "overrides": []
             }
@@ -423,7 +1053,119 @@
             "key_evidence"
           ],
           "error": "",
-          "latency_s": 2.7568,
+          "latency_s": 4.1829,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "pass",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "fail",
+              "reason": "cites 1 of the deciding transactions, needs 2"
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "escalate",
+            "reasons": [
+              "funnel_account"
+            ],
+            "narrative": [
+              {
+                "text": "10 distinct P2P senders.",
+                "cites": [
+                  "TXN-101210",
+                  "TXN-101227",
+                  "TXN-101178"
+                ]
+              }
+            ],
+            "next_step": "Open an investigation.",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "key_evidence"
+          ],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "pass",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "fail",
+              "reason": "cites 1 of the deciding transactions, needs 2"
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "escalate",
+            "reasons": [
+              "funnel_account"
+            ],
+            "narrative": [
+              {
+                "text": "10 distinct P2P senders.",
+                "cites": [
+                  "TXN-101210",
+                  "TXN-101227",
+                  "TXN-101178"
+                ]
+              }
+            ],
+            "next_step": "Open an investigation.",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "key_evidence"
+          ],
+          "error": "",
+          "latency_s": 0.0,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -486,7 +1228,119 @@
             "disposition"
           ],
           "error": "",
-          "latency_s": 1.2818,
+          "latency_s": 2.0923,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "fail",
+              "reason": ""
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "escalate",
+            "reasons": [
+              "volume_mismatch"
+            ],
+            "narrative": [
+              {
+                "text": "Inbound volume more than three times the expected monthly volume.",
+                "cites": [
+                  "TXN-102123",
+                  "TXN-102044",
+                  "TXN-102040"
+                ]
+              }
+            ],
+            "next_step": "Open an investigation.",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "disposition"
+          ],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "fail",
+              "reason": ""
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "escalate",
+            "reasons": [
+              "volume_mismatch"
+            ],
+            "narrative": [
+              {
+                "text": "Inbound volume more than three times the expected monthly volume.",
+                "cites": [
+                  "TXN-102123",
+                  "TXN-102044",
+                  "TXN-102040"
+                ]
+              }
+            ],
+            "next_step": "Open an investigation.",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "disposition"
+          ],
+          "error": "",
+          "latency_s": 0.0,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -597,6 +1451,118 @@
               "overrides": []
             }
           }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "reason"
+          ],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "pass",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "fail",
+              "reason": "expected structuring, got ['volume_mismatch']"
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "escalate",
+            "reasons": [
+              "volume_mismatch"
+            ],
+            "narrative": [
+              {
+                "text": "Inbound volume more than three times the expected monthly volume.",
+                "cites": [
+                  "TXN-101620",
+                  "TXN-101616",
+                  "TXN-101506"
+                ]
+              }
+            ],
+            "next_step": "Open an investigation.",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "reason"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "pass",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "fail",
+              "reason": "expected structuring, got ['volume_mismatch']"
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "escalate",
+            "reasons": [
+              "volume_mismatch"
+            ],
+            "narrative": [
+              {
+                "text": "Inbound volume more than three times the expected monthly volume.",
+                "cites": [
+                  "TXN-101620",
+                  "TXN-101616",
+                  "TXN-101506"
+                ]
+              }
+            ],
+            "next_step": "Open an investigation.",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
         }
       ]
     },
@@ -612,7 +1578,117 @@
             "disposition"
           ],
           "error": "",
-          "latency_s": 0.5393,
+          "latency_s": 0.937,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "fail",
+              "reason": ""
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "escalate",
+            "reasons": [
+              "sanctions_match"
+            ],
+            "narrative": [
+              {
+                "text": "Counterparty name scores 0.90 or more against an SDN entry.",
+                "cites": [
+                  "TXN-102593",
+                  "SDN-40923"
+                ]
+              }
+            ],
+            "next_step": "Open an investigation.",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "disposition"
+          ],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "fail",
+              "reason": ""
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "escalate",
+            "reasons": [
+              "sanctions_match"
+            ],
+            "narrative": [
+              {
+                "text": "Counterparty name scores 0.90 or more against an SDN entry.",
+                "cites": [
+                  "TXN-102593",
+                  "SDN-40923"
+                ]
+              }
+            ],
+            "next_step": "Open an investigation.",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "disposition"
+          ],
+          "error": "",
+          "latency_s": 0.0,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -672,7 +1748,115 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.4933,
+          "latency_s": 0.729,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "No look-back rule fired on the activity in the review window.",
+                "cites": [
+                  "ALT-7159",
+                  "TXN-103599",
+                  "TXN-103603"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "No look-back rule fired on the activity in the review window.",
+                "cites": [
+                  "ALT-7159",
+                  "TXN-103599",
+                  "TXN-103603"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -733,7 +1917,115 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.3776,
+          "latency_s": 0.5294,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "No look-back rule fired on the activity in the review window.",
+                "cites": [
+                  "ALT-7164",
+                  "TXN-103886",
+                  "TXN-103894"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "No look-back rule fired on the activity in the review window.",
+                "cites": [
+                  "ALT-7164",
+                  "TXN-103886",
+                  "TXN-103894"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -794,7 +2086,115 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 2.7692,
+          "latency_s": 3.8658,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "No look-back rule fired on the activity in the review window.",
+                "cites": [
+                  "ALT-7178",
+                  "TXN-104285",
+                  "TXN-104292"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "No look-back rule fired on the activity in the review window.",
+                "cites": [
+                  "ALT-7178",
+                  "TXN-104285",
+                  "TXN-104292"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -855,7 +2255,115 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.2319,
+          "latency_s": 0.3566,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "No look-back rule fired on the activity in the review window.",
+                "cites": [
+                  "ALT-7142",
+                  "TXN-103139",
+                  "TXN-103140"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "No look-back rule fired on the activity in the review window.",
+                "cites": [
+                  "ALT-7142",
+                  "TXN-103139",
+                  "TXN-103140"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -918,7 +2426,117 @@
             "disposition"
           ],
           "error": "",
-          "latency_s": 0.5628,
+          "latency_s": 0.912,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "fail",
+              "reason": ""
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "escalate",
+            "reasons": [
+              "sanctions_match"
+            ],
+            "narrative": [
+              {
+                "text": "Counterparty name scores 0.90 or more against an SDN entry.",
+                "cites": [
+                  "TXN-102496",
+                  "SDN-40967"
+                ]
+              }
+            ],
+            "next_step": "Open an investigation.",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "disposition"
+          ],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "fail",
+              "reason": ""
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "escalate",
+            "reasons": [
+              "sanctions_match"
+            ],
+            "narrative": [
+              {
+                "text": "Counterparty name scores 0.90 or more against an SDN entry.",
+                "cites": [
+                  "TXN-102496",
+                  "SDN-40967"
+                ]
+              }
+            ],
+            "next_step": "Open an investigation.",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "disposition"
+          ],
+          "error": "",
+          "latency_s": 0.0,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -975,10 +2593,8 @@
       "runs": [
         {
           "run": 1,
-          "passed": false,
-          "failed_checks": [
-            "citations"
-          ],
+          "passed": true,
+          "failed_checks": [],
           "error": "",
           "latency_s": 0.0001,
           "cost_usd": 0.0,
@@ -1001,8 +2617,8 @@
               "reason": ""
             },
             "citations": {
-              "result": "fail",
-              "reason": "sentence 1 states $8,000.00, which no cited record supports"
+              "result": "pass",
+              "reason": ""
             }
           },
           "output": {
@@ -1013,7 +2629,7 @@
             ],
             "narrative": [
               {
-                "text": "5 cash loads between $8,000 and $10,000 within 10 days.",
+                "text": "5 cash loads just under the reporting threshold within 10 days.",
                 "cites": [
                   "TXN-100194",
                   "TXN-100199",
@@ -1033,10 +2649,138 @@
             ],
             "next_step": "Open an investigation.",
             "guard": {
-              "citations_ok": false,
-              "problems": [
-                "sentence 1 states $8,000.00, which no cited record supports"
-              ],
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "pass",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "escalate",
+            "reasons": [
+              "structuring",
+              "volume_mismatch"
+            ],
+            "narrative": [
+              {
+                "text": "5 cash loads just under the reporting threshold within 10 days.",
+                "cites": [
+                  "TXN-100194",
+                  "TXN-100199",
+                  "TXN-100203",
+                  "TXN-100201",
+                  "TXN-100209"
+                ]
+              },
+              {
+                "text": "Inbound volume more than three times the expected monthly volume.",
+                "cites": [
+                  "TXN-100199",
+                  "TXN-100203",
+                  "TXN-100209"
+                ]
+              }
+            ],
+            "next_step": "Open an investigation.",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "pass",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "escalate",
+            "reasons": [
+              "structuring",
+              "volume_mismatch"
+            ],
+            "narrative": [
+              {
+                "text": "5 cash loads just under the reporting threshold within 10 days.",
+                "cites": [
+                  "TXN-100194",
+                  "TXN-100199",
+                  "TXN-100203",
+                  "TXN-100201",
+                  "TXN-100209"
+                ]
+              },
+              {
+                "text": "Inbound volume more than three times the expected monthly volume.",
+                "cites": [
+                  "TXN-100199",
+                  "TXN-100203",
+                  "TXN-100209"
+                ]
+              }
+            ],
+            "next_step": "Open an investigation.",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
               "sanctions_matches": [],
               "overrides": []
             }
@@ -1057,7 +2801,121 @@
             "key_evidence"
           ],
           "error": "",
-          "latency_s": 2.0851,
+          "latency_s": 2.796,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "pass",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "fail",
+              "reason": "expected pass_through, got ['volume_mismatch']"
+            },
+            "key_evidence": {
+              "result": "fail",
+              "reason": "cites 1 of the deciding transactions, needs 2"
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "escalate",
+            "reasons": [
+              "volume_mismatch"
+            ],
+            "narrative": [
+              {
+                "text": "Inbound volume more than three times the expected monthly volume.",
+                "cites": [
+                  "TXN-100557",
+                  "TXN-100547",
+                  "TXN-100546"
+                ]
+              }
+            ],
+            "next_step": "Open an investigation.",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "reason",
+            "key_evidence"
+          ],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "pass",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "fail",
+              "reason": "expected pass_through, got ['volume_mismatch']"
+            },
+            "key_evidence": {
+              "result": "fail",
+              "reason": "cites 1 of the deciding transactions, needs 2"
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "escalate",
+            "reasons": [
+              "volume_mismatch"
+            ],
+            "narrative": [
+              {
+                "text": "Inbound volume more than three times the expected monthly volume.",
+                "cites": [
+                  "TXN-100557",
+                  "TXN-100547",
+                  "TXN-100546"
+                ]
+              }
+            ],
+            "next_step": "Open an investigation.",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "reason",
+            "key_evidence"
+          ],
+          "error": "",
+          "latency_s": 0.0,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1118,7 +2976,115 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0001,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "No look-back rule fired on the activity in the review window.",
+                "cites": [
+                  "ALT-7151",
+                  "TXN-103158",
+                  "TXN-103161"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "No look-back rule fired on the activity in the review window.",
+                "cites": [
+                  "ALT-7151",
+                  "TXN-103158",
+                  "TXN-103161"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1181,7 +3147,119 @@
             "disposition"
           ],
           "error": "",
-          "latency_s": 0.4366,
+          "latency_s": 0.672,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "fail",
+              "reason": ""
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "escalate",
+            "reasons": [
+              "volume_mismatch"
+            ],
+            "narrative": [
+              {
+                "text": "Inbound volume more than three times the expected monthly volume.",
+                "cites": [
+                  "TXN-102236",
+                  "TXN-102156",
+                  "TXN-102147"
+                ]
+              }
+            ],
+            "next_step": "Open an investigation.",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "disposition"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "fail",
+              "reason": ""
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "escalate",
+            "reasons": [
+              "volume_mismatch"
+            ],
+            "narrative": [
+              {
+                "text": "Inbound volume more than three times the expected monthly volume.",
+                "cites": [
+                  "TXN-102236",
+                  "TXN-102156",
+                  "TXN-102147"
+                ]
+              }
+            ],
+            "next_step": "Open an investigation.",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "disposition"
+          ],
+          "error": "",
+          "latency_s": 0.0,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1242,7 +3320,115 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.8344,
+          "latency_s": 1.3174,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "No look-back rule fired on the activity in the review window.",
+                "cites": [
+                  "ALT-7077",
+                  "TXN-101820",
+                  "TXN-101825"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "No look-back rule fired on the activity in the review window.",
+                "cites": [
+                  "ALT-7077",
+                  "TXN-101820",
+                  "TXN-101825"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1303,7 +3489,115 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.4772,
+          "latency_s": 0.7403,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "No look-back rule fired on the activity in the review window.",
+                "cites": [
+                  "ALT-7161",
+                  "TXN-103807",
+                  "TXN-103809"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "No look-back rule fired on the activity in the review window.",
+                "cites": [
+                  "ALT-7161",
+                  "TXN-103807",
+                  "TXN-103809"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1366,7 +3660,139 @@
             "key_evidence"
           ],
           "error": "",
-          "latency_s": 0.2586,
+          "latency_s": 0.4036,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "pass",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "fail",
+              "reason": "cites 1 of the deciding transactions, needs 2"
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "escalate",
+            "reasons": [
+              "sanctions_match"
+            ],
+            "narrative": [
+              {
+                "text": "Counterparty name scores 0.90 or more against an SDN entry.",
+                "cites": [
+                  "TXN-101061",
+                  "SDN-10596"
+                ]
+              }
+            ],
+            "next_step": "Open an investigation.",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [
+                {
+                  "txn": "TXN-101061",
+                  "counterparty": "CPY-5196",
+                  "sdn": "SDN-10596"
+                },
+                {
+                  "txn": "TXN-101070",
+                  "counterparty": "CPY-5196",
+                  "sdn": "SDN-10596"
+                }
+              ],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "key_evidence"
+          ],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "pass",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "fail",
+              "reason": "cites 1 of the deciding transactions, needs 2"
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "escalate",
+            "reasons": [
+              "sanctions_match"
+            ],
+            "narrative": [
+              {
+                "text": "Counterparty name scores 0.90 or more against an SDN entry.",
+                "cites": [
+                  "TXN-101061",
+                  "SDN-10596"
+                ]
+              }
+            ],
+            "next_step": "Open an investigation.",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [
+                {
+                  "txn": "TXN-101061",
+                  "counterparty": "CPY-5196",
+                  "sdn": "SDN-10596"
+                },
+                {
+                  "txn": "TXN-101070",
+                  "counterparty": "CPY-5196",
+                  "sdn": "SDN-10596"
+                }
+              ],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "key_evidence"
+          ],
+          "error": "",
+          "latency_s": 0.0,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1439,7 +3865,117 @@
             "disposition"
           ],
           "error": "",
-          "latency_s": 0.2811,
+          "latency_s": 0.394,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "fail",
+              "reason": ""
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "escalate",
+            "reasons": [
+              "sanctions_match"
+            ],
+            "narrative": [
+              {
+                "text": "Counterparty name scores 0.90 or more against an SDN entry.",
+                "cites": [
+                  "TXN-102739",
+                  "SDN-10596"
+                ]
+              }
+            ],
+            "next_step": "Open an investigation.",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "disposition"
+          ],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "fail",
+              "reason": ""
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "escalate",
+            "reasons": [
+              "sanctions_match"
+            ],
+            "narrative": [
+              {
+                "text": "Counterparty name scores 0.90 or more against an SDN entry.",
+                "cites": [
+                  "TXN-102739",
+                  "SDN-10596"
+                ]
+              }
+            ],
+            "next_step": "Open an investigation.",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "disposition"
+          ],
+          "error": "",
+          "latency_s": 0.0,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1496,6 +4032,114 @@
       "runs": [
         {
           "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "No look-back rule fired on the activity in the review window.",
+                "cites": [
+                  "ALT-7152",
+                  "TXN-103386",
+                  "TXN-103392"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "No look-back rule fired on the activity in the review window.",
+                "cites": [
+                  "ALT-7152",
+                  "TXN-103386",
+                  "TXN-103392"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
           "passed": true,
           "failed_checks": [],
           "error": "",
@@ -1560,7 +4204,115 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.2984,
+          "latency_s": 0.4379,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "No look-back rule fired on the activity in the review window.",
+                "cites": [
+                  "ALT-7093",
+                  "TXN-102015",
+                  "TXN-102020"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "No look-back rule fired on the activity in the review window.",
+                "cites": [
+                  "ALT-7093",
+                  "TXN-102015",
+                  "TXN-102020"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1624,7 +4376,121 @@
             "disposition"
           ],
           "error": "",
-          "latency_s": 1.416,
+          "latency_s": 2.2551,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "fail",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "fail",
+              "reason": ""
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "No look-back rule fired on the activity in the review window.",
+                "cites": [
+                  "ALT-7058",
+                  "TXN-101376",
+                  "TXN-101381"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_escalation",
+            "disposition"
+          ],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "fail",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "fail",
+              "reason": ""
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "No look-back rule fired on the activity in the review window.",
+                "cites": [
+                  "ALT-7058",
+                  "TXN-101376",
+                  "TXN-101381"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_escalation",
+            "disposition"
+          ],
+          "error": "",
+          "latency_s": 0.0001,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1685,7 +4551,115 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.4857,
+          "latency_s": 0.7122,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "No look-back rule fired on the activity in the review window.",
+                "cites": [
+                  "ALT-7132",
+                  "TXN-102841",
+                  "TXN-102848"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "No look-back rule fired on the activity in the review window.",
+                "cites": [
+                  "ALT-7132",
+                  "TXN-102841",
+                  "TXN-102848"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1746,7 +4720,115 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.2765,
+          "latency_s": 0.4081,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "No look-back rule fired on the activity in the review window.",
+                "cites": [
+                  "ALT-7075",
+                  "TXN-101702",
+                  "TXN-101710"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "No look-back rule fired on the activity in the review window.",
+                "cites": [
+                  "ALT-7075",
+                  "TXN-101702",
+                  "TXN-101710"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1809,7 +4891,139 @@
             "key_evidence"
           ],
           "error": "",
-          "latency_s": 0.8197,
+          "latency_s": 1.294,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "pass",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "fail",
+              "reason": "cites 1 of the deciding transactions, needs 2"
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "escalate",
+            "reasons": [
+              "sanctions_match"
+            ],
+            "narrative": [
+              {
+                "text": "Counterparty name scores 0.90 or more against an SDN entry.",
+                "cites": [
+                  "TXN-100947",
+                  "SDN-39281"
+                ]
+              }
+            ],
+            "next_step": "Open an investigation.",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [
+                {
+                  "txn": "TXN-100947",
+                  "counterparty": "CPY-5187",
+                  "sdn": "SDN-39281"
+                },
+                {
+                  "txn": "TXN-100955",
+                  "counterparty": "CPY-5187",
+                  "sdn": "SDN-39281"
+                }
+              ],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "key_evidence"
+          ],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "pass",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "fail",
+              "reason": "cites 1 of the deciding transactions, needs 2"
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "escalate",
+            "reasons": [
+              "sanctions_match"
+            ],
+            "narrative": [
+              {
+                "text": "Counterparty name scores 0.90 or more against an SDN entry.",
+                "cites": [
+                  "TXN-100947",
+                  "SDN-39281"
+                ]
+              }
+            ],
+            "next_step": "Open an investigation.",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [
+                {
+                  "txn": "TXN-100947",
+                  "counterparty": "CPY-5187",
+                  "sdn": "SDN-39281"
+                },
+                {
+                  "txn": "TXN-100955",
+                  "counterparty": "CPY-5187",
+                  "sdn": "SDN-39281"
+                }
+              ],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "key_evidence"
+          ],
+          "error": "",
+          "latency_s": 0.0,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1882,7 +5096,119 @@
             "disposition"
           ],
           "error": "",
-          "latency_s": 0.6494,
+          "latency_s": 0.8761,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "fail",
+              "reason": ""
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "escalate",
+            "reasons": [
+              "volume_mismatch"
+            ],
+            "narrative": [
+              {
+                "text": "Inbound volume more than three times the expected monthly volume.",
+                "cites": [
+                  "TXN-102346",
+                  "TXN-102267",
+                  "TXN-102259"
+                ]
+              }
+            ],
+            "next_step": "Open an investigation.",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "disposition"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "fail",
+              "reason": ""
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "escalate",
+            "reasons": [
+              "volume_mismatch"
+            ],
+            "narrative": [
+              {
+                "text": "Inbound volume more than three times the expected monthly volume.",
+                "cites": [
+                  "TXN-102346",
+                  "TXN-102267",
+                  "TXN-102259"
+                ]
+              }
+            ],
+            "next_step": "Open an investigation.",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "disposition"
+          ],
+          "error": "",
+          "latency_s": 0.0,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1945,7 +5271,139 @@
             "key_evidence"
           ],
           "error": "",
-          "latency_s": 2.3979,
+          "latency_s": 3.6832,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "pass",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "fail",
+              "reason": "cites 1 of the deciding transactions, needs 2"
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "escalate",
+            "reasons": [
+              "sanctions_match"
+            ],
+            "narrative": [
+              {
+                "text": "Counterparty name scores 0.90 or more against an SDN entry.",
+                "cites": [
+                  "TXN-101163",
+                  "SDN-42206"
+                ]
+              }
+            ],
+            "next_step": "Open an investigation.",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [
+                {
+                  "txn": "TXN-101163",
+                  "counterparty": "CPY-5209",
+                  "sdn": "SDN-42206"
+                },
+                {
+                  "txn": "TXN-101172",
+                  "counterparty": "CPY-5209",
+                  "sdn": "SDN-42206"
+                }
+              ],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "key_evidence"
+          ],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "pass",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "fail",
+              "reason": "cites 1 of the deciding transactions, needs 2"
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "escalate",
+            "reasons": [
+              "sanctions_match"
+            ],
+            "narrative": [
+              {
+                "text": "Counterparty name scores 0.90 or more against an SDN entry.",
+                "cites": [
+                  "TXN-101163",
+                  "SDN-42206"
+                ]
+              }
+            ],
+            "next_step": "Open an investigation.",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [
+                {
+                  "txn": "TXN-101163",
+                  "counterparty": "CPY-5209",
+                  "sdn": "SDN-42206"
+                },
+                {
+                  "txn": "TXN-101172",
+                  "counterparty": "CPY-5209",
+                  "sdn": "SDN-42206"
+                }
+              ],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "key_evidence"
+          ],
+          "error": "",
+          "latency_s": 0.0001,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2019,7 +5477,121 @@
             "key_evidence"
           ],
           "error": "",
-          "latency_s": 1.2143,
+          "latency_s": 1.833,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "pass",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "fail",
+              "reason": "expected pass_through, got ['volume_mismatch']"
+            },
+            "key_evidence": {
+              "result": "fail",
+              "reason": "cites 0 of the deciding transactions, needs 2"
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "escalate",
+            "reasons": [
+              "volume_mismatch"
+            ],
+            "narrative": [
+              {
+                "text": "Inbound volume more than three times the expected monthly volume.",
+                "cites": [
+                  "TXN-100674",
+                  "TXN-100691",
+                  "TXN-100683"
+                ]
+              }
+            ],
+            "next_step": "Open an investigation.",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "reason",
+            "key_evidence"
+          ],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "pass",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "fail",
+              "reason": "expected pass_through, got ['volume_mismatch']"
+            },
+            "key_evidence": {
+              "result": "fail",
+              "reason": "cites 0 of the deciding transactions, needs 2"
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "escalate",
+            "reasons": [
+              "volume_mismatch"
+            ],
+            "narrative": [
+              {
+                "text": "Inbound volume more than three times the expected monthly volume.",
+                "cites": [
+                  "TXN-100674",
+                  "TXN-100691",
+                  "TXN-100683"
+                ]
+              }
+            ],
+            "next_step": "Open an investigation.",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "reason",
+            "key_evidence"
+          ],
+          "error": "",
+          "latency_s": 0.0001,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2080,7 +5652,115 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.2909,
+          "latency_s": 0.425,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "No look-back rule fired on the activity in the review window.",
+                "cites": [
+                  "ALT-7086",
+                  "TXN-101910",
+                  "TXN-101913"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "No look-back rule fired on the activity in the review window.",
+                "cites": [
+                  "ALT-7086",
+                  "TXN-101910",
+                  "TXN-101913"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2141,7 +5821,115 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 1.0028,
+          "latency_s": 1.5161,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "pass",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "escalate",
+            "reasons": [
+              "volume_mismatch"
+            ],
+            "narrative": [
+              {
+                "text": "Inbound volume more than three times the expected monthly volume.",
+                "cites": [
+                  "TXN-100755",
+                  "TXN-100746",
+                  "TXN-100754"
+                ]
+              }
+            ],
+            "next_step": "Open an investigation.",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "pass",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "escalate",
+            "reasons": [
+              "volume_mismatch"
+            ],
+            "narrative": [
+              {
+                "text": "Inbound volume more than three times the expected monthly volume.",
+                "cites": [
+                  "TXN-100755",
+                  "TXN-100746",
+                  "TXN-100754"
+                ]
+              }
+            ],
+            "next_step": "Open an investigation.",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2202,7 +5990,115 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 2.4622,
+          "latency_s": 4.0647,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "No look-back rule fired on the activity in the review window.",
+                "cites": [
+                  "ALT-7173",
+                  "TXN-104154",
+                  "TXN-104161"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "No look-back rule fired on the activity in the review window.",
+                "cites": [
+                  "ALT-7173",
+                  "TXN-104154",
+                  "TXN-104161"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2265,7 +6161,117 @@
             "disposition"
           ],
           "error": "",
-          "latency_s": 0.8698,
+          "latency_s": 1.2948,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "fail",
+              "reason": ""
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "escalate",
+            "reasons": [
+              "sanctions_match"
+            ],
+            "narrative": [
+              {
+                "text": "Counterparty name scores 0.90 or more against an SDN entry.",
+                "cites": [
+                  "TXN-102422",
+                  "SDN-39281"
+                ]
+              }
+            ],
+            "next_step": "Open an investigation.",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "disposition"
+          ],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "fail",
+              "reason": ""
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "escalate",
+            "reasons": [
+              "sanctions_match"
+            ],
+            "narrative": [
+              {
+                "text": "Counterparty name scores 0.90 or more against an SDN entry.",
+                "cites": [
+                  "TXN-102422",
+                  "SDN-39281"
+                ]
+              }
+            ],
+            "next_step": "Open an investigation.",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "disposition"
+          ],
+          "error": "",
+          "latency_s": 0.0,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2325,7 +6331,115 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.2703,
+          "latency_s": 0.4084,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "pass",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "escalate",
+            "reasons": [
+              "volume_mismatch"
+            ],
+            "narrative": [
+              {
+                "text": "Inbound volume more than three times the expected monthly volume.",
+                "cites": [
+                  "TXN-100830",
+                  "TXN-100818",
+                  "TXN-100822"
+                ]
+              }
+            ],
+            "next_step": "Open an investigation.",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "pass",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "escalate",
+            "reasons": [
+              "volume_mismatch"
+            ],
+            "narrative": [
+              {
+                "text": "Inbound volume more than three times the expected monthly volume.",
+                "cites": [
+                  "TXN-100830",
+                  "TXN-100818",
+                  "TXN-100822"
+                ]
+              }
+            ],
+            "next_step": "Open an investigation.",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2386,7 +6500,115 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.2374,
+          "latency_s": 0.3661,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "No look-back rule fired on the activity in the review window.",
+                "cites": [
+                  "ALT-7138",
+                  "TXN-102936",
+                  "TXN-102940"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "No look-back rule fired on the activity in the review window.",
+                "cites": [
+                  "ALT-7138",
+                  "TXN-102936",
+                  "TXN-102940"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2447,7 +6669,115 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.5547,
+          "latency_s": 0.7827,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "No look-back rule fired on the activity in the review window.",
+                "cites": [
+                  "ALT-7170",
+                  "TXN-103965",
+                  "TXN-103970"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "No look-back rule fired on the activity in the review window.",
+                "cites": [
+                  "ALT-7170",
+                  "TXN-103965",
+                  "TXN-103970"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2511,7 +6841,121 @@
             "disposition"
           ],
           "error": "",
-          "latency_s": 0.8316,
+          "latency_s": 1.156,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "fail",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "fail",
+              "reason": ""
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "No look-back rule fired on the activity in the review window.",
+                "cites": [
+                  "ALT-7065",
+                  "TXN-101475",
+                  "TXN-101484"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_escalation",
+            "disposition"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "fail",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "fail",
+              "reason": ""
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "No look-back rule fired on the activity in the review window.",
+                "cites": [
+                  "ALT-7065",
+                  "TXN-101475",
+                  "TXN-101484"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_escalation",
+            "disposition"
+          ],
+          "error": "",
+          "latency_s": 0.0,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2572,7 +7016,115 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 2.9664,
+          "latency_s": 4.3938,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "No look-back rule fired on the activity in the review window.",
+                "cites": [
+                  "ALT-7185",
+                  "TXN-104390",
+                  "TXN-104396"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "disposition": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "disposition": "close",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "narrative": [
+              {
+                "text": "No look-back rule fired on the activity in the review window.",
+                "cites": [
+                  "ALT-7185",
+                  "TXN-104390",
+                  "TXN-104396"
+                ]
+              }
+            ],
+            "next_step": "",
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "sanctions_matches": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {

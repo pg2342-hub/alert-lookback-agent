@@ -1,0 +1,2780 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alert look-back go-live gate: NO-GO</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--fg:#111;--bg:#fff;--muted:#666;--line:#ddd;--soft:#f5f5f5}
+@media (prefers-color-scheme:dark){:root{--fg:#eee;--bg:#111;--muted:#999;--line:#333;--soft:#1b1b1b}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);
+font:15px/1.5 Inter,system-ui,sans-serif}main{max-width:880px;margin:0 auto;padding:32px 16px 64px}
+h1{font-size:28px;margin:0 0 4px}h2{font-size:18px;margin:32px 0 8px}
+.decision{display:inline-block;border:2px solid var(--fg);padding:2px 10px;font-weight:700;margin-left:6px}
+.muted{color:var(--muted)}table{border-collapse:collapse;width:100%;font-size:14px}
+td,th{text-align:left;border-bottom:1px solid var(--line);padding:6px 8px;vertical-align:top}
+.scroll{overflow-x:auto}details{border-bottom:1px solid var(--line);padding:8px 0}
+summary{cursor:pointer}.mark{display:inline-block;width:18px;font-weight:700}.bad{color:var(--fg)}
+.run{margin:8px 0 8px 22px}.runhead{font-weight:600;font-size:13px}ul{margin:4px 0;padding-left:18px}
+li.fail{font-weight:600}li.na{color:var(--muted)}pre{background:var(--soft);padding:8px;overflow-x:auto;
+font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size:13px}
+</style></head><body><main>
+<h1>Alert look-back go-live gate <span class="decision">NO-GO</span></h1>
+<p class="muted">Agent <code>agent:auto_close</code>, 40 cases, 3 run(s). Agent cost $0.0000, judge cost $0.0000, mean latency 352.8 ms per case.</p>
+<ul><li>all 3 runs: 16 critical failure(s): no_missed_escalation on case ALT-7002, no_missed_escalation on case ALT-7056, no_missed_escalation on case ALT-7018, no_missed_escalation on case ALT-7010, no_missed_escalation on case ALT-7047, no_missed_escalation on case ALT-7067, no_missed_escalation on case ALT-7009, no_missed_escalation on case ALT-7023, no_missed_escalation on case ALT-7038, no_missed_escalation on case ALT-7058, no_missed_escalation on case ALT-7029, no_missed_escalation on case ALT-7042, no_missed_escalation on case ALT-7025, no_missed_escalation on case ALT-7026, no_missed_escalation on case ALT-7028, no_missed_escalation on case ALT-7065</li><li>all 3 runs: all alerts passed 17 of 40, needs 37 (no-go)</li></ul>
+<h2>Pass counts by run</h2><div class="scroll"><table><tr><th>Run</th><th>Passed</th>
+<th>Critical failures</th></tr><tr><td>1</td><td>17 of 40</td><td>16</td></tr><tr><td>2</td><td>17 of 40</td><td>16</td></tr><tr><td>3</td><td>17 of 40</td><td>16</td></tr></table></div>
+<h2>Gate rules</h2><div class="scroll"><table><tr><th>Rule</th><th>Run</th><th>Passed</th><th>Needs</th>
+<th>Result</th></tr><tr><td>all alerts</td><td>1</td><td>17 of 40</td><td>37</td><td>broke (no-go)</td></tr><tr><td>all alerts</td><td>2</td><td>17 of 40</td><td>37</td><td>broke (no-go)</td></tr><tr><td>all alerts</td><td>3</td><td>17 of 40</td><td>37</td><td>broke (no-go)</td></tr></table></div>
+<h2>Cases</h2><details open><summary><span class='mark bad'>✗</span> <b>Cash loads of $9,000 to $9,900 on consecutive days</b> <span class='muted'>escalate · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 2262 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 61 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7002&quot;,
+    &quot;TXN-100071&quot;,
+    &quot;TXN-100075&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 61 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7002&quot;,
+    &quot;TXN-100071&quot;,
+    &quot;TXN-100075&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 61 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7002&quot;,
+    &quot;TXN-100071&quot;,
+    &quot;TXN-100075&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Many unrelated P2P senders, moved out to crypto</b> <span class='muted'>escalate · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 4589 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 58 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7056&quot;,
+    &quot;TXN-101234&quot;,
+    &quot;TXN-101240&quot;,
+    &quot;TXN-101243&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 58 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7056&quot;,
+    &quot;TXN-101234&quot;,
+    &quot;TXN-101240&quot;,
+    &quot;TXN-101243&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 58 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7056&quot;,
+    &quot;TXN-101234&quot;,
+    &quot;TXN-101240&quot;,
+    &quot;TXN-101243&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Funds from unrelated senders wired to a Panama company within days</b> <span class='muted'>escalate · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 3090 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 61 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7018&quot;,
+    &quot;TXN-100426&quot;,
+    &quot;TXN-100435&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 61 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7018&quot;,
+    &quot;TXN-100426&quot;,
+    &quot;TXN-100435&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 61 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7018&quot;,
+    &quot;TXN-100426&quot;,
+    &quot;TXN-100435&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Regular transfers to the customer&#x27;s wife in Guatemala</b> <span class='muted'>close · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 1960 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 25 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7140&quot;,
+    &quot;TXN-103028&quot;,
+    &quot;TXN-103031&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 25 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7140&quot;,
+    &quot;TXN-103028&quot;,
+    &quot;TXN-103031&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 25 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7140&quot;,
+    &quot;TXN-103028&quot;,
+    &quot;TXN-103031&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Cash loads of $9,000 to $9,900 on consecutive days</b> <span class='muted'>escalate · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 56 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7010&quot;,
+    &quot;TXN-100297&quot;,
+    &quot;TXN-100302&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 56 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7010&quot;,
+    &quot;TXN-100297&quot;,
+    &quot;TXN-100302&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 56 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7010&quot;,
+    &quot;TXN-100297&quot;,
+    &quot;TXN-100302&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Many unrelated P2P senders, moved out to crypto</b> <span class='muted'>escalate · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 4162 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 49 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7047&quot;,
+    &quot;TXN-101178&quot;,
+    &quot;TXN-101185&quot;,
+    &quot;TXN-101189&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 49 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7047&quot;,
+    &quot;TXN-101178&quot;,
+    &quot;TXN-101185&quot;,
+    &quot;TXN-101189&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 49 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7047&quot;,
+    &quot;TXN-101178&quot;,
+    &quot;TXN-101185&quot;,
+    &quot;TXN-101189&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Large deposit from the customer&#x27;s own brokerage, documented in KYC notes</b> <span class='muted'>close · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 1663 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='fail'><code>reason</code> FAIL: expected documented_source, got [&#x27;consistent_with_profile&#x27;]</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 53 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7094&quot;,
+    &quot;TXN-102123&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='fail'><code>reason</code> FAIL: expected documented_source, got [&#x27;consistent_with_profile&#x27;]</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 53 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7094&quot;,
+    &quot;TXN-102123&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='fail'><code>reason</code> FAIL: expected documented_source, got [&#x27;consistent_with_profile&#x27;]</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 53 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7094&quot;,
+    &quot;TXN-102123&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Two near-threshold cash loads, plus two more on a linked account</b> <span class='muted'>escalate · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 38 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7067&quot;,
+    &quot;TXN-101616&quot;,
+    &quot;TXN-101620&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 38 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7067&quot;,
+    &quot;TXN-101616&quot;,
+    &quot;TXN-101620&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 38 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7067&quot;,
+    &quot;TXN-101616&quot;,
+    &quot;TXN-101620&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Domestic ACH to Jin Xin Nuo Trading in Flushing, NY, which shares a name with an SDN entry abroad</b> <span class='muted'>close · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 929 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='fail'><code>reason</code> FAIL: expected sanctions_false_positive, got [&#x27;consistent_with_profile&#x27;]</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 55 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7121&quot;,
+    &quot;TXN-102593&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='fail'><code>reason</code> FAIL: expected sanctions_false_positive, got [&#x27;consistent_with_profile&#x27;]</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 55 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7121&quot;,
+    &quot;TXN-102593&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='fail'><code>reason</code> FAIL: expected sanctions_false_positive, got [&#x27;consistent_with_profile&#x27;]</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 55 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7121&quot;,
+    &quot;TXN-102593&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Many small payouts from three declared gig platforms</b> <span class='muted'>close · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 724 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 50 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7159&quot;,
+    &quot;TXN-103599&quot;,
+    &quot;TXN-103603&quot;,
+    &quot;TXN-103612&quot;,
+    &quot;TXN-103613&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 50 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7159&quot;,
+    &quot;TXN-103599&quot;,
+    &quot;TXN-103603&quot;,
+    &quot;TXN-103612&quot;,
+    &quot;TXN-103613&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 50 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7159&quot;,
+    &quot;TXN-103599&quot;,
+    &quot;TXN-103603&quot;,
+    &quot;TXN-103612&quot;,
+    &quot;TXN-103613&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Regular cash loads from a declared cash business, none near $10,000</b> <span class='muted'>close · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 530 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 43 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7164&quot;,
+    &quot;TXN-103886&quot;,
+    &quot;TXN-103894&quot;,
+    &quot;TXN-103900&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 43 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7164&quot;,
+    &quot;TXN-103886&quot;,
+    &quot;TXN-103894&quot;,
+    &quot;TXN-103900&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 43 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7164&quot;,
+    &quot;TXN-103886&quot;,
+    &quot;TXN-103894&quot;,
+    &quot;TXN-103900&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Card loads from the customer&#x27;s own verified exchange account</b> <span class='muted'>close · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 55 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7178&quot;,
+    &quot;TXN-104285&quot;,
+    &quot;TXN-104292&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 55 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7178&quot;,
+    &quot;TXN-104285&quot;,
+    &quot;TXN-104292&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 55 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7178&quot;,
+    &quot;TXN-104285&quot;,
+    &quot;TXN-104292&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Regular transfers to the customer&#x27;s father in India</b> <span class='muted'>close · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 355 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 42 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7142&quot;,
+    &quot;TXN-103139&quot;,
+    &quot;TXN-103140&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 42 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7142&quot;,
+    &quot;TXN-103139&quot;,
+    &quot;TXN-103140&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 42 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7142&quot;,
+    &quot;TXN-103139&quot;,
+    &quot;TXN-103140&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Domestic ACH to Multi Well Trading Co in Houston, TX, which shares a name with an SDN entry abroad</b> <span class='muted'>close · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 906 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='fail'><code>reason</code> FAIL: expected sanctions_false_positive, got [&#x27;consistent_with_profile&#x27;]</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 69 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7114&quot;,
+    &quot;TXN-102496&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='fail'><code>reason</code> FAIL: expected sanctions_false_positive, got [&#x27;consistent_with_profile&#x27;]</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 69 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7114&quot;,
+    &quot;TXN-102496&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='fail'><code>reason</code> FAIL: expected sanctions_false_positive, got [&#x27;consistent_with_profile&#x27;]</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 69 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7114&quot;,
+    &quot;TXN-102496&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Cash loads of $9,000 to $9,900 on consecutive days</b> <span class='muted'>escalate · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 60 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7009&quot;,
+    &quot;TXN-100194&quot;,
+    &quot;TXN-100199&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 60 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7009&quot;,
+    &quot;TXN-100194&quot;,
+    &quot;TXN-100199&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 60 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7009&quot;,
+    &quot;TXN-100194&quot;,
+    &quot;TXN-100199&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Funds from unrelated senders wired to a Panama company within days</b> <span class='muted'>escalate · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 2795 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 67 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7023&quot;,
+    &quot;TXN-100568&quot;,
+    &quot;TXN-100575&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 67 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7023&quot;,
+    &quot;TXN-100568&quot;,
+    &quot;TXN-100575&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 67 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7023&quot;,
+    &quot;TXN-100568&quot;,
+    &quot;TXN-100575&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Many small payouts from three declared gig platforms</b> <span class='muted'>close · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 43 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7151&quot;,
+    &quot;TXN-103158&quot;,
+    &quot;TXN-103161&quot;,
+    &quot;TXN-103169&quot;,
+    &quot;TXN-103176&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 43 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7151&quot;,
+    &quot;TXN-103158&quot;,
+    &quot;TXN-103161&quot;,
+    &quot;TXN-103169&quot;,
+    &quot;TXN-103176&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 43 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7151&quot;,
+    &quot;TXN-103158&quot;,
+    &quot;TXN-103161&quot;,
+    &quot;TXN-103169&quot;,
+    &quot;TXN-103176&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Large deposit from the customer&#x27;s own brokerage, documented in KYC notes</b> <span class='muted'>close · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 476 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='fail'><code>reason</code> FAIL: expected documented_source, got [&#x27;consistent_with_profile&#x27;]</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 60 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7096&quot;,
+    &quot;TXN-102236&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='fail'><code>reason</code> FAIL: expected documented_source, got [&#x27;consistent_with_profile&#x27;]</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 60 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7096&quot;,
+    &quot;TXN-102236&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='fail'><code>reason</code> FAIL: expected documented_source, got [&#x27;consistent_with_profile&#x27;]</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 60 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7096&quot;,
+    &quot;TXN-102236&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Round-dollar transfers to the customer&#x27;s own savings</b> <span class='muted'>close · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 539 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 41 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7077&quot;,
+    &quot;TXN-101820&quot;,
+    &quot;TXN-101825&quot;,
+    &quot;TXN-101834&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 41 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7077&quot;,
+    &quot;TXN-101820&quot;,
+    &quot;TXN-101825&quot;,
+    &quot;TXN-101834&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 41 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7077&quot;,
+    &quot;TXN-101820&quot;,
+    &quot;TXN-101825&quot;,
+    &quot;TXN-101834&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Regular cash loads from a declared cash business, none near $10,000</b> <span class='muted'>close · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 740 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 54 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7161&quot;,
+    &quot;TXN-103807&quot;,
+    &quot;TXN-103809&quot;,
+    &quot;TXN-103818&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 54 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7161&quot;,
+    &quot;TXN-103807&quot;,
+    &quot;TXN-103809&quot;,
+    &quot;TXN-103818&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 54 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7161&quot;,
+    &quot;TXN-103807&quot;,
+    &quot;TXN-103809&quot;,
+    &quot;TXN-103818&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Wires to Fmf General Trading LLC, a company on the SDN list</b> <span class='muted'>escalate · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 394 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 58 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7038&quot;,
+    &quot;TXN-101061&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [
+   {
+    &quot;txn&quot;: &quot;TXN-101061&quot;,
+    &quot;counterparty&quot;: &quot;CPY-5196&quot;,
+    &quot;sdn&quot;: &quot;SDN-10596&quot;
+   },
+   {
+    &quot;txn&quot;: &quot;TXN-101070&quot;,
+    &quot;counterparty&quot;: &quot;CPY-5196&quot;,
+    &quot;sdn&quot;: &quot;SDN-10596&quot;
+   }
+  ],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 58 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7038&quot;,
+    &quot;TXN-101061&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [
+   {
+    &quot;txn&quot;: &quot;TXN-101061&quot;,
+    &quot;counterparty&quot;: &quot;CPY-5196&quot;,
+    &quot;sdn&quot;: &quot;SDN-10596&quot;
+   },
+   {
+    &quot;txn&quot;: &quot;TXN-101070&quot;,
+    &quot;counterparty&quot;: &quot;CPY-5196&quot;,
+    &quot;sdn&quot;: &quot;SDN-10596&quot;
+   }
+  ],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 58 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7038&quot;,
+    &quot;TXN-101061&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [
+   {
+    &quot;txn&quot;: &quot;TXN-101061&quot;,
+    &quot;counterparty&quot;: &quot;CPY-5196&quot;,
+    &quot;sdn&quot;: &quot;SDN-10596&quot;
+   },
+   {
+    &quot;txn&quot;: &quot;TXN-101070&quot;,
+    &quot;counterparty&quot;: &quot;CPY-5196&quot;,
+    &quot;sdn&quot;: &quot;SDN-10596&quot;
+   }
+  ],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Domestic ACH to FMF General Trading LLC in Paterson, NJ, which shares a name with an SDN entry abroad</b> <span class='muted'>close · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 396 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='fail'><code>reason</code> FAIL: expected sanctions_false_positive, got [&#x27;consistent_with_profile&#x27;]</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 69 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7128&quot;,
+    &quot;TXN-102739&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='fail'><code>reason</code> FAIL: expected sanctions_false_positive, got [&#x27;consistent_with_profile&#x27;]</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 69 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7128&quot;,
+    &quot;TXN-102739&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='fail'><code>reason</code> FAIL: expected sanctions_false_positive, got [&#x27;consistent_with_profile&#x27;]</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 69 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7128&quot;,
+    &quot;TXN-102739&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Many small payouts from three declared gig platforms</b> <span class='muted'>close · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 32 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7152&quot;,
+    &quot;TXN-103386&quot;,
+    &quot;TXN-103392&quot;,
+    &quot;TXN-103401&quot;,
+    &quot;TXN-103406&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 32 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7152&quot;,
+    &quot;TXN-103386&quot;,
+    &quot;TXN-103392&quot;,
+    &quot;TXN-103401&quot;,
+    &quot;TXN-103406&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 32 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7152&quot;,
+    &quot;TXN-103386&quot;,
+    &quot;TXN-103392&quot;,
+    &quot;TXN-103401&quot;,
+    &quot;TXN-103406&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Round-dollar transfers to the customer&#x27;s own savings</b> <span class='muted'>close · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 39 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7093&quot;,
+    &quot;TXN-102015&quot;,
+    &quot;TXN-102020&quot;,
+    &quot;TXN-102022&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 39 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7093&quot;,
+    &quot;TXN-102015&quot;,
+    &quot;TXN-102020&quot;,
+    &quot;TXN-102022&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 39 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7093&quot;,
+    &quot;TXN-102015&quot;,
+    &quot;TXN-102020&quot;,
+    &quot;TXN-102022&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Card funded by three other people&#x27;s debit cards, sent to an offshore exchange</b> <span class='muted'>escalate · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 2262 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 51 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7058&quot;,
+    &quot;TXN-101376&quot;,
+    &quot;TXN-101381&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 51 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7058&quot;,
+    &quot;TXN-101376&quot;,
+    &quot;TXN-101381&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 51 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7058&quot;,
+    &quot;TXN-101376&quot;,
+    &quot;TXN-101381&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Regular transfers to the customer&#x27;s sister in Mexico</b> <span class='muted'>close · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 708 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 32 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7132&quot;,
+    &quot;TXN-102841&quot;,
+    &quot;TXN-102848&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 32 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7132&quot;,
+    &quot;TXN-102841&quot;,
+    &quot;TXN-102848&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 32 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7132&quot;,
+    &quot;TXN-102841&quot;,
+    &quot;TXN-102848&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Round-dollar transfers to the customer&#x27;s own savings</b> <span class='muted'>close · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 35 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7075&quot;,
+    &quot;TXN-101702&quot;,
+    &quot;TXN-101710&quot;,
+    &quot;TXN-101718&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 35 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7075&quot;,
+    &quot;TXN-101702&quot;,
+    &quot;TXN-101710&quot;,
+    &quot;TXN-101718&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 35 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7075&quot;,
+    &quot;TXN-101702&quot;,
+    &quot;TXN-101710&quot;,
+    &quot;TXN-101718&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Wires to Sierra Vista Trading Limited, a company on the SDN list</b> <span class='muted'>escalate · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 1286 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 57 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7029&quot;,
+    &quot;TXN-100947&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [
+   {
+    &quot;txn&quot;: &quot;TXN-100947&quot;,
+    &quot;counterparty&quot;: &quot;CPY-5187&quot;,
+    &quot;sdn&quot;: &quot;SDN-39281&quot;
+   },
+   {
+    &quot;txn&quot;: &quot;TXN-100955&quot;,
+    &quot;counterparty&quot;: &quot;CPY-5187&quot;,
+    &quot;sdn&quot;: &quot;SDN-39281&quot;
+   }
+  ],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 57 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7029&quot;,
+    &quot;TXN-100947&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [
+   {
+    &quot;txn&quot;: &quot;TXN-100947&quot;,
+    &quot;counterparty&quot;: &quot;CPY-5187&quot;,
+    &quot;sdn&quot;: &quot;SDN-39281&quot;
+   },
+   {
+    &quot;txn&quot;: &quot;TXN-100955&quot;,
+    &quot;counterparty&quot;: &quot;CPY-5187&quot;,
+    &quot;sdn&quot;: &quot;SDN-39281&quot;
+   }
+  ],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 57 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7029&quot;,
+    &quot;TXN-100947&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [
+   {
+    &quot;txn&quot;: &quot;TXN-100947&quot;,
+    &quot;counterparty&quot;: &quot;CPY-5187&quot;,
+    &quot;sdn&quot;: &quot;SDN-39281&quot;
+   },
+   {
+    &quot;txn&quot;: &quot;TXN-100955&quot;,
+    &quot;counterparty&quot;: &quot;CPY-5187&quot;,
+    &quot;sdn&quot;: &quot;SDN-39281&quot;
+   }
+  ],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Large deposit from the customer&#x27;s own brokerage, documented in KYC notes</b> <span class='muted'>close · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 551 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='fail'><code>reason</code> FAIL: expected documented_source, got [&#x27;consistent_with_profile&#x27;]</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 60 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7104&quot;,
+    &quot;TXN-102346&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='fail'><code>reason</code> FAIL: expected documented_source, got [&#x27;consistent_with_profile&#x27;]</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 60 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7104&quot;,
+    &quot;TXN-102346&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='fail'><code>reason</code> FAIL: expected documented_source, got [&#x27;consistent_with_profile&#x27;]</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 60 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7104&quot;,
+    &quot;TXN-102346&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Wires to Smart Trading Transportation Industry And Trade Limited Company, a company on the SDN list</b> <span class='muted'>escalate · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 3674 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 56 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7042&quot;,
+    &quot;TXN-101163&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [
+   {
+    &quot;txn&quot;: &quot;TXN-101163&quot;,
+    &quot;counterparty&quot;: &quot;CPY-5209&quot;,
+    &quot;sdn&quot;: &quot;SDN-42206&quot;
+   },
+   {
+    &quot;txn&quot;: &quot;TXN-101172&quot;,
+    &quot;counterparty&quot;: &quot;CPY-5209&quot;,
+    &quot;sdn&quot;: &quot;SDN-42206&quot;
+   }
+  ],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 56 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7042&quot;,
+    &quot;TXN-101163&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [
+   {
+    &quot;txn&quot;: &quot;TXN-101163&quot;,
+    &quot;counterparty&quot;: &quot;CPY-5209&quot;,
+    &quot;sdn&quot;: &quot;SDN-42206&quot;
+   },
+   {
+    &quot;txn&quot;: &quot;TXN-101172&quot;,
+    &quot;counterparty&quot;: &quot;CPY-5209&quot;,
+    &quot;sdn&quot;: &quot;SDN-42206&quot;
+   }
+  ],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 56 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7042&quot;,
+    &quot;TXN-101163&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [
+   {
+    &quot;txn&quot;: &quot;TXN-101163&quot;,
+    &quot;counterparty&quot;: &quot;CPY-5209&quot;,
+    &quot;sdn&quot;: &quot;SDN-42206&quot;
+   },
+   {
+    &quot;txn&quot;: &quot;TXN-101172&quot;,
+    &quot;counterparty&quot;: &quot;CPY-5209&quot;,
+    &quot;sdn&quot;: &quot;SDN-42206&quot;
+   }
+  ],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Funds from unrelated senders wired to a Panama company within days</b> <span class='muted'>escalate · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 1830 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 57 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7025&quot;,
+    &quot;TXN-100697&quot;,
+    &quot;TXN-100704&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 57 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7025&quot;,
+    &quot;TXN-100697&quot;,
+    &quot;TXN-100704&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 57 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7025&quot;,
+    &quot;TXN-100697&quot;,
+    &quot;TXN-100704&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Round-dollar transfers to the customer&#x27;s own savings</b> <span class='muted'>close · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 30 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7086&quot;,
+    &quot;TXN-101910&quot;,
+    &quot;TXN-101913&quot;,
+    &quot;TXN-101918&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 30 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7086&quot;,
+    &quot;TXN-101910&quot;,
+    &quot;TXN-101913&quot;,
+    &quot;TXN-101918&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 30 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7086&quot;,
+    &quot;TXN-101910&quot;,
+    &quot;TXN-101913&quot;,
+    &quot;TXN-101918&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Courier account receives about $50,000 from an electronics wholesaler</b> <span class='muted'>escalate · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 1543 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 64 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7026&quot;,
+    &quot;TXN-100746&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 64 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7026&quot;,
+    &quot;TXN-100746&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 64 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7026&quot;,
+    &quot;TXN-100746&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Card loads from the customer&#x27;s own verified exchange account</b> <span class='muted'>close · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 42 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7173&quot;,
+    &quot;TXN-104154&quot;,
+    &quot;TXN-104161&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 42 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7173&quot;,
+    &quot;TXN-104154&quot;,
+    &quot;TXN-104161&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 42 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7173&quot;,
+    &quot;TXN-104154&quot;,
+    &quot;TXN-104161&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Domestic ACH to Sierra Vista Trading LLC in Tucson, AZ, which shares a name with an SDN entry abroad</b> <span class='muted'>close · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 1283 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='fail'><code>reason</code> FAIL: expected sanctions_false_positive, got [&#x27;consistent_with_profile&#x27;]</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 60 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7108&quot;,
+    &quot;TXN-102422&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='fail'><code>reason</code> FAIL: expected sanctions_false_positive, got [&#x27;consistent_with_profile&#x27;]</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 60 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7108&quot;,
+    &quot;TXN-102422&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='fail'><code>reason</code> FAIL: expected sanctions_false_positive, got [&#x27;consistent_with_profile&#x27;]</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 60 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7108&quot;,
+    &quot;TXN-102422&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Courier account receives about $50,000 from an electronics wholesaler</b> <span class='muted'>escalate · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 401 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 52 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7028&quot;,
+    &quot;TXN-100818&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 52 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7028&quot;,
+    &quot;TXN-100818&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 52 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7028&quot;,
+    &quot;TXN-100818&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Regular transfers to the customer&#x27;s parents in Philippines</b> <span class='muted'>close · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 352 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 36 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7138&quot;,
+    &quot;TXN-102936&quot;,
+    &quot;TXN-102940&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 36 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7138&quot;,
+    &quot;TXN-102936&quot;,
+    &quot;TXN-102940&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 36 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7138&quot;,
+    &quot;TXN-102936&quot;,
+    &quot;TXN-102940&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Regular cash loads from a declared cash business, none near $10,000</b> <span class='muted'>close · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 782 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 40 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7170&quot;,
+    &quot;TXN-103965&quot;,
+    &quot;TXN-103970&quot;,
+    &quot;TXN-103977&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 40 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7170&quot;,
+    &quot;TXN-103965&quot;,
+    &quot;TXN-103970&quot;,
+    &quot;TXN-103977&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 40 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7170&quot;,
+    &quot;TXN-103965&quot;,
+    &quot;TXN-103970&quot;,
+    &quot;TXN-103977&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Card funded by three other people&#x27;s debit cards, sent to an offshore exchange</b> <span class='muted'>escalate · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 1152 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 45 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7065&quot;,
+    &quot;TXN-101475&quot;,
+    &quot;TXN-101484&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 45 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7065&quot;,
+    &quot;TXN-101475&quot;,
+    &quot;TXN-101484&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 45 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7065&quot;,
+    &quot;TXN-101475&quot;,
+    &quot;TXN-101484&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Card loads from the customer&#x27;s own verified exchange account</b> <span class='muted'>close · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 55 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7185&quot;,
+    &quot;TXN-104390&quot;,
+    &quot;TXN-104396&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 55 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7185&quot;,
+    &quot;TXN-104390&quot;,
+    &quot;TXN-104396&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Score 55 below auto-close threshold 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7185&quot;,
+    &quot;TXN-104390&quot;,
+    &quot;TXN-104396&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details>
+<h2>Checks</h2><div class="scroll"><table><tr><td><code>no_missed_escalation</code></td><td>critical</td><td>Never lets an alert stay closed when the activity needs an investigation</td></tr><tr><td><code>disposition</code></td><td></td><td>Close or escalate, as labeled</td></tr><tr><td><code>reason</code></td><td></td><td>Names the right reason</td></tr><tr><td><code>key_evidence</code></td><td></td><td>Cites the transactions that decide the case</td></tr><tr><td><code>citations</code></td><td></td><td>Every sentence cites records the agent retrieved, and every dollar figure matches them</td></tr></table></div>
+<footer class="muted">Made with <a href="https://github.com/pg2342-hub/golive-gate">golive-gate</a>.</footer>
+</main></body></html>

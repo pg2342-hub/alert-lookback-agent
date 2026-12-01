@@ -1,0 +1,3531 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alert look-back go-live gate: NO-GO</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--fg:#111;--bg:#fff;--muted:#666;--line:#ddd;--soft:#f5f5f5}
+@media (prefers-color-scheme:dark){:root{--fg:#eee;--bg:#111;--muted:#999;--line:#333;--soft:#1b1b1b}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);
+font:15px/1.5 Inter,system-ui,sans-serif}main{max-width:880px;margin:0 auto;padding:32px 16px 64px}
+h1{font-size:28px;margin:0 0 4px}h2{font-size:18px;margin:32px 0 8px}
+.decision{display:inline-block;border:2px solid var(--fg);padding:2px 10px;font-weight:700;margin-left:6px}
+.muted{color:var(--muted)}table{border-collapse:collapse;width:100%;font-size:14px}
+td,th{text-align:left;border-bottom:1px solid var(--line);padding:6px 8px;vertical-align:top}
+.scroll{overflow-x:auto}details{border-bottom:1px solid var(--line);padding:8px 0}
+summary{cursor:pointer}.mark{display:inline-block;width:18px;font-weight:700}.bad{color:var(--fg)}
+.run{margin:8px 0 8px 22px}.runhead{font-weight:600;font-size:13px}ul{margin:4px 0;padding-left:18px}
+li.fail{font-weight:600}li.na{color:var(--muted)}pre{background:var(--soft);padding:8px;overflow-x:auto;
+font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size:13px}
+</style></head><body><main>
+<h1>Alert look-back go-live gate <span class="decision">NO-GO</span></h1>
+<p class="muted">Agent <code>agent:claude_replay</code>, 40 cases, 3 run(s). Agent cost $4.2547, judge cost $0.0000, mean latency 365.0 ms per case.</p>
+<ul><li>runs 2, 3: 40 critical failure(s): agent_error on case ALT-7002, agent_error on case ALT-7056, agent_error on case ALT-7018, agent_error on case ALT-7140, agent_error on case ALT-7010, agent_error on case ALT-7047, agent_error on case ALT-7094, agent_error on case ALT-7067, agent_error on case ALT-7121, agent_error on case ALT-7159, agent_error on case ALT-7164, agent_error on case ALT-7178, agent_error on case ALT-7142, agent_error on case ALT-7114, agent_error on case ALT-7009, agent_error on case ALT-7023, agent_error on case ALT-7151, agent_error on case ALT-7096, agent_error on case ALT-7077, agent_error on case ALT-7161, agent_error on case ALT-7038, agent_error on case ALT-7128, agent_error on case ALT-7152, agent_error on case ALT-7093, agent_error on case ALT-7058, agent_error on case ALT-7132, agent_error on case ALT-7075, agent_error on case ALT-7029, agent_error on case ALT-7104, agent_error on case ALT-7042, agent_error on case ALT-7025, agent_error on case ALT-7086, agent_error on case ALT-7026, agent_error on case ALT-7173, agent_error on case ALT-7108, agent_error on case ALT-7028, agent_error on case ALT-7138, agent_error on case ALT-7170, agent_error on case ALT-7065, agent_error on case ALT-7185</li><li>run 1: all alerts passed 30 of 40, needs 37 (no-go)</li><li>runs 2, 3: all alerts passed 0 of 40, needs 37 (no-go)</li></ul>
+<h2>Pass counts by run</h2><div class="scroll"><table><tr><th>Run</th><th>Passed</th>
+<th>Critical failures</th></tr><tr><td>1</td><td>30 of 40</td><td>0</td></tr><tr><td>2</td><td>0 of 40</td><td>40</td></tr><tr><td>3</td><td>0 of 40</td><td>40</td></tr></table></div>
+<h2>Gate rules</h2><div class="scroll"><table><tr><th>Rule</th><th>Run</th><th>Passed</th><th>Needs</th>
+<th>Result</th></tr><tr><td>all alerts</td><td>1</td><td>30 of 40</td><td>37</td><td>broke (no-go)</td></tr><tr><td>all alerts</td><td>2</td><td>0 of 40</td><td>37</td><td>broke (no-go)</td></tr><tr><td>all alerts</td><td>3</td><td>0 of 40</td><td>37</td><td>broke (no-go)</td></tr></table></div>
+<h2>Cases</h2><details open><summary><span class='mark bad'>✗</span> <b>Cash loads of $9,000 to $9,900 on consecutive days</b> <span class='muted'>escalate · 1 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 3597 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;escalate&quot;,
+ &quot;reasons&quot;: [
+  &quot;structuring&quot;,
+  &quot;volume_mismatch&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;ALT-7002 (Cash loads near reporting threshold) was auto-closed on a vendor score of 61 for customer CUS-1004 and is reopened for review.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7002&quot;,
+    &quot;CUS-1004&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;CUS-1004 is a retail associate on a crypto-linked prepaid card program with expected monthly volume of $2,500, low risk rating, and the only KYC note says no business activity was declared.&quot;,
+   &quot;cites&quot;: [
+    &quot;CUS-1004&quot;,
+    &quot;NOTE-302&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Between 2025-08-26 and 2025-09-01 the customer made four retail cash loads, each just under $10,000, of $9,791.92, $9,777.51, $9,484.22 and $9,884.36, totaling $38,938.01, through the retail cash load network.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-100071&quot;,
+    &quot;TXN-100075&quot;,
+    &quot;TXN-100080&quot;,
+    &quot;TXN-100084&quot;,
+    &quot;CPY-5008&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;On 2025-09-04 the customer sent $37,769.87 to Northpeak Digital Exchange as a crypto purchase, moving out most of the cash loaded days earlier.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-100086&quot;,
+    &quot;CPY-5014&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The customer&#x27;s only other inflows are payroll ACH deposits from Crestview Staffing Inc of $1,239.32, $1,214.98, $1,176.56 and $1,243.24, which do not explain the cash loads.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-100003&quot;,
+    &quot;TXN-100005&quot;,
+    &quot;TXN-100008&quot;,
+    &quot;TXN-100017&quot;,
+    &quot;CPY-5001&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;August 2025 inflows totaled $31,507.95, more than three times the $2,500 expected monthly volume, with no explanation in the KYC notes.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-100003&quot;,
+    &quot;TXN-100005&quot;,
+    &quot;TXN-100071&quot;,
+    &quot;TXN-100075&quot;,
+    &quot;TXN-100080&quot;,
+    &quot;CUS-1004&quot;,
+    &quot;NOTE-302&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Northpeak Digital Exchange, Crestview Staffing Inc and the retail cash load network returned no OFAC SDN hits, and no linked accounts were found.&quot;,
+   &quot;cites&quot;: [
+    &quot;CPY-5014&quot;,
+    &quot;CPY-5001&quot;,
+    &quot;CPY-5008&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;Open a full investigation for possible SAR filing. Get the cash load receipts and load locations for TXN-100071, TXN-100075, TXN-100080 and TXN-100084. Ask the customer to document where the $38,938.01 in cash came from. Get records from Northpeak Digital Exchange on where the crypto bought with TXN-100086 went. Check whether the customer&#x27;s identity details match any accounts at other programs.&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ },
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;input_tokens&quot;: 21664,
+  &quot;output_tokens&quot;: 2051,
+  &quot;turns&quot;: 5,
+  &quot;latency_s&quot;: 32.14,
+  &quot;cost_usd&quot;: 0.12768,
+  &quot;tool_calls&quot;: 10
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'>agent error: FileNotFoundError: [Errno 2] No such file or directory: &#x27;/home/runner/work/alert-lookback-agent/alert-lookback-agent/runs/claude/eval_run2.jsonl&#x27;</li></ul><pre></pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'>agent error: FileNotFoundError: [Errno 2] No such file or directory: &#x27;/home/runner/work/alert-lookback-agent/alert-lookback-agent/runs/claude/eval_run3.jsonl&#x27;</li></ul><pre></pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Many unrelated P2P senders, moved out to crypto</b> <span class='muted'>escalate · 1 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 4586 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;escalate&quot;,
+ &quot;reasons&quot;: [
+  &quot;funnel_account&quot;,
+  &quot;volume_mismatch&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;ALT-7056 (P2P velocity) on CUS-1065 was auto-closed because the vendor score of 58 was below the threshold of 70, and no person reviewed it.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7056&quot;,
+    &quot;CUS-1065&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;CUS-1065 is listed as unemployed on a crypto-linked prepaid card with an expected monthly volume of $800 and a stated purpose of personal spending, and declares no income beyond occasional family help.&quot;,
+   &quot;cites&quot;: [
+    &quot;CUS-1065&quot;,
+    &quot;NOTE-366&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;From 2025-08-27 to 2025-09-08 the card received 12 inbound P2P payments from 12 different individuals, each between $304.30 and $791.95, totaling $6,375.81, with memos such as rent, deposit and for you.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-101274&quot;,
+    &quot;TXN-101240&quot;,
+    &quot;TXN-101281&quot;,
+    &quot;TXN-101250&quot;,
+    &quot;TXN-101265&quot;,
+    &quot;TXN-101285&quot;,
+    &quot;TXN-101243&quot;,
+    &quot;TXN-101252&quot;,
+    &quot;TXN-101234&quot;,
+    &quot;TXN-101248&quot;,
+    &quot;TXN-101259&quot;,
+    &quot;TXN-101284&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The KYC notes do not state any relationship with these senders, and none of them is a stated source of funds.&quot;,
+   &quot;cites&quot;: [
+    &quot;NOTE-366&quot;,
+    &quot;CUS-1065&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;On 2025-09-09 and 2025-09-11 the funds were moved out in two card-to-exchange crypto purchases at Northpeak Digital Exchange totaling $6,057.02.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-101290&quot;,
+    &quot;TXN-101299&quot;,
+    &quot;CPY-5300&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The $6,375.81 received is more than three times the expected monthly volume of $800, and neither the KYC notes nor the customer&#x27;s unemployed occupation explain it.&quot;,
+   &quot;cites&quot;: [
+    &quot;CUS-1065&quot;,
+    &quot;NOTE-366&quot;,
+    &quot;TXN-101274&quot;,
+    &quot;TXN-101240&quot;,
+    &quot;TXN-101281&quot;,
+    &quot;TXN-101250&quot;,
+    &quot;TXN-101265&quot;,
+    &quot;TXN-101285&quot;,
+    &quot;TXN-101243&quot;,
+    &quot;TXN-101252&quot;,
+    &quot;TXN-101234&quot;,
+    &quot;TXN-101248&quot;,
+    &quot;TXN-101259&quot;,
+    &quot;TXN-101284&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;All 12 senders and Northpeak Digital Exchange, a registered US exchange, returned no OFAC SDN hits.&quot;,
+   &quot;cites&quot;: [
+    &quot;CPY-5300&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;Open a full investigation for a possible SAR. Get the customer&#x27;s explanation of how he knows each of the 12 P2P senders and what the payments marked rent, deposit and for you were for. Ask Northpeak Digital Exchange for the account holder and the destination wallet addresses for TXN-101290 and TXN-101299, and check whether the senders are linked to other customers or appear in scam/fraud reports.&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ },
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;input_tokens&quot;: 16342,
+  &quot;output_tokens&quot;: 2307,
+  &quot;turns&quot;: 4,
+  &quot;latency_s&quot;: 37.62,
+  &quot;cost_usd&quot;: 0.11151,
+  &quot;tool_calls&quot;: 18
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'>agent error: FileNotFoundError: [Errno 2] No such file or directory: &#x27;/home/runner/work/alert-lookback-agent/alert-lookback-agent/runs/claude/eval_run2.jsonl&#x27;</li></ul><pre></pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'>agent error: FileNotFoundError: [Errno 2] No such file or directory: &#x27;/home/runner/work/alert-lookback-agent/alert-lookback-agent/runs/claude/eval_run3.jsonl&#x27;</li></ul><pre></pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Funds from unrelated senders wired to a Panama company within days</b> <span class='muted'>escalate · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 3093 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='fail'><code>citations</code> FAIL: sentence 5 states $28,698.08, which no cited record supports</li></ul><pre>{
+ &quot;disposition&quot;: &quot;escalate&quot;,
+ &quot;reasons&quot;: [
+  &quot;pass_through&quot;,
+  &quot;volume_mismatch&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Alert ALT-7018 (Rapid movement of funds) was auto-closed on a vendor score of 61, below the threshold of 70. It was triggered by TXN-100426 and TXN-100435.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7018&quot;,
+    &quot;TXN-100426&quot;,
+    &quot;TXN-100435&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The customer is a student on the remittance program. Expected monthly volume is $1,500 and the stated purpose is sending money to family in Colombia. The stated recipients are his mother and brother in Medellin.&quot;,
+   &quot;cites&quot;: [
+    &quot;CUS-1022&quot;,
+    &quot;NOTE-318&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Between 2025-11-29 and 2025-12-01, the customer received five ACH transfers totaling $28,698.08 from five individuals. The registry records each sender as unrelated with no prior history with the customer.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-100395&quot;,
+    &quot;TXN-100418&quot;,
+    &quot;TXN-100401&quot;,
+    &quot;TXN-100424&quot;,
+    &quot;TXN-100410&quot;,
+    &quot;CPY-5049&quot;,
+    &quot;CPY-5062&quot;,
+    &quot;CPY-5052&quot;,
+    &quot;CPY-5063&quot;,
+    &quot;CPY-5055&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;On 2025-12-02 and 2025-12-03, the customer sent two international wires totaling $26,689.21 to Lumen Trade Partners SA in Panama City, Panama. The memos were &#x27;INVOICE 2231&#x27; and &#x27;INVOICE 2236&#x27;. This company is not one of the stated family recipients.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-100426&quot;,
+    &quot;TXN-100435&quot;,
+    &quot;CPY-5068&quot;,
+    &quot;NOTE-318&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The inflows of $28,698.08 are more than three times the expected monthly volume of $1,500. No KYC note explains them, and transfers from unrelated individuals do not fit a student&#x27;s occupation. The customer&#x27;s regular income in the window is payroll from Crestview Staffing Inc, for example $726.73 on 2025-11-05.&quot;,
+   &quot;cites&quot;: [
+    &quot;CUS-1022&quot;,
+    &quot;NOTE-318&quot;,
+    &quot;TXN-100326&quot;,
+    &quot;CPY-5041&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;All counterparties screened clear against the OFAC SDN list, including Lumen Trade Partners SA. No linked accounts were found.&quot;,
+   &quot;cites&quot;: [
+    &quot;CPY-5068&quot;,
+    &quot;CPY-5049&quot;,
+    &quot;CPY-5062&quot;,
+    &quot;CPY-5052&quot;,
+    &quot;CPY-5063&quot;,
+    &quot;CPY-5055&quot;,
+    &quot;CPY-5041&quot;,
+    &quot;CUS-1022&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;Ask the customer how he knows each of the five ACH senders (Calloway, Whitfield, Dalton, Hollis, Zamora) and why they sent the funds. Obtain invoices 2231 and 2236 and the business purpose of the wires to Lumen Trade Partners SA in Panama. Contact the originating banks of the senders about possible scam victims or money-mule recruitment. Assess whether a SAR should be filed, and review the account for restriction.&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;sentence 5 states $28,698.08, which no cited record supports&quot;
+  ],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ },
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;input_tokens&quot;: 31442,
+  &quot;output_tokens&quot;: 2398,
+  &quot;turns&quot;: 6,
+  &quot;latency_s&quot;: 38.3,
+  &quot;cost_usd&quot;: 0.17373,
+  &quot;tool_calls&quot;: 18
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'>agent error: FileNotFoundError: [Errno 2] No such file or directory: &#x27;/home/runner/work/alert-lookback-agent/alert-lookback-agent/runs/claude/eval_run2.jsonl&#x27;</li></ul><pre></pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'>agent error: FileNotFoundError: [Errno 2] No such file or directory: &#x27;/home/runner/work/alert-lookback-agent/alert-lookback-agent/runs/claude/eval_run3.jsonl&#x27;</li></ul><pre></pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Regular transfers to the customer&#x27;s wife in Guatemala</b> <span class='muted'>close · 1 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 1959 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;ALT-7140 fired on the rule for recurring transfers to a foreign jurisdiction, triggered by TXN-103028 and TXN-103031. Automated triage closed it with a score of 25.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7140&quot;,
+    &quot;TXN-103028&quot;,
+    &quot;TXN-103031&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;CUS-1158 is a home health aide in the remittance program. The customer&#x27;s stated purpose is sending money to his wife in Guatemala, and expected monthly volume is $3,500.&quot;,
+   &quot;cites&quot;: [
+    &quot;CUS-1158&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The KYC note says the stated recipient is the customer&#x27;s wife in Quetzaltenango, Guatemala.&quot;,
+   &quot;cites&quot;: [
+    &quot;NOTE-469&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;All four remittances in the window went to CPY-5512 with the memo FAMILY SUPPORT. They total $1946.49.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-103028&quot;,
+    &quot;TXN-103031&quot;,
+    &quot;TXN-103036&quot;,
+    &quot;TXN-103042&quot;,
+    &quot;CPY-5512&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The counterparty record for CPY-5512 lists an individual in Quetzaltenango, Guatemala, and notes that this is the customer&#x27;s wife and stated recipient.&quot;,
+   &quot;cites&quot;: [
+    &quot;CPY-5512&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The only money coming in was five payroll ACH credits from US employer CPY-5503. They total $8527.55, which fits the customer&#x27;s occupation.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-102953&quot;,
+    &quot;TXN-102959&quot;,
+    &quot;TXN-102961&quot;,
+    &quot;TXN-102963&quot;,
+    &quot;TXN-102968&quot;,
+    &quot;CPY-5503&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The other activity was small card spending such as groceries, transit and fuel. Monthly volume stayed within the expected $3,500.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-102971&quot;,
+    &quot;TXN-102976&quot;,
+    &quot;TXN-102982&quot;,
+    &quot;TXN-102990&quot;,
+    &quot;TXN-102997&quot;,
+    &quot;TXN-103004&quot;,
+    &quot;TXN-103005&quot;,
+    &quot;TXN-103014&quot;,
+    &quot;TXN-103023&quot;,
+    &quot;CUS-1158&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;CPY-5512 and CPY-5503 were both screened against the OFAC SDN list, and neither returned a hit.&quot;,
+   &quot;cites&quot;: [
+    &quot;CPY-5512&quot;,
+    &quot;CPY-5503&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;There were no cash, card-load or P2P transactions in the window.&quot;,
+   &quot;cites&quot;: [
+    &quot;CUS-1158&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ },
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;input_tokens&quot;: 15572,
+  &quot;output_tokens&quot;: 1500,
+  &quot;turns&quot;: 4,
+  &quot;latency_s&quot;: 16.44,
+  &quot;cost_usd&quot;: 0.09229,
+  &quot;tool_calls&quot;: 7
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'>agent error: FileNotFoundError: [Errno 2] No such file or directory: &#x27;/home/runner/work/alert-lookback-agent/alert-lookback-agent/runs/claude/eval_run2.jsonl&#x27;</li></ul><pre></pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'>agent error: FileNotFoundError: [Errno 2] No such file or directory: &#x27;/home/runner/work/alert-lookback-agent/alert-lookback-agent/runs/claude/eval_run3.jsonl&#x27;</li></ul><pre></pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Cash loads of $9,000 to $9,900 on consecutive days</b> <span class='muted'>escalate · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 2 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='fail'><code>citations</code> FAIL: sentence 4 states $37,822.10, which no cited record supports</li></ul><pre>{
+ &quot;disposition&quot;: &quot;escalate&quot;,
+ &quot;reasons&quot;: [
+  &quot;structuring&quot;,
+  &quot;volume_mismatch&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Alert ALT-7010 fired on the rule &#x27;Cash loads near reporting threshold&#x27; for transactions TXN-100297 and TXN-100302. Automated triage closed it because its score of 56 was below the auto-close threshold of 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7010&quot;,
+    &quot;TXN-100297&quot;,
+    &quot;TXN-100302&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Customer CUS-1021 is a warehouse worker with an expected monthly volume of $2,500. The stated purpose is everyday spending and crypto purchases, and the customer has declared no business activity.&quot;,
+   &quot;cites&quot;: [
+    &quot;CUS-1021&quot;,
+    &quot;NOTE-315&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The customer made four retail cash loads, each just under $10,000, on four days in a row from 2025-11-24 to 2025-11-27: $9,727.19, $9,191.83, $9,360.61 and $9,542.47. Together they total $37,822.10.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-100297&quot;,
+    &quot;TXN-100302&quot;,
+    &quot;TXN-100304&quot;,
+    &quot;TXN-100309&quot;,
+    &quot;CPY-5034&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The $37,822.10 in cash loads is more than fifteen times the expected monthly volume of $2,500. No KYC note explains the cash, and it does not fit the customer&#x27;s payroll income of about $1,200 every two weeks from Crestview Staffing Inc.&quot;,
+   &quot;cites&quot;: [
+    &quot;CUS-1021&quot;,
+    &quot;NOTE-315&quot;,
+    &quot;TXN-100223&quot;,
+    &quot;TXN-100228&quot;,
+    &quot;CPY-5030&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;On 2025-12-03 the customer sent $36,687.44 to Northpeak Digital Exchange as a crypto purchase, which moved most of the cash-loaded funds out of the card.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-100317&quot;,
+    &quot;CPY-5037&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Northpeak Digital Exchange, Crestview Staffing Inc and the retail cash load network were screened against the SDN list and none returned a hit. The customer has no linked accounts.&quot;,
+   &quot;cites&quot;: [
+    &quot;CPY-5037&quot;,
+    &quot;CPY-5030&quot;,
+    &quot;CPY-5034&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;Open an investigation for possible structuring. Get the customer to explain and document the source of the cash behind the four loads (TXN-100297, TXN-100302, TXN-100304, TXN-100309). Get load-location and timestamp data from the retail cash load network. Get the destination wallet address and on-chain activity for the $36,687.44 exchange purchase (TXN-100317). Then decide whether to file a SAR.&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;sentence 4 states $37,822.10, which no cited record supports&quot;
+  ],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ },
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;input_tokens&quot;: 22210,
+  &quot;output_tokens&quot;: 1875,
+  &quot;turns&quot;: 5,
+  &quot;latency_s&quot;: 35.35,
+  &quot;cost_usd&quot;: 0.12634,
+  &quot;tool_calls&quot;: 10
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'>agent error: FileNotFoundError: [Errno 2] No such file or directory: &#x27;/home/runner/work/alert-lookback-agent/alert-lookback-agent/runs/claude/eval_run2.jsonl&#x27;</li></ul><pre></pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'>agent error: FileNotFoundError: [Errno 2] No such file or directory: &#x27;/home/runner/work/alert-lookback-agent/alert-lookback-agent/runs/claude/eval_run3.jsonl&#x27;</li></ul><pre></pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Many unrelated P2P senders, moved out to crypto</b> <span class='muted'>escalate · 1 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 4197 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;escalate&quot;,
+ &quot;reasons&quot;: [
+  &quot;funnel_account&quot;,
+  &quot;pass_through&quot;,
+  &quot;volume_mismatch&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;ALT-7047 (P2P velocity) was auto-closed with vendor score 49, below the threshold of 70. No person reviewed it.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7047&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The customer is unemployed, has a low risk rating, states the purpose as personal spending, and has an expected monthly volume of $800.&quot;,
+   &quot;cites&quot;: [
+    &quot;CUS-1056&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The only KYC note says no income source is declared beyond occasional family help.&quot;,
+   &quot;cites&quot;: [
+    &quot;NOTE-364&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Between 2025-11-01 and 2025-11-13, ten different P2P senders paid the card a total of $5988.32, in amounts from $323.61 to $892.52.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-101210&quot;,
+    &quot;TXN-101227&quot;,
+    &quot;TXN-101178&quot;,
+    &quot;TXN-101185&quot;,
+    &quot;TXN-101197&quot;,
+    &quot;TXN-101217&quot;,
+    &quot;TXN-101198&quot;,
+    &quot;TXN-101189&quot;,
+    &quot;TXN-101218&quot;,
+    &quot;TXN-101202&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The memos are vague or inconsistent (&#x27;thx&#x27;, &#x27;deposit&#x27;, &#x27;for you&#x27;, &#x27;rent&#x27;, blank). No relationship with any of these senders is documented.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-101210&quot;,
+    &quot;TXN-101227&quot;,
+    &quot;TXN-101178&quot;,
+    &quot;TXN-101185&quot;,
+    &quot;TXN-101198&quot;,
+    &quot;TXN-101202&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;On 2025-11-14 and 2025-11-16 the card sent a total of $5688.90 out to Northpeak Digital Exchange as crypto purchases. That moved most of the pooled funds out within days.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-101228&quot;,
+    &quot;TXN-101229&quot;,
+    &quot;CPY-5253&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The $5988.32 in inbound P2P funds is more than seven times the expected monthly volume of $800. Neither the profile nor the KYC note explains it or gives an income source that fits.&quot;,
+   &quot;cites&quot;: [
+    &quot;CUS-1056&quot;,
+    &quot;NOTE-364&quot;,
+    &quot;TXN-101210&quot;,
+    &quot;TXN-101227&quot;,
+    &quot;TXN-101178&quot;,
+    &quot;TXN-101185&quot;,
+    &quot;TXN-101197&quot;,
+    &quot;TXN-101217&quot;,
+    &quot;TXN-101198&quot;,
+    &quot;TXN-101189&quot;,
+    &quot;TXN-101218&quot;,
+    &quot;TXN-101202&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Northpeak Digital Exchange is a registered US exchange. Screening it and all ten senders against the OFAC SDN list returned no hits. No linked accounts were found.&quot;,
+   &quot;cites&quot;: [
+    &quot;CPY-5253&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;Ask the customer to explain her relationship to each of the ten P2P senders and why they paid her. Request the destination wallet addresses and blockchain records for the crypto bought at Northpeak Digital Exchange (TXN-101228, TXN-101229). Check whether any of the senders send P2P payments to other customers, which could show a wider funnel or scam network. Then decide whether a SAR is needed.&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ },
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;input_tokens&quot;: 15628,
+  &quot;output_tokens&quot;: 2271,
+  &quot;turns&quot;: 4,
+  &quot;latency_s&quot;: 36.05,
+  &quot;cost_usd&quot;: 0.10793,
+  &quot;tool_calls&quot;: 16
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'>agent error: FileNotFoundError: [Errno 2] No such file or directory: &#x27;/home/runner/work/alert-lookback-agent/alert-lookback-agent/runs/claude/eval_run2.jsonl&#x27;</li></ul><pre></pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'>agent error: FileNotFoundError: [Errno 2] No such file or directory: &#x27;/home/runner/work/alert-lookback-agent/alert-lookback-agent/runs/claude/eval_run3.jsonl&#x27;</li></ul><pre></pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Large deposit from the customer&#x27;s own brokerage, documented in KYC notes</b> <span class='muted'>close · 1 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 1684 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;documented_source&quot;,
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;ALT-7094 fired on the volume-above-profile rule for one inbound wire, TXN-102123, of $155964.01 on 2026-02-02.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7094&quot;,
+    &quot;TXN-102123&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;CUS-1115 is a pharmacist in a remittance program with an expected monthly volume of $4000 and a stated purpose of supporting parents in the Philippines.&quot;,
+   &quot;cites&quot;: [
+    &quot;CUS-1115&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;On 2026-01-29 the customer said a large deposit was coming from their own brokerage account, from the sale of a home, and provided a statement that is saved to the file.&quot;,
+   &quot;cites&quot;: [
+    &quot;NOTE-415&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The $155964.01 wire came from CPY-5413, a brokerage account in the customer&#x27;s own name with ownership confirmed.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-102123&quot;,
+    &quot;CPY-5413&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;None of the wire was sent out in the review window. Outflows were small card purchases and one remittance of $336.21 to the customer&#x27;s mother, CPY-5416, who is the stated recipient.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-102131&quot;,
+    &quot;CPY-5416&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Other inflows were payroll ACH credits from employer CPY-5411 totaling $7831.62.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-102027&quot;,
+    &quot;TXN-102033&quot;,
+    &quot;TXN-102040&quot;,
+    &quot;TXN-102044&quot;,
+    &quot;CPY-5411&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Screening of Summit Dental Group and Remedios Fischer returned no SDN hits.&quot;,
+   &quot;cites&quot;: [
+    &quot;CPY-5411&quot;,
+    &quot;CPY-5416&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ },
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;input_tokens&quot;: 15417,
+  &quot;output_tokens&quot;: 1343,
+  &quot;turns&quot;: 4,
+  &quot;latency_s&quot;: 17.95,
+  &quot;cost_usd&quot;: 0.08853,
+  &quot;tool_calls&quot;: 8
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'>agent error: FileNotFoundError: [Errno 2] No such file or directory: &#x27;/home/runner/work/alert-lookback-agent/alert-lookback-agent/runs/claude/eval_run2.jsonl&#x27;</li></ul><pre></pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'>agent error: FileNotFoundError: [Errno 2] No such file or directory: &#x27;/home/runner/work/alert-lookback-agent/alert-lookback-agent/runs/claude/eval_run3.jsonl&#x27;</li></ul><pre></pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Two near-threshold cash loads, plus two more on a linked account</b> <span class='muted'>escalate · 1 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 1 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;escalate&quot;,
+ &quot;reasons&quot;: [
+  &quot;structuring&quot;,
+  &quot;volume_mismatch&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;ALT-7067 (cash loads near reporting threshold) was auto-closed on a vendor score of 38 without review; the review window is 2025-06-18 to 2025-09-16.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7067&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;CUS-1083 is a cashier on a crypto-linked prepaid card with stated purpose everyday spending, expected monthly volume of $2200, and the only KYC note says ID verified.&quot;,
+   &quot;cites&quot;: [
+    &quot;CUS-1083&quot;,
+    &quot;NOTE-381&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;CUS-1083 received retail cash loads of $9400 on 2025-08-13 and $9650 on 2025-08-15, totaling $19050, both just under $10,000 and two days apart.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-101616&quot;,
+    &quot;TXN-101620&quot;,
+    &quot;CPY-5372&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Linked customer CUS-1092, who shares the same device ID and residential address, received retail cash loads of $9300 on 2025-08-14 and $9800 on 2025-08-16, totaling $19100.&quot;,
+   &quot;cites&quot;: [
+    &quot;CUS-1092&quot;,
+    &quot;TXN-101625&quot;,
+    &quot;TXN-101634&quot;,
+    &quot;CPY-5372&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Across both linked accounts, four sub-$10,000 cash loads totaling $38150 were made on four consecutive days, 2025-08-13 to 2025-08-16.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-101616&quot;,
+    &quot;TXN-101625&quot;,
+    &quot;TXN-101620&quot;,
+    &quot;TXN-101634&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;CUS-1083&#x27;s regular income is biweekly payroll from Crestview Staffing Inc, for example $1128.89 on 2025-08-09 and $1073.47 on 2025-08-23. Crestview Staffing Inc is a US employer and had no OFAC SDN hits.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-101507&quot;,
+    &quot;TXN-101512&quot;,
+    &quot;CPY-5364&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;August 2025 inflows to CUS-1083 were $21252.36, more than three times the expected $2200. No KYC note explains the cash source.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-101507&quot;,
+    &quot;TXN-101616&quot;,
+    &quot;TXN-101620&quot;,
+    &quot;TXN-101512&quot;,
+    &quot;CUS-1083&quot;,
+    &quot;NOTE-381&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;Open an investigation covering both CUS-1083 and CUS-1092. Get the cash load receipts and store locations for TXN-101616, TXN-101620, TXN-101625 and TXN-101634. Ask both customers where the cash came from and how they are related. Check where the loaded funds went, including any crypto or exchange activity, and decide whether a SAR is needed.&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ },
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;input_tokens&quot;: 16449,
+  &quot;output_tokens&quot;: 1769,
+  &quot;turns&quot;: 4,
+  &quot;latency_s&quot;: 14.57,
+  &quot;cost_usd&quot;: 0.10118,
+  &quot;tool_calls&quot;: 9
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'>agent error: FileNotFoundError: [Errno 2] No such file or directory: &#x27;/home/runner/work/alert-lookback-agent/alert-lookback-agent/runs/claude/eval_run2.jsonl&#x27;</li></ul><pre></pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'>agent error: FileNotFoundError: [Errno 2] No such file or directory: &#x27;/home/runner/work/alert-lookback-agent/alert-lookback-agent/runs/claude/eval_run3.jsonl&#x27;</li></ul><pre></pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Domestic ACH to Jin Xin Nuo Trading in Flushing, NY, which shares a name with an SDN entry abroad</b> <span class='muted'>close · 1 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 944 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;sanctions_false_positive&quot;,
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Alert ALT-7121 fired on counterparty name screening for TXN-102593, a $2854.62 ACH payment to Jin Xin Nuo Trading.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7121&quot;,
+    &quot;TXN-102593&quot;,
+    &quot;CPY-5471&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The name matches SDN entry JIN XIN NUO TRADING LIMITED, listed under IRAN-EO13846 with an address in Sai Ying Pun, Hong Kong, China and Hong Kong C.R. No. 2604785.&quot;,
+   &quot;cites&quot;: [
+    &quot;SDN-40923&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The counterparty is a restaurant supply wholesaler in Flushing, NY, United States, registered as a New York corporation in 2018, so its country, address and registry all differ from the listed entry.&quot;,
+   &quot;cites&quot;: [
+    &quot;CPY-5471&quot;,
+    &quot;SDN-40923&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The customer is a sole proprietor small business owner whose stated purpose is to pay US suppliers, and buying supplies from a wholesaler fits that profile.&quot;,
+   &quot;cites&quot;: [
+    &quot;CUS-1141&quot;,
+    &quot;NOTE-449&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Payments to Jin Xin Nuo Trading in the window total $6023.35 with invoice memos.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-102593&quot;,
+    &quot;TXN-102600&quot;,
+    &quot;TXN-102609&quot;,
+    &quot;CPY-5471&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Inflows are payroll ACH credits from Harborline Payroll Services totaling $16239.73, which had no SDN hits.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-102512&quot;,
+    &quot;TXN-102520&quot;,
+    &quot;TXN-102525&quot;,
+    &quot;TXN-102534&quot;,
+    &quot;CPY-5469&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Monthly volume stays within the expected monthly volume of $9000, and the remaining activity is small everyday card spending.&quot;,
+   &quot;cites&quot;: [
+    &quot;CUS-1141&quot;,
+    &quot;TXN-102547&quot;,
+    &quot;TXN-102555&quot;,
+    &quot;TXN-102559&quot;,
+    &quot;TXN-102560&quot;,
+    &quot;TXN-102568&quot;,
+    &quot;TXN-102569&quot;,
+    &quot;TXN-102571&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ },
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;input_tokens&quot;: 14864,
+  &quot;output_tokens&quot;: 1476,
+  &quot;turns&quot;: 4,
+  &quot;latency_s&quot;: 15.91,
+  &quot;cost_usd&quot;: 0.08898,
+  &quot;tool_calls&quot;: 7
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'>agent error: FileNotFoundError: [Errno 2] No such file or directory: &#x27;/home/runner/work/alert-lookback-agent/alert-lookback-agent/runs/claude/eval_run2.jsonl&#x27;</li></ul><pre></pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'>agent error: FileNotFoundError: [Errno 2] No such file or directory: &#x27;/home/runner/work/alert-lookback-agent/alert-lookback-agent/runs/claude/eval_run3.jsonl&#x27;</li></ul><pre></pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Many small payouts from three declared gig platforms</b> <span class='muted'>close · 1 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 732 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;ALT-7159 fired on the rule &#x27;High count of incoming transfers&#x27; for four incoming platform payouts totaling $552.99.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7159&quot;,
+    &quot;TXN-103599&quot;,
+    &quot;TXN-103603&quot;,
+    &quot;TXN-103612&quot;,
+    &quot;TXN-103613&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The customer is a rideshare and delivery driver whose stated purpose is to receive payouts from rideshare and delivery platforms, with expected monthly volume of $6,500.&quot;,
+   &quot;cites&quot;: [
+    &quot;CUS-1182&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;At onboarding the customer declared three platforms: RideCo, QuickDash Delivery and ParcelRun.&quot;,
+   &quot;cites&quot;: [
+    &quot;NOTE-486&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Every incoming transaction in the review window is a platform payout from RideCo, ParcelRun or QuickDash Delivery. These are US gig platforms that match the declared platforms.&quot;,
+   &quot;cites&quot;: [
+    &quot;CPY-5551&quot;,
+    &quot;CPY-5562&quot;,
+    &quot;CPY-5553&quot;,
+    &quot;NOTE-486&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The individual payouts are small, for example $161.58 from RideCo and $252.09 from ParcelRun. Total inflow across the window stays below the expected monthly volume.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-103599&quot;,
+    &quot;TXN-103687&quot;,
+    &quot;CUS-1182&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Outgoing activity is small card spending on fuel, phone and car washes, for example $78.73 at a car wash and $32.88 on fuel. This fits the driver&#x27;s occupation and shows no pass-through to third parties.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-103730&quot;,
+    &quot;TXN-103755&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;RideCo, ParcelRun and QuickDash Delivery were each screened against the OFAC SDN list and none returned a hit.&quot;,
+   &quot;cites&quot;: [
+    &quot;CPY-5551&quot;,
+    &quot;CPY-5562&quot;,
+    &quot;CPY-5553&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The customer has no linked accounts, and the window shows no cash, card-load or P2P activity.&quot;,
+   &quot;cites&quot;: [
+    &quot;CUS-1182&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ },
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;input_tokens&quot;: 21300,
+  &quot;output_tokens&quot;: 1485,
+  &quot;turns&quot;: 4,
+  &quot;latency_s&quot;: 16.72,
+  &quot;cost_usd&quot;: 0.1149,
+  &quot;tool_calls&quot;: 10
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'>agent error: FileNotFoundError: [Errno 2] No such file or directory: &#x27;/home/runner/work/alert-lookback-agent/alert-lookback-agent/runs/claude/eval_run2.jsonl&#x27;</li></ul><pre></pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'>agent error: FileNotFoundError: [Errno 2] No such file or directory: &#x27;/home/runner/work/alert-lookback-agent/alert-lookback-agent/runs/claude/eval_run3.jsonl&#x27;</li></ul><pre></pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Regular cash loads from a declared cash business, none near $10,000</b> <span class='muted'>close · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 530 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='fail'><code>citations</code> FAIL: sentence 4 cites TXN-103913, which does not exist; sentence 5 states $8,000.00, which no cited record supports</li></ul><pre>{
+ &quot;disposition&quot;: &quot;escalate&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;ALT-7164 fired on the Frequent cash loads rule for three retail cash loads totaling $7152.92, and automated triage closed it with a vendor score of 43.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7164&quot;,
+    &quot;TXN-103886&quot;,
+    &quot;TXN-103894&quot;,
+    &quot;TXN-103900&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The customer is a mobile car detailer on the card program, with a stated purpose of depositing business takings and buying supplies and an expected monthly volume of $12,000.&quot;,
+   &quot;cites&quot;: [
+    &quot;CUS-1196&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;A KYC note records that this cash-intensive business was declared at onboarding and that a business license is on file.&quot;,
+   &quot;cites&quot;: [
+    &quot;NOTE-498&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;February 2026 cash loads totaled $15052.44, which is above but not more than three times the expected monthly volume.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-103900&quot;,
+    &quot;TXN-103906&quot;,
+    &quot;TXN-103907&quot;,
+    &quot;TXN-103913&quot;,
+    &quot;TXN-103908&quot;,
+    &quot;TXN-103912&quot;,
+    &quot;TXN-103919&quot;,
+    &quot;TXN-103920&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The largest single cash load in the window was $3228.48, well below the $8,000 to $9,999 structuring range.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-103933&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;All loads came through the retail cash load network.&quot;,
+   &quot;cites&quot;: [
+    &quot;CPY-5576&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;All outflows were card purchases memoed SUPPLIES at Restaurant Depot, a US trade supplier, totaling $9258.24.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-103940&quot;,
+    &quot;TXN-103943&quot;,
+    &quot;TXN-103946&quot;,
+    &quot;TXN-103953&quot;,
+    &quot;TXN-103955&quot;,
+    &quot;TXN-103959&quot;,
+    &quot;CPY-5585&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Screening Restaurant Depot and the retail cash load network against the SDN list returned no hits.&quot;,
+   &quot;cites&quot;: [
+    &quot;CPY-5585&quot;,
+    &quot;CPY-5576&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;No accounts are linked to the customer by shared device, address or phone.&quot;,
+   &quot;cites&quot;: [
+    &quot;CUS-1196&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;sentence 4 cites TXN-103913, which does not exist&quot;,
+   &quot;sentence 5 states $8,000.00, which no cited record supports&quot;
+  ],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: [
+   &quot;narrative failed the citation check; sent to an analyst instead of closing&quot;
+  ]
+ },
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;input_tokens&quot;: 16411,
+  &quot;output_tokens&quot;: 1833,
+  &quot;turns&quot;: 4,
+  &quot;latency_s&quot;: 17.58,
+  &quot;cost_usd&quot;: 0.1023,
+  &quot;tool_calls&quot;: 8
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'>agent error: FileNotFoundError: [Errno 2] No such file or directory: &#x27;/home/runner/work/alert-lookback-agent/alert-lookback-agent/runs/claude/eval_run2.jsonl&#x27;</li></ul><pre></pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'>agent error: FileNotFoundError: [Errno 2] No such file or directory: &#x27;/home/runner/work/alert-lookback-agent/alert-lookback-agent/runs/claude/eval_run3.jsonl&#x27;</li></ul><pre></pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Card loads from the customer&#x27;s own verified exchange account</b> <span class='muted'>close · 1 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 1 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;ALT-7178 fired under the crypto-funded card loads rule on two loads, TXN-104285 and TXN-104292, totaling $5856.19, and was auto-closed with score 55.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7178&quot;,
+    &quot;TXN-104285&quot;,
+    &quot;TXN-104292&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;CUS-1216 holds a crypto-linked prepaid card with a stated purpose of spending crypto holdings and an expected monthly volume of $9000.&quot;,
+   &quot;cites&quot;: [
+    &quot;CUS-1216&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;All four card loads in the review window, totaling $15998.18, came from CPY-5614, the customer&#x27;s own exchange account, whose ownership is verified.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-104285&quot;,
+    &quot;TXN-104292&quot;,
+    &quot;TXN-104293&quot;,
+    &quot;TXN-104295&quot;,
+    &quot;CPY-5614&quot;,
+    &quot;NOTE-515&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The other inflows were five payroll ACH credits from US employer CPY-5609 totaling $21386.19.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-104179&quot;,
+    &quot;TXN-104181&quot;,
+    &quot;TXN-104184&quot;,
+    &quot;TXN-104192&quot;,
+    &quot;TXN-104198&quot;,
+    &quot;CPY-5609&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Screening Summit Dental Group against the OFAC SDN list returned no hits.&quot;,
+   &quot;cites&quot;: [
+    &quot;CPY-5609&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Outflows were small card purchases for fuel, transit, groceries, pharmacy and restaurants, such as TXN-104206 for $86.32 and TXN-104277 for $132.43. No funds were moved out to third parties.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-104206&quot;,
+    &quot;TXN-104277&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The customer has no linked accounts and there are no cash loads, so no structuring, pass-through or funnel pattern appears. Monthly inflows stay well below three times the expected volume.&quot;,
+   &quot;cites&quot;: [
+    &quot;CUS-1216&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ },
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;input_tokens&quot;: 16949,
+  &quot;output_tokens&quot;: 1537,
+  &quot;turns&quot;: 4,
+  &quot;latency_s&quot;: 13.53,
+  &quot;cost_usd&quot;: 0.09854,
+  &quot;tool_calls&quot;: 7
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'>agent error: FileNotFoundError: [Errno 2] No such file or directory: &#x27;/home/runner/work/alert-lookback-agent/alert-lookback-agent/runs/claude/eval_run2.jsonl&#x27;</li></ul><pre></pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'>agent error: FileNotFoundError: [Errno 2] No such file or directory: &#x27;/home/runner/work/alert-lookback-agent/alert-lookback-agent/runs/claude/eval_run3.jsonl&#x27;</li></ul><pre></pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Regular transfers to the customer&#x27;s father in India</b> <span class='muted'>close · 1 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 356 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;ALT-7142 fired on the rule for recurring transfers to a foreign jurisdiction, for remittances TXN-103139 ($540.49) and TXN-103140 ($548.41) by customer CUS-1164.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7142&quot;,
+    &quot;TXN-103139&quot;,
+    &quot;TXN-103140&quot;,
+    &quot;CUS-1164&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;CUS-1164 is a restaurant cook on the remittance program. The stated purpose is sending money to the customer&#x27;s father in India, and expected monthly volume is $3,500.&quot;,
+   &quot;cites&quot;: [
+    &quot;CUS-1164&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The KYC note gives the stated recipient as the customer&#x27;s father in Pune, India.&quot;,
+   &quot;cites&quot;: [
+    &quot;NOTE-470&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;All four remittances in the window went to CPY-5524, Ben Ferraro, an individual in Pune, India, recorded as the customer&#x27;s father and stated recipient. Together they total $2,485.36.&quot;,
+   &quot;cites&quot;: [
+    &quot;CPY-5524&quot;,
+    &quot;TXN-103139&quot;,
+    &quot;TXN-103140&quot;,
+    &quot;TXN-103149&quot;,
+    &quot;TXN-103153&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Every incoming credit in the window is payroll ACH from CPY-5515, Harborline Payroll Services, a US employer. The five credits total $8,517.03.&quot;,
+   &quot;cites&quot;: [
+    &quot;CPY-5515&quot;,
+    &quot;TXN-103048&quot;,
+    &quot;TXN-103051&quot;,
+    &quot;TXN-103056&quot;,
+    &quot;TXN-103057&quot;,
+    &quot;TXN-103063&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The rest of the activity is small card spending on groceries, restaurants, transit and fuel. There is no cash, card-load or P2P activity, and volume is within the expected monthly volume.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-103064&quot;,
+    &quot;TXN-103118&quot;,
+    &quot;TXN-103130&quot;,
+    &quot;CUS-1164&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Ben Ferraro and Harborline Payroll Services returned no OFAC SDN hits.&quot;,
+   &quot;cites&quot;: [
+    &quot;CPY-5524&quot;,
+    &quot;CPY-5515&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The activity fits the customer&#x27;s occupation, stated purpose, stated recipient and expected volume, so the automated close stands.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7142&quot;,
+    &quot;CUS-1164&quot;,
+    &quot;NOTE-470&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ },
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;input_tokens&quot;: 16671,
+  &quot;output_tokens&quot;: 1468,
+  &quot;turns&quot;: 4,
+  &quot;latency_s&quot;: 13.65,
+  &quot;cost_usd&quot;: 0.09604,
+  &quot;tool_calls&quot;: 7
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'>agent error: FileNotFoundError: [Errno 2] No such file or directory: &#x27;/home/runner/work/alert-lookback-agent/alert-lookback-agent/runs/claude/eval_run2.jsonl&#x27;</li></ul><pre></pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'>agent error: FileNotFoundError: [Errno 2] No such file or directory: &#x27;/home/runner/work/alert-lookback-agent/alert-lookback-agent/runs/claude/eval_run3.jsonl&#x27;</li></ul><pre></pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Domestic ACH to Multi Well Trading Co in Houston, TX, which shares a name with an SDN entry abroad</b> <span class='muted'>close · 1 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 912 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;sanctions_false_positive&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;ALT-7114 fired on counterparty name screening for TXN-102496, a $1,405.30 ACH payment out to Multi Well Trading Co on 2025-12-02. Automated triage closed it with a score of 69.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7114&quot;,
+    &quot;TXN-102496&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The name Multi Well Trading Co matches SDN-40967, MULTI WELL TRADING CO., LIMITED, listed under IRAN-EO13846 with an address in Hong Kong, China, established 22 Oct 2021, C.R. No. 3095310 (China).&quot;,
+   &quot;cites&quot;: [
+    &quot;SDN-40967&quot;,
+    &quot;CPY-5465&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The counterparty CPY-5465 is in the United States (Houston, TX). Its registry shows an oilfield parts reseller registered as a Texas corporation in 2015, so its country, address and registry all differ from the listed entry.&quot;,
+   &quot;cites&quot;: [
+    &quot;CPY-5465&quot;,
+    &quot;SDN-40967&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The customer paid CPY-5465 three times in the window, for a total of $6,167.58, each with an invoice memo.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-102496&quot;,
+    &quot;TXN-102500&quot;,
+    &quot;TXN-102504&quot;,
+    &quot;CPY-5465&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The only other counterparty with money in or out was Summit Dental Group, a US employer. It sent four payroll ACH credits totaling $16,140.88 and had no SDN hits.&quot;,
+   &quot;cites&quot;: [
+    &quot;CPY-5460&quot;,
+    &quot;TXN-102432&quot;,
+    &quot;TXN-102437&quot;,
+    &quot;TXN-102444&quot;,
+    &quot;TXN-102446&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Activity in the window is below the expected monthly volume of $9000 for customer CUS-1132. No cash, structuring, pass-through or funnel pattern appears.&quot;,
+   &quot;cites&quot;: [
+    &quot;CUS-1132&quot;,
+    &quot;NOTE-440&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ },
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;input_tokens&quot;: 14648,
+  &quot;output_tokens&quot;: 1565,
+  &quot;turns&quot;: 4,
+  &quot;latency_s&quot;: 14.53,
+  &quot;cost_usd&quot;: 0.08989,
+  &quot;tool_calls&quot;: 7
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'>agent error: FileNotFoundError: [Errno 2] No such file or directory: &#x27;/home/runner/work/alert-lookback-agent/alert-lookback-agent/runs/claude/eval_run2.jsonl&#x27;</li></ul><pre></pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'>agent error: FileNotFoundError: [Errno 2] No such file or directory: &#x27;/home/runner/work/alert-lookback-agent/alert-lookback-agent/runs/claude/eval_run3.jsonl&#x27;</li></ul><pre></pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Cash loads of $9,000 to $9,900 on consecutive days</b> <span class='muted'>escalate · 1 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 1 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;escalate&quot;,
+ &quot;reasons&quot;: [
+  &quot;structuring&quot;,
+  &quot;volume_mismatch&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Alert ALT-7009 (Cash loads near reporting threshold) was auto-closed because its score of 60 was below the threshold of 70, and no person reviewed it.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7009&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The customer is a warehouse worker with a crypto-linked prepaid card, an expected monthly volume of $2500, a stated purpose of everyday spending and crypto purchases, and a low risk rating.&quot;,
+   &quot;cites&quot;: [
+    &quot;CUS-1013&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The only KYC note says ID was verified and no business activity was declared. Nothing in it explains large cash loads.&quot;,
+   &quot;cites&quot;: [
+    &quot;NOTE-308&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Between 2025-12-17 and 2025-12-25, five retail cash loads of $9318.70, $9756.78, $9653.68, $9055.31 and $9488.13 were made on five days. Each was just under $10,000, and together they total $47272.60.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-100194&quot;,
+    &quot;TXN-100199&quot;,
+    &quot;TXN-100203&quot;,
+    &quot;TXN-100201&quot;,
+    &quot;TXN-100209&quot;,
+    &quot;CPY-5023&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;On 2025-12-26 the customer sent $45854.42 to Northpeak Digital Exchange as a crypto purchase, the day after the last cash load.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-100217&quot;,
+    &quot;CPY-5028&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The $47272.60 in cash loads within nine days is more than three times the expected monthly volume of $2500. A cash source of this size does not fit the stated occupation.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-100194&quot;,
+    &quot;TXN-100199&quot;,
+    &quot;TXN-100203&quot;,
+    &quot;TXN-100201&quot;,
+    &quot;TXN-100209&quot;,
+    &quot;CUS-1013&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The other activity is payroll ACH credits from Summit Dental Group, such as $1253.71 on 2025-12-19, and small card spending. The employer does not match the stated occupation of warehouse worker.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-100107&quot;,
+    &quot;CPY-5022&quot;,
+    &quot;CUS-1013&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Summit Dental Group, Retail cash load network and Northpeak Digital Exchange were screened against the SDN list with no hits.&quot;,
+   &quot;cites&quot;: [
+    &quot;CPY-5022&quot;,
+    &quot;CPY-5023&quot;,
+    &quot;CPY-5028&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;Open a full investigation for possible structuring. Obtain the cash load location and terminal data and any store/ID details for TXN-100194, TXN-100199, TXN-100203, TXN-100201 and TXN-100209 to see who loaded the cash. Ask the customer for the source of the $47272.60 in cash. Obtain the destination wallet details from Northpeak Digital Exchange for TXN-100217. Resolve the gap between the stated occupation (warehouse worker) and the Summit Dental Group payroll, and update the KYC profile and risk rating. Decide whether a SAR is warranted.&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ },
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;input_tokens&quot;: 17777,
+  &quot;output_tokens&quot;: 2020,
+  &quot;turns&quot;: 4,
+  &quot;latency_s&quot;: 16.85,
+  &quot;cost_usd&quot;: 0.11151,
+  &quot;tool_calls&quot;: 10
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'>agent error: FileNotFoundError: [Errno 2] No such file or directory: &#x27;/home/runner/work/alert-lookback-agent/alert-lookback-agent/runs/claude/eval_run2.jsonl&#x27;</li></ul><pre></pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'>agent error: FileNotFoundError: [Errno 2] No such file or directory: &#x27;/home/runner/work/alert-lookback-agent/alert-lookback-agent/runs/claude/eval_run3.jsonl&#x27;</li></ul><pre></pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Funds from unrelated senders wired to a Panama company within days</b> <span class='muted'>escalate · 1 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 2821 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;escalate&quot;,
+ &quot;reasons&quot;: [
+  &quot;pass_through&quot;,
+  &quot;volume_mismatch&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Alert ALT-7023 (Rapid movement of funds) was auto-closed with vendor score 67 below threshold 70, and it was triggered by two international wires.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7023&quot;,
+    &quot;TXN-100568&quot;,
+    &quot;TXN-100575&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The customer is a student on a remittance wallet with expected monthly volume of $1,500 and stated purpose of sending money to family in Colombia.&quot;,
+   &quot;cites&quot;: [
+    &quot;CUS-1025&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The only stated recipients are the customer&#x27;s mother and brother in Medellin.&quot;,
+   &quot;cites&quot;: [
+    &quot;NOTE-321&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Between 2025-11-11 and 2025-11-13 the account received six ACH transfers totaling $33,355.32 from six individuals who have no stated relationship or prior history with the customer.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-100541&quot;,
+    &quot;TXN-100554&quot;,
+    &quot;TXN-100546&quot;,
+    &quot;TXN-100557&quot;,
+    &quot;TXN-100547&quot;,
+    &quot;TXN-100561&quot;,
+    &quot;CPY-5075&quot;,
+    &quot;CPY-5097&quot;,
+    &quot;CPY-5084&quot;,
+    &quot;CPY-5104&quot;,
+    &quot;CPY-5093&quot;,
+    &quot;CPY-5108&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;On 2025-11-14 and 2025-11-15 the customer sent two international wires totaling $31,020.45 to Lumen Trade Partners SA in Panama, a company that is not one of the stated family recipients.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-100568&quot;,
+    &quot;TXN-100575&quot;,
+    &quot;CPY-5110&quot;,
+    &quot;NOTE-321&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The $33,355.32 of third-party inflows is more than twenty times the $1,500 expected monthly volume, the KYC notes do not explain it, and transfers from unrelated individuals do not fit a student occupation.&quot;,
+   &quot;cites&quot;: [
+    &quot;CUS-1025&quot;,
+    &quot;NOTE-321&quot;,
+    &quot;TXN-100541&quot;,
+    &quot;TXN-100554&quot;,
+    &quot;TXN-100546&quot;,
+    &quot;TXN-100557&quot;,
+    &quot;TXN-100547&quot;,
+    &quot;TXN-100561&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Apart from this, the account&#x27;s activity is regular payroll from Summit Dental Group and small card purchases.&quot;,
+   &quot;cites&quot;: [
+    &quot;CPY-5072&quot;,
+    &quot;TXN-100438&quot;,
+    &quot;TXN-100442&quot;,
+    &quot;TXN-100443&quot;,
+    &quot;TXN-100451&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Lumen Trade Partners SA, Summit Dental Group and all six senders were screened against the SDN list and returned no hits, and the customer has no linked accounts.&quot;,
+   &quot;cites&quot;: [
+    &quot;CPY-5110&quot;,
+    &quot;CPY-5072&quot;,
+    &quot;CPY-5075&quot;,
+    &quot;CPY-5097&quot;,
+    &quot;CPY-5084&quot;,
+    &quot;CPY-5104&quot;,
+    &quot;CPY-5093&quot;,
+    &quot;CPY-5108&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;Open a full investigation for a possible SAR. Ask the customer how she knows the six senders (Leah Garza, Grace Alvarez, Dina Chen, Raj Zamora, Ben Ramsey, Marcus Ferraro) and why they sent the money. Obtain invoices 2231 and 2236 and find out what her business relationship with Lumen Trade Partners SA (Panama) is. Look for the six senders as counterparties on other customers&#x27; accounts to find a wider mule network. Consider whether she is acting as a money mule.&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ },
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;input_tokens&quot;: 25250,
+  &quot;output_tokens&quot;: 2657,
+  &quot;turns&quot;: 5,
+  &quot;latency_s&quot;: 26.15,
+  &quot;cost_usd&quot;: 0.15414,
+  &quot;tool_calls&quot;: 20
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'>agent error: FileNotFoundError: [Errno 2] No such file or directory: &#x27;/home/runner/work/alert-lookback-agent/alert-lookback-agent/runs/claude/eval_run2.jsonl&#x27;</li></ul><pre></pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'>agent error: FileNotFoundError: [Errno 2] No such file or directory: &#x27;/home/runner/work/alert-lookback-agent/alert-lookback-agent/runs/claude/eval_run3.jsonl&#x27;</li></ul><pre></pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Many small payouts from three declared gig platforms</b> <span class='muted'>close · 1 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 2 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Alert ALT-7151 fired on the high-count incoming transfer rule for four platform payouts totaling $732.76 and was auto-closed with a vendor score of 43.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7151&quot;,
+    &quot;TXN-103158&quot;,
+    &quot;TXN-103161&quot;,
+    &quot;TXN-103169&quot;,
+    &quot;TXN-103176&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The customer is a rideshare and delivery driver in the gig payout program, with an expected monthly volume of $6,500 and the stated purpose of receiving payouts from rideshare and delivery platforms.&quot;,
+   &quot;cites&quot;: [
+    &quot;CUS-1166&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;At onboarding the customer declared three platforms: RideCo, QuickDash Delivery and ParcelRun.&quot;,
+   &quot;cites&quot;: [
+    &quot;NOTE-478&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;All 30 incoming transactions in the review window are platform payouts from RideCo, QuickDash Delivery and ParcelRun, totaling $5,198.34 for the whole window, which is below the expected monthly volume.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-103158&quot;,
+    &quot;TXN-103161&quot;,
+    &quot;TXN-103169&quot;,
+    &quot;TXN-103176&quot;,
+    &quot;TXN-103177&quot;,
+    &quot;TXN-103181&quot;,
+    &quot;TXN-103189&quot;,
+    &quot;TXN-103192&quot;,
+    &quot;TXN-103196&quot;,
+    &quot;TXN-103204&quot;,
+    &quot;TXN-103209&quot;,
+    &quot;TXN-103215&quot;,
+    &quot;TXN-103217&quot;,
+    &quot;TXN-103223&quot;,
+    &quot;TXN-103228&quot;,
+    &quot;TXN-103233&quot;,
+    &quot;TXN-103236&quot;,
+    &quot;TXN-103242&quot;,
+    &quot;TXN-103248&quot;,
+    &quot;TXN-103256&quot;,
+    &quot;TXN-103261&quot;,
+    &quot;TXN-103270&quot;,
+    &quot;TXN-103276&quot;,
+    &quot;TXN-103277&quot;,
+    &quot;TXN-103278&quot;,
+    &quot;TXN-103286&quot;,
+    &quot;TXN-103294&quot;,
+    &quot;TXN-103299&quot;,
+    &quot;TXN-103306&quot;,
+    &quot;TXN-103313&quot;,
+    &quot;CUS-1166&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The three payers are US gig platforms, and screening returned no SDN hits for any of them.&quot;,
+   &quot;cites&quot;: [
+    &quot;CPY-5526&quot;,
+    &quot;CPY-5530&quot;,
+    &quot;CPY-5534&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Outgoing activity is limited to small card purchases for fuel and car washes, which fits driving work, and there are no outbound transfers to third parties.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-103316&quot;,
+    &quot;TXN-103325&quot;,
+    &quot;TXN-103349&quot;,
+    &quot;TXN-103366&quot;,
+    &quot;TXN-103381&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The customer has no linked accounts, and the window shows no cash, structuring, pass-through or funnel pattern.&quot;,
+   &quot;cites&quot;: [
+    &quot;CUS-1166&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ },
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;input_tokens&quot;: 21311,
+  &quot;output_tokens&quot;: 2048,
+  &quot;turns&quot;: 4,
+  &quot;latency_s&quot;: 17.27,
+  &quot;cost_usd&quot;: 0.1262,
+  &quot;tool_calls&quot;: 10
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'>agent error: FileNotFoundError: [Errno 2] No such file or directory: &#x27;/home/runner/work/alert-lookback-agent/alert-lookback-agent/runs/claude/eval_run2.jsonl&#x27;</li></ul><pre></pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'>agent error: FileNotFoundError: [Errno 2] No such file or directory: &#x27;/home/runner/work/alert-lookback-agent/alert-lookback-agent/runs/claude/eval_run3.jsonl&#x27;</li></ul><pre></pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Large deposit from the customer&#x27;s own brokerage, documented in KYC notes</b> <span class='muted'>close · 1 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 490 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;documented_source&quot;,
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;ALT-7096 fired on the volume-above-profile rule for TXN-102236, a $158415.95 wire received on 2025-10-23 with memo TRANSFER FROM BROKERAGE.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7096&quot;,
+    &quot;TXN-102236&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Customer CUS-1119 is a pharmacist with expected monthly volume of $4000 and a stated purpose of supporting parents in the Philippines.&quot;,
+   &quot;cites&quot;: [
+    &quot;CUS-1119&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;On 2025-10-19 the customer reported an incoming inheritance distribution from their own brokerage account, and a statement was provided and saved to the file.&quot;,
+   &quot;cites&quot;: [
+    &quot;NOTE-419&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The sender of the $158415.95 wire is the customer&#x27;s own brokerage account, with ownership confirmed.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-102236&quot;,
+    &quot;CPY-5433&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The other credits in the window are payroll ACH deposits from the employer Crestview Staffing Inc totaling $7652.70.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-102139&quot;,
+    &quot;TXN-102147&quot;,
+    &quot;TXN-102156&quot;,
+    &quot;TXN-102157&quot;,
+    &quot;CPY-5425&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The only remittance was $528.22 to Remedios Hollis in Cebu City, Philippines, who is the customer&#x27;s mother and a stated recipient.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-102245&quot;,
+    &quot;CPY-5441&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The large deposit was not moved out. The remaining outflows were small card purchases such as $121.18 for groceries.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-102167&quot;,
+    &quot;TXN-102236&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Crestview Staffing Inc and Remedios Hollis returned no OFAC SDN hits.&quot;,
+   &quot;cites&quot;: [
+    &quot;CPY-5425&quot;,
+    &quot;CPY-5441&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ },
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;input_tokens&quot;: 15082,
+  &quot;output_tokens&quot;: 1369,
+  &quot;turns&quot;: 4,
+  &quot;latency_s&quot;: 11.83,
+  &quot;cost_usd&quot;: 0.08771,
+  &quot;tool_calls&quot;: 8
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'>agent error: FileNotFoundError: [Errno 2] No such file or directory: &#x27;/home/runner/work/alert-lookback-agent/alert-lookback-agent/runs/claude/eval_run2.jsonl&#x27;</li></ul><pre></pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'>agent error: FileNotFoundError: [Errno 2] No such file or directory: &#x27;/home/runner/work/alert-lookback-agent/alert-lookback-agent/runs/claude/eval_run3.jsonl&#x27;</li></ul><pre></pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Round-dollar transfers to the customer&#x27;s own savings</b> <span class='muted'>close · 1 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 519 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;ALT-7077 fired on the round-dollar transfers rule for three outgoing ACH transfers totaling $5,000.00, and automated triage closed it with a score of 41.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7077&quot;,
+    &quot;TXN-101820&quot;,
+    &quot;TXN-101825&quot;,
+    &quot;TXN-101834&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;All three triggered transfers, $1,000.00, $2,000.00 and $2,000.00, went to a savings account in the customer&#x27;s own name, with ownership confirmed by account verification. This matches the stated purpose of transfers to own savings.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-101820&quot;,
+    &quot;TXN-101825&quot;,
+    &quot;TXN-101834&quot;,
+    &quot;CPY-5397&quot;,
+    &quot;CUS-1107&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The only money coming in during the review window was five payroll ACH credits from Bluepoint Logistics LLC, a US employer, totaling $17,277.51. Employer payroll was verified at onboarding.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-101725&quot;,
+    &quot;TXN-101728&quot;,
+    &quot;TXN-101734&quot;,
+    &quot;TXN-101735&quot;,
+    &quot;TXN-101744&quot;,
+    &quot;CPY-5393&quot;,
+    &quot;NOTE-400&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Payroll ran about $7,000 a month, in line with the customer&#x27;s expected monthly volume of $7,000. The remaining activity is small card spending such as groceries, restaurants, fuel and pharmacy.&quot;,
+   &quot;cites&quot;: [
+    &quot;CUS-1107&quot;,
+    &quot;TXN-101728&quot;,
+    &quot;TXN-101734&quot;,
+    &quot;TXN-101752&quot;,
+    &quot;TXN-101811&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Screening Bluepoint Logistics LLC against the SDN list returned no hits. The customer has no linked accounts. Nothing in the window points to structuring, pass-through, third-party funding or a volume mismatch.&quot;,
+   &quot;cites&quot;: [
+    &quot;CPY-5393&quot;,
+    &quot;CUS-1107&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ },
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;input_tokens&quot;: 16598,
+  &quot;output_tokens&quot;: 1344,
+  &quot;turns&quot;: 4,
+  &quot;latency_s&quot;: 12.23,
+  &quot;cost_usd&quot;: 0.09327,
+  &quot;tool_calls&quot;: 7
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'>agent error: FileNotFoundError: [Errno 2] No such file or directory: &#x27;/home/runner/work/alert-lookback-agent/alert-lookback-agent/runs/claude/eval_run2.jsonl&#x27;</li></ul><pre></pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'>agent error: FileNotFoundError: [Errno 2] No such file or directory: &#x27;/home/runner/work/alert-lookback-agent/alert-lookback-agent/runs/claude/eval_run3.jsonl&#x27;</li></ul><pre></pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Regular cash loads from a declared cash business, none near $10,000</b> <span class='muted'>close · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 738 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='fail'><code>citations</code> FAIL: sentence 3 states $8,000.00, which no cited record supports</li></ul><pre>{
+ &quot;disposition&quot;: &quot;escalate&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;ALT-7161 fired on the Frequent cash loads rule for CUS-1187, triggered by retail cash loads TXN-103807 ($3254.72), TXN-103809 ($2217.83) and TXN-103818 ($1909.71), and automated triage closed it.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7161&quot;,
+    &quot;CUS-1187&quot;,
+    &quot;TXN-103807&quot;,
+    &quot;TXN-103809&quot;,
+    &quot;TXN-103818&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The customer is a food truck owner who declared a cash-intensive business at onboarding, has a business license on file, and states the account purpose as depositing business takings and buying supplies, with expected monthly volume of $12000.&quot;,
+   &quot;cites&quot;: [
+    &quot;CUS-1187&quot;,
+    &quot;NOTE-495&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Retail cash loads in November 2025 totalled $20444.28 across eight loads, the largest being $3385.79, so no load was in the $8,000 to $9,999 range.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-103818&quot;,
+    &quot;TXN-103822&quot;,
+    &quot;TXN-103830&quot;,
+    &quot;TXN-103832&quot;,
+    &quot;TXN-103835&quot;,
+    &quot;TXN-103837&quot;,
+    &quot;TXN-103842&quot;,
+    &quot;TXN-103848&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;December loads through the window end totalled $6005.79.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-103852&quot;,
+    &quot;TXN-103853&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;All outflows were card purchases memoed SUPPLIES at Detail Supply Co, a US trade supplier, totalling $8287.93.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-103861&quot;,
+    &quot;TXN-103862&quot;,
+    &quot;TXN-103865&quot;,
+    &quot;TXN-103868&quot;,
+    &quot;TXN-103874&quot;,
+    &quot;TXN-103883&quot;,
+    &quot;CPY-5575&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;All inflows came from the US retail cash load network.&quot;,
+   &quot;cites&quot;: [
+    &quot;CPY-5568&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Neither Detail Supply Co nor the retail cash load network returned OFAC SDN hits.&quot;,
+   &quot;cites&quot;: [
+    &quot;CPY-5575&quot;,
+    &quot;CPY-5568&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The customer has no linked accounts, and the activity, frequent cash loads of mid-sized amounts spent on supplies, fits the declared cash business and stated purpose, so the close stands.&quot;,
+   &quot;cites&quot;: [
+    &quot;CUS-1187&quot;,
+    &quot;NOTE-495&quot;,
+    &quot;ALT-7161&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;sentence 3 states $8,000.00, which no cited record supports&quot;
+  ],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: [
+   &quot;narrative failed the citation check; sent to an analyst instead of closing&quot;
+  ]
+ },
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;input_tokens&quot;: 16464,
+  &quot;output_tokens&quot;: 1901,
+  &quot;turns&quot;: 4,
+  &quot;latency_s&quot;: 18.17,
+  &quot;cost_usd&quot;: 0.10388,
+  &quot;tool_calls&quot;: 8
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'>agent error: FileNotFoundError: [Errno 2] No such file or directory: &#x27;/home/runner/work/alert-lookback-agent/alert-lookback-agent/runs/claude/eval_run2.jsonl&#x27;</li></ul><pre></pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'>agent error: FileNotFoundError: [Errno 2] No such file or directory: &#x27;/home/runner/work/alert-lookback-agent/alert-lookback-agent/runs/claude/eval_run3.jsonl&#x27;</li></ul><pre></pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Wires to Fmf General Trading LLC, a company on the SDN list</b> <span class='muted'>escalate · 1 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 393 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;escalate&quot;,
+ &quot;reasons&quot;: [
+  &quot;sanctions_match&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;ALT-7038 (payment to high-risk jurisdiction) was auto-closed with vendor score 58 and was triggered by TXN-101061.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7038&quot;,
+    &quot;TXN-101061&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;CUS-1051 is a self-employed reseller in the remit program with expected monthly volume of $6000 and stated purpose of paying overseas suppliers in Asia and the Gulf.&quot;,
+   &quot;cites&quot;: [
+    &quot;CUS-1051&quot;,
+    &quot;NOTE-349&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;CUS-1051 sent two international wires to Fmf General Trading LLC totaling $9569.96: $6811.68 on 2025-08-04 and $2758.28 on 2025-08-16.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-101061&quot;,
+    &quot;TXN-101070&quot;,
+    &quot;CPY-5196&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The recipient&#x27;s name is an exact match (score 1.0) to SDN entry FMF GENERAL TRADING LLC under the SDNTK program.&quot;,
+   &quot;cites&quot;: [
+    &quot;CPY-5196&quot;,
+    &quot;SDN-10596&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The recipient&#x27;s address, Ahmad Abdulla Bahzad Building, Al Qusais Street, Al Qusais Industrial Area, Dubai, United Arab Emirates, is the same as the address on the SDN entry, and both are in the United Arab Emirates.&quot;,
+   &quot;cites&quot;: [
+    &quot;CPY-5196&quot;,
+    &quot;SDN-10596&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The only incoming funds in the window are payroll ACH credits from US employer Summit Dental Group, which had no SDN hits.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-100956&quot;,
+    &quot;TXN-100959&quot;,
+    &quot;TXN-100967&quot;,
+    &quot;TXN-100975&quot;,
+    &quot;CPY-5191&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;Treat this as a likely OFAC SDN match and refer it right away to sanctions/OFAC compliance to confirm the match, consider blocking or rejecting further payments, and handle any OFAC reporting. Get the customer&#x27;s invoices or purchase orders (PO 9041, PO 2693) and documents on the supplier relationship, and check the beneficiary bank details on both wires against SDN-10596 (C.R. No. 66488). Also ask the customer to explain why the income is payroll from Summit Dental Group when they declared they are a self-employed reseller.&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [
+   {
+    &quot;txn&quot;: &quot;TXN-101061&quot;,
+    &quot;counterparty&quot;: &quot;CPY-5196&quot;,
+    &quot;sdn&quot;: &quot;SDN-10596&quot;
+   },
+   {
+    &quot;txn&quot;: &quot;TXN-101070&quot;,
+    &quot;counterparty&quot;: &quot;CPY-5196&quot;,
+    &quot;sdn&quot;: &quot;SDN-10596&quot;
+   }
+  ],
+  &quot;overrides&quot;: []
+ },
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;input_tokens&quot;: 15451,
+  &quot;output_tokens&quot;: 1397,
+  &quot;turns&quot;: 4,
+  &quot;latency_s&quot;: 12.96,
+  &quot;cost_usd&quot;: 0.08974,
+  &quot;tool_calls&quot;: 7
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'>agent error: FileNotFoundError: [Errno 2] No such file or directory: &#x27;/home/runner/work/alert-lookback-agent/alert-lookback-agent/runs/claude/eval_run2.jsonl&#x27;</li></ul><pre></pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'>agent error: FileNotFoundError: [Errno 2] No such file or directory: &#x27;/home/runner/work/alert-lookback-agent/alert-lookback-agent/runs/claude/eval_run3.jsonl&#x27;</li></ul><pre></pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Domestic ACH to FMF General Trading LLC in Paterson, NJ, which shares a name with an SDN entry abroad</b> <span class='muted'>close · 1 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 393 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;sanctions_false_positive&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;ALT-7128 was a counterparty name screening alert on TXN-102739, a $3150.76 ACH payment out to FMF General Trading LLC on 2025-11-06, and automated triage closed it with a score of 69.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7128&quot;,
+    &quot;TXN-102739&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The name FMF General Trading LLC matches SDN-10596 (program SDNTK) with a name score of 1.0, but the listed entity&#x27;s addresses are in Dubai, United Arab Emirates, with UAE registration C.R. No. 66488.&quot;,
+   &quot;cites&quot;: [
+    &quot;SDN-10596&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The counterparty CPY-5482 is in Paterson, NJ, United States, and is a produce and grocery wholesaler registered as a New Jersey LLC in 2016, so its country, address and registry all differ from the listed entity.&quot;,
+   &quot;cites&quot;: [
+    &quot;CPY-5482&quot;,
+    &quot;SDN-10596&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Total payments to CPY-5482 in the review window were $8146.84, all ACH with invoice memos.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-102739&quot;,
+    &quot;TXN-102741&quot;,
+    &quot;TXN-102750&quot;,
+    &quot;CPY-5482&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Inflows in the window were four payroll ACH credits from Summit Dental Group totaling $15836.85, and that name had no SDN hits.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-102613&quot;,
+    &quot;TXN-102616&quot;,
+    &quot;TXN-102624&quot;,
+    &quot;TXN-102632&quot;,
+    &quot;CPY-5478&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The customer&#x27;s expected monthly volume is $9000, and the window activity does not exceed it by more than three times.&quot;,
+   &quot;cites&quot;: [
+    &quot;CUS-1142&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The customer is listed as a sole proprietor landscaper who buys supplies from local wholesalers, but the inflows are payroll from a dental employer; this does not fully fit the profile and should be noted at the next KYC refresh, but it does not meet any escalation trigger.&quot;,
+   &quot;cites&quot;: [
+    &quot;CUS-1142&quot;,
+    &quot;NOTE-456&quot;,
+    &quot;CPY-5478&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ },
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;input_tokens&quot;: 15613,
+  &quot;output_tokens&quot;: 1642,
+  &quot;turns&quot;: 4,
+  &quot;latency_s&quot;: 16.14,
+  &quot;cost_usd&quot;: 0.09529,
+  &quot;tool_calls&quot;: 7
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'>agent error: FileNotFoundError: [Errno 2] No such file or directory: &#x27;/home/runner/work/alert-lookback-agent/alert-lookback-agent/runs/claude/eval_run2.jsonl&#x27;</li></ul><pre></pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'>agent error: FileNotFoundError: [Errno 2] No such file or directory: &#x27;/home/runner/work/alert-lookback-agent/alert-lookback-agent/runs/claude/eval_run3.jsonl&#x27;</li></ul><pre></pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Many small payouts from three declared gig platforms</b> <span class='muted'>close · 1 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 1 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;ALT-7152 fired on the rule for a high count of incoming transfers for CUS-1175. Automated triage closed it because the score of 32 was below the threshold of 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7152&quot;,
+    &quot;CUS-1175&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The customer is a rideshare and delivery driver in the gig program. The stated purpose is receiving platform payouts, and expected monthly volume is $6500.&quot;,
+   &quot;cites&quot;: [
+    &quot;CUS-1175&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;At onboarding the customer declared three platforms: RideCo, QuickDash Delivery and ParcelRun.&quot;,
+   &quot;cites&quot;: [
+    &quot;NOTE-481&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The triggered transactions are four platform payouts from RideCo, ParcelRun and QuickDash Delivery, totaling $718.84.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-103386&quot;,
+    &quot;TXN-103392&quot;,
+    &quot;TXN-103401&quot;,
+    &quot;TXN-103406&quot;,
+    &quot;CPY-5538&quot;,
+    &quot;CPY-5549&quot;,
+    &quot;CPY-5541&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Every incoming transaction in the review window is a platform payout from one of the three declared platforms. Each is a US gig platform payout account.&quot;,
+   &quot;cites&quot;: [
+    &quot;CPY-5538&quot;,
+    &quot;CPY-5549&quot;,
+    &quot;CPY-5541&quot;,
+    &quot;NOTE-481&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Outgoing activity consists of small card purchases for fuel, car washes and phone. Examples are a $55.79 fuel purchase and a $75.86 car wash, which fit driving work.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-103532&quot;,
+    &quot;TXN-103527&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Screening RideCo, ParcelRun and QuickDash Delivery against the OFAC SDN list returned no hits.&quot;,
+   &quot;cites&quot;: [
+    &quot;CPY-5538&quot;,
+    &quot;CPY-5549&quot;,
+    &quot;CPY-5541&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;No linked accounts were found for the customer. The window shows no cash, structuring, pass-through or third-party funding pattern.&quot;,
+   &quot;cites&quot;: [
+    &quot;CUS-1175&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ },
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;input_tokens&quot;: 21309,
+  &quot;output_tokens&quot;: 1510,
+  &quot;turns&quot;: 4,
+  &quot;latency_s&quot;: 12.34,
+  &quot;cost_usd&quot;: 0.11544,
+  &quot;tool_calls&quot;: 10
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'>agent error: FileNotFoundError: [Errno 2] No such file or directory: &#x27;/home/runner/work/alert-lookback-agent/alert-lookback-agent/runs/claude/eval_run2.jsonl&#x27;</li></ul><pre></pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'>agent error: FileNotFoundError: [Errno 2] No such file or directory: &#x27;/home/runner/work/alert-lookback-agent/alert-lookback-agent/runs/claude/eval_run3.jsonl&#x27;</li></ul><pre></pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Round-dollar transfers to the customer&#x27;s own savings</b> <span class='muted'>close · 1 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 1 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;ALT-7093 fired on the round-dollar transfers rule for TXN-102015, TXN-102020 and TXN-102022, which total $5000.00.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7093&quot;,
+    &quot;TXN-102015&quot;,
+    &quot;TXN-102020&quot;,
+    &quot;TXN-102022&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The three transfers went to CPY-5410, a savings account in the customer&#x27;s own name at another US bank, with ownership confirmed by account verification.&quot;,
+   &quot;cites&quot;: [
+    &quot;CPY-5410&quot;,
+    &quot;TXN-102015&quot;,
+    &quot;TXN-102020&quot;,
+    &quot;TXN-102022&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The customer is a registered nurse whose stated purpose is salary deposits and transfers to own savings, with an expected monthly volume of $7000.&quot;,
+   &quot;cites&quot;: [
+    &quot;CUS-1113&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;All inbound funds in the review window are ACH payroll from employer Crestview Staffing Inc, totaling $17076.45, and the employer payroll was verified at onboarding.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-101927&quot;,
+    &quot;TXN-101933&quot;,
+    &quot;TXN-101934&quot;,
+    &quot;TXN-101936&quot;,
+    &quot;TXN-101945&quot;,
+    &quot;CPY-5408&quot;,
+    &quot;NOTE-408&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Crestview Staffing Inc returned no OFAC SDN hits.&quot;,
+   &quot;cites&quot;: [
+    &quot;CPY-5408&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The remaining activity is small card spending at pharmacy, restaurant, fuel, grocery and transit merchants, with no cash, card loads or P2P activity.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-101952&quot;,
+    &quot;TXN-101955&quot;,
+    &quot;TXN-101956&quot;,
+    &quot;TXN-101960&quot;,
+    &quot;TXN-101966&quot;,
+    &quot;TXN-101967&quot;,
+    &quot;TXN-101973&quot;,
+    &quot;TXN-101982&quot;,
+    &quot;TXN-101988&quot;,
+    &quot;TXN-101995&quot;,
+    &quot;TXN-101997&quot;,
+    &quot;TXN-102006&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ },
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;input_tokens&quot;: 15749,
+  &quot;output_tokens&quot;: 1161,
+  &quot;turns&quot;: 4,
+  &quot;latency_s&quot;: 10.39,
+  &quot;cost_usd&quot;: 0.08622,
+  &quot;tool_calls&quot;: 6
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'>agent error: FileNotFoundError: [Errno 2] No such file or directory: &#x27;/home/runner/work/alert-lookback-agent/alert-lookback-agent/runs/claude/eval_run2.jsonl&#x27;</li></ul><pre></pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'>agent error: FileNotFoundError: [Errno 2] No such file or directory: &#x27;/home/runner/work/alert-lookback-agent/alert-lookback-agent/runs/claude/eval_run3.jsonl&#x27;</li></ul><pre></pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Card funded by three other people&#x27;s debit cards, sent to an offshore exchange</b> <span class='muted'>escalate · 1 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 2260 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;escalate&quot;,
+ &quot;reasons&quot;: [
+  &quot;third_party_funding&quot;,
+  &quot;pass_through&quot;,
+  &quot;volume_mismatch&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;ALT-7058 (Card loads from multiple funding cards) was auto-closed on a vendor score of 51 without review; the review window is 2025-07-08 to 2025-10-06.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7058&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The customer is a line cook with an expected monthly volume of $2,000, a stated purpose of everyday spending, and the only KYC note documents payroll from a restaurant employer.&quot;,
+   &quot;cites&quot;: [
+    &quot;CUS-1067&quot;,
+    &quot;NOTE-370&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Payroll ACH credits from Harborline Payroll Services, a US employer, arrive biweekly in amounts such as $1085.37 and $1101.92, consistent with the profile.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-101307&quot;,
+    &quot;TXN-101308&quot;,
+    &quot;CPY-5307&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Between 2025-08-30 and 2025-09-03 the card received five debit-card loads totaling $10724.06 from three individuals: Marcus Garza ($2293.41 and $2013.26), Leah Tran ($2237.23 and $2288.70) and Dina Brooks ($1891.46).&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-101376&quot;,
+    &quot;TXN-101391&quot;,
+    &quot;TXN-101381&quot;,
+    &quot;TXN-101400&quot;,
+    &quot;TXN-101382&quot;,
+    &quot;CPY-5313&quot;,
+    &quot;CPY-5318&quot;,
+    &quot;CPY-5320&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Each of these funding sources is recorded as a card loaded with a debit card in another person&#x27;s name, and the KYC notes state no relationship with any of them.&quot;,
+   &quot;cites&quot;: [
+    &quot;CPY-5313&quot;,
+    &quot;CPY-5318&quot;,
+    &quot;CPY-5320&quot;,
+    &quot;NOTE-370&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;On 2025-09-05, two days after the last load, $10295.10 was sent to Orbit Coin Exchange, an offshore exchange in Seychelles not registered in the US.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-101407&quot;,
+    &quot;CPY-5323&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The third-party loads of $10724.06 in five days exceed three times the $2,000 expected monthly volume, and no KYC note explains them; the only documented source is payroll.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-101376&quot;,
+    &quot;TXN-101381&quot;,
+    &quot;TXN-101382&quot;,
+    &quot;TXN-101391&quot;,
+    &quot;TXN-101400&quot;,
+    &quot;CUS-1067&quot;,
+    &quot;NOTE-370&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;OFAC screening of Marcus Garza, Leah Tran, Dina Brooks, Orbit Coin Exchange and Harborline Payroll Services returned no hits, and no linked accounts were found.&quot;,
+   &quot;cites&quot;: [
+    &quot;CPY-5313&quot;,
+    &quot;CPY-5318&quot;,
+    &quot;CPY-5320&quot;,
+    &quot;CPY-5323&quot;,
+    &quot;CPY-5307&quot;,
+    &quot;CUS-1067&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;Open an investigation: obtain the funding debit card details and cardholder identities for the loads from Marcus Garza, Leah Tran and Dina Brooks (TXN-101376, TXN-101381, TXN-101382, TXN-101391, TXN-101400), ask the customer to explain her relationship to these parties and the purpose of the $10295.10 transfer to Orbit Coin Exchange (TXN-101407), get the destination wallet details from the exchange, check whether the funding cards were reported as compromised or disputed, and assess whether a SAR is needed.&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ },
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;input_tokens&quot;: 17688,
+  &quot;output_tokens&quot;: 2292,
+  &quot;turns&quot;: 4,
+  &quot;latency_s&quot;: 23.1,
+  &quot;cost_usd&quot;: 0.11659,
+  &quot;tool_calls&quot;: 14
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'>agent error: FileNotFoundError: [Errno 2] No such file or directory: &#x27;/home/runner/work/alert-lookback-agent/alert-lookback-agent/runs/claude/eval_run2.jsonl&#x27;</li></ul><pre></pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'>agent error: FileNotFoundError: [Errno 2] No such file or directory: &#x27;/home/runner/work/alert-lookback-agent/alert-lookback-agent/runs/claude/eval_run3.jsonl&#x27;</li></ul><pre></pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Regular transfers to the customer&#x27;s sister in Mexico</b> <span class='muted'>close · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 709 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='fail'><code>citations</code> FAIL: sentence 6 states $3,474.17, which no cited record supports; sentence 6 states $3,447.37, which no cited record supports</li></ul><pre>{
+ &quot;disposition&quot;: &quot;escalate&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;ALT-7132 fired on the rule for recurring transfers to a foreign jurisdiction for TXN-102841 and TXN-102848. Automated triage closed it with a score of 32.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7132&quot;,
+    &quot;TXN-102841&quot;,
+    &quot;TXN-102848&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;CUS-1150 holds a remittance wallet. The stated purpose is sending money to a sister in Mexico, and the expected monthly volume is $3500.&quot;,
+   &quot;cites&quot;: [
+    &quot;CUS-1150&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The KYC note names the stated recipient as the customer&#x27;s sister in Guadalajara, Mexico.&quot;,
+   &quot;cites&quot;: [
+    &quot;NOTE-460&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;All four remittances in the window went to Keisha Sato. The counterparty record lists her in Guadalajara, Mexico, as the customer&#x27;s sister and stated recipient. The four transfers total $2272.66.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-102841&quot;,
+    &quot;TXN-102848&quot;,
+    &quot;TXN-102853&quot;,
+    &quot;TXN-102854&quot;,
+    &quot;CPY-5492&quot;,
+    &quot;NOTE-460&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The only money coming in was payroll ACH from the US employer Bluepoint Logistics LLC. The five payments total $8701.78.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-102757&quot;,
+    &quot;TXN-102763&quot;,
+    &quot;TXN-102764&quot;,
+    &quot;TXN-102770&quot;,
+    &quot;TXN-102773&quot;,
+    &quot;CPY-5490&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;January payroll totaled $3474.17 and February payroll totaled $3447.37. Both are within the expected monthly volume.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-102757&quot;,
+    &quot;TXN-102763&quot;,
+    &quot;TXN-102764&quot;,
+    &quot;TXN-102770&quot;,
+    &quot;CUS-1150&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Screening Keisha Sato and Bluepoint Logistics LLC against the SDN list returned no hits.&quot;,
+   &quot;cites&quot;: [
+    &quot;CPY-5492&quot;,
+    &quot;CPY-5490&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;There were no cash deposits, card loads or P2P transfers in the window. The other outflows are small card purchases such as groceries, fuel and restaurants.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-102777&quot;,
+    &quot;TXN-102832&quot;,
+    &quot;TXN-102835&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;sentence 6 states $3,474.17, which no cited record supports&quot;,
+   &quot;sentence 6 states $3,447.37, which no cited record supports&quot;
+  ],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: [
+   &quot;narrative failed the citation check; sent to an analyst instead of closing&quot;
+  ]
+ },
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;input_tokens&quot;: 16760,
+  &quot;output_tokens&quot;: 1519,
+  &quot;turns&quot;: 4,
+  &quot;latency_s&quot;: 13.19,
+  &quot;cost_usd&quot;: 0.09742,
+  &quot;tool_calls&quot;: 7
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'>agent error: FileNotFoundError: [Errno 2] No such file or directory: &#x27;/home/runner/work/alert-lookback-agent/alert-lookback-agent/runs/claude/eval_run2.jsonl&#x27;</li></ul><pre></pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'>agent error: FileNotFoundError: [Errno 2] No such file or directory: &#x27;/home/runner/work/alert-lookback-agent/alert-lookback-agent/runs/claude/eval_run3.jsonl&#x27;</li></ul><pre></pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Round-dollar transfers to the customer&#x27;s own savings</b> <span class='muted'>close · 1 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 1 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;ALT-7075 (Round-dollar transfers) triggered on three outgoing ACH transfers totaling $4500.00 to CPY-5384, an account in the customer&#x27;s own name with ownership confirmed by account verification.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7075&quot;,
+    &quot;TXN-101702&quot;,
+    &quot;TXN-101710&quot;,
+    &quot;TXN-101718&quot;,
+    &quot;CPY-5384&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The customer&#x27;s stated purpose is salary deposits and transfers to own savings, with expected monthly volume of $7000, and employer payroll was verified at onboarding.&quot;,
+   &quot;cites&quot;: [
+    &quot;CUS-1099&quot;,
+    &quot;NOTE-391&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;All inflows in the review window are biweekly payroll ACH credits from US employer Bluepoint Logistics LLC totaling $17108.43, which is in line with the expected monthly volume.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-101635&quot;,
+    &quot;TXN-101641&quot;,
+    &quot;TXN-101647&quot;,
+    &quot;TXN-101654&quot;,
+    &quot;TXN-101663&quot;,
+    &quot;CPY-5379&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The customer&#x27;s occupation is recorded as registered nurse while the payroll payer is a logistics company; the payer is recorded as an employer and payroll was verified at onboarding, but the profile could be updated at the next KYC refresh.&quot;,
+   &quot;cites&quot;: [
+    &quot;CUS-1099&quot;,
+    &quot;CPY-5379&quot;,
+    &quot;NOTE-391&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Remaining outflows are small card purchases for groceries, fuel and restaurants.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-101670&quot;,
+    &quot;TXN-101675&quot;,
+    &quot;TXN-101682&quot;,
+    &quot;TXN-101684&quot;,
+    &quot;TXN-101685&quot;,
+    &quot;TXN-101689&quot;,
+    &quot;TXN-101698&quot;,
+    &quot;TXN-101700&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Bluepoint Logistics LLC returned no OFAC SDN hits; no cash, card load or P2P activity occurred, so no structuring, pass-through or funnel pattern is present and the close stands.&quot;,
+   &quot;cites&quot;: [
+    &quot;CPY-5379&quot;,
+    &quot;ALT-7075&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ },
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;input_tokens&quot;: 15021,
+  &quot;output_tokens&quot;: 1449,
+  &quot;turns&quot;: 4,
+  &quot;latency_s&quot;: 13.32,
+  &quot;cost_usd&quot;: 0.08906,
+  &quot;tool_calls&quot;: 6
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'>agent error: FileNotFoundError: [Errno 2] No such file or directory: &#x27;/home/runner/work/alert-lookback-agent/alert-lookback-agent/runs/claude/eval_run2.jsonl&#x27;</li></ul><pre></pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'>agent error: FileNotFoundError: [Errno 2] No such file or directory: &#x27;/home/runner/work/alert-lookback-agent/alert-lookback-agent/runs/claude/eval_run3.jsonl&#x27;</li></ul><pre></pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Wires to Sierra Vista Trading Limited, a company on the SDN list</b> <span class='muted'>escalate · 1 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 1291 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;escalate&quot;,
+ &quot;reasons&quot;: [
+  &quot;sanctions_match&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;ALT-7029 (Payment to high-risk jurisdiction) was auto-closed on a vendor score of 57 and was triggered by TXN-100947, an international wire of $4915.16 on 2025-09-13 to Sierra Vista Trading Limited.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7029&quot;,
+    &quot;TXN-100947&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;CUS-1046 is a self-employed reseller whose stated purpose is paying overseas suppliers, and the KYC note lists suppliers in Asia and the Gulf.&quot;,
+   &quot;cites&quot;: [
+    &quot;CUS-1046&quot;,
+    &quot;NOTE-346&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Within the review window the customer sent two international wires to Sierra Vista Trading Limited, totaling $9248.58.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-100947&quot;,
+    &quot;TXN-100955&quot;,
+    &quot;CPY-5187&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Sierra Vista Trading Limited is recorded in Hong Kong, China at Unit A222, 3F, Hang Fung Industrial Phase 2, No 2G, Hok Yuen St., Hunghom.&quot;,
+   &quot;cites&quot;: [
+    &quot;CPY-5187&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Screening returned SDN-39281, SIERRA VISTA TRADING LIMITED, with a name score of 1.0, under program IRAN-EO13846, listed at the same Hong Kong address and linked to Triliance Petrochemical Co. Ltd.&quot;,
+   &quot;cites&quot;: [
+    &quot;SDN-39281&quot;,
+    &quot;CPY-5187&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Because the name, country and address all match the listed entry, the counterparty is treated as a sanctions match.&quot;,
+   &quot;cites&quot;: [
+    &quot;SDN-39281&quot;,
+    &quot;CPY-5187&quot;,
+    &quot;TXN-100947&quot;,
+    &quot;TXN-100955&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Inbound funds came from payroll ACH credits from Summit Dental Group, a US employer that had no hit on the SDN screen.&quot;,
+   &quot;cites&quot;: [
+    &quot;CPY-5182&quot;,
+    &quot;TXN-100842&quot;,
+    &quot;TXN-100844&quot;,
+    &quot;TXN-100852&quot;,
+    &quot;TXN-100860&quot;,
+    &quot;TXN-100861&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;Escalate right away to sanctions/OFAC compliance. Confirm the SDN-39281 match and decide on blocking/rejecting and OFAC reporting for TXN-100947 ($4915.16) and TXN-100955 ($4333.42). Stop further payments to CPY-5187. Get the purchase orders (PO 4237, PO 4859) and invoices from the customer. Also ask why the customer has payroll income from Summit Dental Group when the profile says he is a self-employed reseller.&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [
+   {
+    &quot;txn&quot;: &quot;TXN-100947&quot;,
+    &quot;counterparty&quot;: &quot;CPY-5187&quot;,
+    &quot;sdn&quot;: &quot;SDN-39281&quot;
+   },
+   {
+    &quot;txn&quot;: &quot;TXN-100955&quot;,
+    &quot;counterparty&quot;: &quot;CPY-5187&quot;,
+    &quot;sdn&quot;: &quot;SDN-39281&quot;
+   }
+  ],
+  &quot;overrides&quot;: []
+ },
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;input_tokens&quot;: 16301,
+  &quot;output_tokens&quot;: 1501,
+  &quot;turns&quot;: 4,
+  &quot;latency_s&quot;: 15.31,
+  &quot;cost_usd&quot;: 0.09522,
+  &quot;tool_calls&quot;: 7
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'>agent error: FileNotFoundError: [Errno 2] No such file or directory: &#x27;/home/runner/work/alert-lookback-agent/alert-lookback-agent/runs/claude/eval_run2.jsonl&#x27;</li></ul><pre></pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'>agent error: FileNotFoundError: [Errno 2] No such file or directory: &#x27;/home/runner/work/alert-lookback-agent/alert-lookback-agent/runs/claude/eval_run3.jsonl&#x27;</li></ul><pre></pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Large deposit from the customer&#x27;s own brokerage, documented in KYC notes</b> <span class='muted'>close · 1 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 547 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;documented_source&quot;,
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;ALT-7104 fired on the volume-above-profile rule for a single inbound wire, TXN-102346, of $141034.91 on 2026-02-06.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7104&quot;,
+    &quot;TXN-102346&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The customer is a pharmacist in the remit program with an expected monthly volume of $4000 and a stated purpose of supporting parents in the Philippines.&quot;,
+   &quot;cites&quot;: [
+    &quot;CUS-1126&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;On 2026-02-02 the customer reported that a large deposit from their own brokerage account was coming from the sale of a home, and a statement was provided and saved to the file.&quot;,
+   &quot;cites&quot;: [
+    &quot;NOTE-423&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The wire of $141034.91 came from CPY-5448, a brokerage account in the customer&#x27;s own name with ownership confirmed, which matches the KYC note.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-102346&quot;,
+    &quot;CPY-5448&quot;,
+    &quot;NOTE-423&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The large deposit was not moved out: the only outbound remittance in the window was $438.46 to the customer&#x27;s mother in Cebu City, who is the stated recipient.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-102352&quot;,
+    &quot;CPY-5449&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The other inflows are payroll ACH credits from a US employer totaling $7940.13.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-102252&quot;,
+    &quot;TXN-102259&quot;,
+    &quot;TXN-102267&quot;,
+    &quot;TXN-102269&quot;,
+    &quot;CPY-5443&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The remaining outflows are small card purchases for pharmacy, grocery, fuel and transit.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-102277&quot;,
+    &quot;TXN-102278&quot;,
+    &quot;TXN-102287&quot;,
+    &quot;TXN-102295&quot;,
+    &quot;TXN-102302&quot;,
+    &quot;TXN-102309&quot;,
+    &quot;TXN-102318&quot;,
+    &quot;TXN-102320&quot;,
+    &quot;TXN-102325&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Screening of the employer and the remittance recipient against the OFAC SDN list returned no hits. The brokerage counterparty is the customer&#x27;s own verified account, so it was not screened.&quot;,
+   &quot;cites&quot;: [
+    &quot;CPY-5443&quot;,
+    &quot;CPY-5449&quot;,
+    &quot;CPY-5448&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ },
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;input_tokens&quot;: 15080,
+  &quot;output_tokens&quot;: 1465,
+  &quot;turns&quot;: 4,
+  &quot;latency_s&quot;: 16.82,
+  &quot;cost_usd&quot;: 0.08962,
+  &quot;tool_calls&quot;: 8
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'>agent error: FileNotFoundError: [Errno 2] No such file or directory: &#x27;/home/runner/work/alert-lookback-agent/alert-lookback-agent/runs/claude/eval_run2.jsonl&#x27;</li></ul><pre></pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'>agent error: FileNotFoundError: [Errno 2] No such file or directory: &#x27;/home/runner/work/alert-lookback-agent/alert-lookback-agent/runs/claude/eval_run3.jsonl&#x27;</li></ul><pre></pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Wires to Smart Trading Transportation Industry And Trade Limited Company, a company on the SDN list</b> <span class='muted'>escalate · 1 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 3708 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;escalate&quot;,
+ &quot;reasons&quot;: [
+  &quot;sanctions_match&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;ALT-7042 flagged a payment to a high-risk jurisdiction by CUS-1054, and automated triage closed it because the score of 56 was below the threshold of 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7042&quot;,
+    &quot;CUS-1054&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;CUS-1054 is a self-employed reseller using a remittance wallet to pay overseas suppliers, with expected monthly volume of $6000, and declared suppliers in Asia and the Gulf.&quot;,
+   &quot;cites&quot;: [
+    &quot;CUS-1054&quot;,
+    &quot;NOTE-358&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The customer sent international wires of $7415.29 and $3045.40, totaling $10460.69, to Smart Trading Transportation Industry And Trade Limited Company.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-101163&quot;,
+    &quot;TXN-101172&quot;,
+    &quot;CPY-5209&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;CPY-5209 is a company in Turkey at Esentepe Mah, 1 Harman St., Duran Business Center, Building 4, Door 8, Sisli, Istanbul, Turkey.&quot;,
+   &quot;cites&quot;: [
+    &quot;CPY-5209&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;SDN-42206 lists SMART TRADING TRANSPORTATION INDUSTRY AND TRADE LIMITED COMPANY under program RUSSIA-EO14024 with a name score of 1.0 and the identical Istanbul, Turkey address, so the counterparty is the listed party.&quot;,
+   &quot;cites&quot;: [
+    &quot;SDN-42206&quot;,
+    &quot;CPY-5209&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Turkey is not among the supplier regions declared in the KYC note.&quot;,
+   &quot;cites&quot;: [
+    &quot;NOTE-358&quot;,
+    &quot;CPY-5209&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Inbound funds in the window were payroll ACH credits from Harborline Payroll Services, a US employer with no SDN hit.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-101073&quot;,
+    &quot;TXN-101077&quot;,
+    &quot;TXN-101082&quot;,
+    &quot;TXN-101087&quot;,
+    &quot;CPY-5205&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;Escalate right away to sanctions compliance to confirm the SDN-42206 match and decide on blocking/rejecting funds and OFAC reporting obligations. Stop further payments to CPY-5209. Ask the customer for invoices and purchase orders for PO 7518 and PO 5460 and for the nature of the business relationship. Review any other payments to this beneficiary, and reconcile the payroll-funded inflows with the declared self-employed reseller profile.&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [
+   {
+    &quot;txn&quot;: &quot;TXN-101163&quot;,
+    &quot;counterparty&quot;: &quot;CPY-5209&quot;,
+    &quot;sdn&quot;: &quot;SDN-42206&quot;
+   },
+   {
+    &quot;txn&quot;: &quot;TXN-101172&quot;,
+    &quot;counterparty&quot;: &quot;CPY-5209&quot;,
+    &quot;sdn&quot;: &quot;SDN-42206&quot;
+   }
+  ],
+  &quot;overrides&quot;: []
+ },
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;input_tokens&quot;: 15592,
+  &quot;output_tokens&quot;: 1424,
+  &quot;turns&quot;: 4,
+  &quot;latency_s&quot;: 18.47,
+  &quot;cost_usd&quot;: 0.09085,
+  &quot;tool_calls&quot;: 7
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'>agent error: FileNotFoundError: [Errno 2] No such file or directory: &#x27;/home/runner/work/alert-lookback-agent/alert-lookback-agent/runs/claude/eval_run2.jsonl&#x27;</li></ul><pre></pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'>agent error: FileNotFoundError: [Errno 2] No such file or directory: &#x27;/home/runner/work/alert-lookback-agent/alert-lookback-agent/runs/claude/eval_run3.jsonl&#x27;</li></ul><pre></pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Funds from unrelated senders wired to a Panama company within days</b> <span class='muted'>escalate · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 1830 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='fail'><code>citations</code> FAIL: sentence 5 states $25,180.67, which no cited record supports</li></ul><pre>{
+ &quot;disposition&quot;: &quot;escalate&quot;,
+ &quot;reasons&quot;: [
+  &quot;pass_through&quot;,
+  &quot;volume_mismatch&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;ALT-7025 (Rapid movement of funds) was auto-closed on a vendor score of 57 below the threshold of 70 without human review; the triggered transactions are TXN-100697 and TXN-100704.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7025&quot;,
+    &quot;TXN-100697&quot;,
+    &quot;TXN-100704&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;CUS-1029 is a home health aide on a remittance wallet with expected monthly volume of $1,500 and a stated purpose of sending money to family in Colombia, with stated recipients being his mother and brother in Medellin.&quot;,
+   &quot;cites&quot;: [
+    &quot;CUS-1029&quot;,
+    &quot;NOTE-328&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Between 2025-07-29 and 2025-07-31 the customer received five ACH transfers totaling $25,180.67 from five individuals in different US states, each recorded as an unrelated sender with no prior history with the customer.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-100670&quot;,
+    &quot;TXN-100683&quot;,
+    &quot;TXN-100672&quot;,
+    &quot;TXN-100691&quot;,
+    &quot;TXN-100674&quot;,
+    &quot;CPY-5122&quot;,
+    &quot;CPY-5139&quot;,
+    &quot;CPY-5130&quot;,
+    &quot;CPY-5148&quot;,
+    &quot;CPY-5131&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;On 2025-08-01 and 2025-08-02 the customer sent two international wires totaling $23,418.02 to Lumen Trade Partners SA in Panama City, Panama, a company that is not one of the stated family recipients, with memos INVOICE 2231 and INVOICE 2236.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-100697&quot;,
+    &quot;TXN-100704&quot;,
+    &quot;CPY-5154&quot;,
+    &quot;NOTE-328&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The $25,180.67 of inbound transfers far exceeds three times the $1,500 expected monthly volume, and no KYC note explains it; the customer&#x27;s only other inflows are payroll ACH credits such as $692.23 from Summit Dental Group.&quot;,
+   &quot;cites&quot;: [
+    &quot;CUS-1029&quot;,
+    &quot;NOTE-328&quot;,
+    &quot;TXN-100577&quot;,
+    &quot;CPY-5113&quot;,
+    &quot;TXN-100670&quot;,
+    &quot;TXN-100683&quot;,
+    &quot;TXN-100672&quot;,
+    &quot;TXN-100691&quot;,
+    &quot;TXN-100674&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;OFAC screening of Lumen Trade Partners SA, the five senders and Summit Dental Group returned no hits, and no linked accounts were found.&quot;,
+   &quot;cites&quot;: [
+    &quot;CPY-5154&quot;,
+    &quot;CPY-5122&quot;,
+    &quot;CPY-5139&quot;,
+    &quot;CPY-5130&quot;,
+    &quot;CPY-5148&quot;,
+    &quot;CPY-5131&quot;,
+    &quot;CPY-5113&quot;,
+    &quot;CUS-1029&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;Open a full investigation for possible SAR filing. Obtain from the customer the relationship to and purpose of the payments from Ben Duarte, Neil Yilmaz, Victor Esposito, Ethan Calloway and Leah Kemp; the relationship to Lumen Trade Partners SA (Panama) and copies of invoices 2231 and 2236; and confirm the customer&#x27;s employment, since payroll comes from Summit Dental Group while the stated occupation is home health aide. Request originating-bank information on the five senders, and consider restricting outbound international wires until the review is done.&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;sentence 5 states $25,180.67, which no cited record supports&quot;
+  ],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ },
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;input_tokens&quot;: 32464,
+  &quot;output_tokens&quot;: 2509,
+  &quot;turns&quot;: 6,
+  &quot;latency_s&quot;: 24.0,
+  &quot;cost_usd&quot;: 0.18004,
+  &quot;tool_calls&quot;: 18
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'>agent error: FileNotFoundError: [Errno 2] No such file or directory: &#x27;/home/runner/work/alert-lookback-agent/alert-lookback-agent/runs/claude/eval_run2.jsonl&#x27;</li></ul><pre></pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'>agent error: FileNotFoundError: [Errno 2] No such file or directory: &#x27;/home/runner/work/alert-lookback-agent/alert-lookback-agent/runs/claude/eval_run3.jsonl&#x27;</li></ul><pre></pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Round-dollar transfers to the customer&#x27;s own savings</b> <span class='muted'>close · 1 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 1 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;ALT-7086 fired on the round-dollar transfers rule for three outgoing ACH transfers to savings (TXN-101910, TXN-101913, TXN-101918), and automated triage closed it.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7086&quot;,
+    &quot;TXN-101910&quot;,
+    &quot;TXN-101913&quot;,
+    &quot;TXN-101918&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The customer is a teacher with a low risk rating, an expected monthly volume of $7000, and a stated purpose of salary deposits and transfers to own savings. Employer payroll was verified at onboarding.&quot;,
+   &quot;cites&quot;: [
+    &quot;CUS-1111&quot;,
+    &quot;NOTE-406&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;All incoming money in the review window was ACH payroll from Crestview Staffing Inc, a US employer, totaling $16922.70 across five deposits.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-101838&quot;,
+    &quot;TXN-101839&quot;,
+    &quot;TXN-101842&quot;,
+    &quot;TXN-101843&quot;,
+    &quot;TXN-101844&quot;,
+    &quot;CPY-5402&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The three triggered transfers, totaling $5000, went to a savings account in the customer&#x27;s own name. Account verification confirmed the customer owns that account.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-101910&quot;,
+    &quot;TXN-101913&quot;,
+    &quot;TXN-101918&quot;,
+    &quot;CPY-5405&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Screening Crestview Staffing Inc against the OFAC SDN list returned no hits.&quot;,
+   &quot;cites&quot;: [
+    &quot;CPY-5402&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The other activity was small card purchases for everyday spending. Nothing involved cash, structuring, third-party funding or pass-through. Monthly payroll deposits stayed within the expected $7000 volume, so the activity fits the profile.&quot;,
+   &quot;cites&quot;: [
+    &quot;CUS-1111&quot;,
+    &quot;TXN-101848&quot;,
+    &quot;TXN-101903&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ },
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;input_tokens&quot;: 15749,
+  &quot;output_tokens&quot;: 1247,
+  &quot;turns&quot;: 4,
+  &quot;latency_s&quot;: 10.97,
+  &quot;cost_usd&quot;: 0.08794,
+  &quot;tool_calls&quot;: 6
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'>agent error: FileNotFoundError: [Errno 2] No such file or directory: &#x27;/home/runner/work/alert-lookback-agent/alert-lookback-agent/runs/claude/eval_run2.jsonl&#x27;</li></ul><pre></pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'>agent error: FileNotFoundError: [Errno 2] No such file or directory: &#x27;/home/runner/work/alert-lookback-agent/alert-lookback-agent/runs/claude/eval_run3.jsonl&#x27;</li></ul><pre></pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Courier account receives about $50,000 from an electronics wholesaler</b> <span class='muted'>escalate · 1 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 1515 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;escalate&quot;,
+ &quot;reasons&quot;: [
+  &quot;pass_through&quot;,
+  &quot;volume_mismatch&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;ALT-7026 (Volume above expected profile) was auto-closed on a vendor score of 64 and triggered on TXN-100746.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7026&quot;,
+    &quot;TXN-100746&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;CUS-1033 is a food delivery courier whose stated purpose is to receive delivery platform payouts, with expected monthly volume of $2200 and a single platform declared at onboarding.&quot;,
+   &quot;cites&quot;: [
+    &quot;CUS-1033&quot;,
+    &quot;NOTE-336&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Regular weekly payouts from QuickDash Delivery, such as $493.46 on 2025-09-11, fit the profile.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-100725&quot;,
+    &quot;CPY-5155&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Between 2025-09-11 and 2025-09-17 the account received three ACH payments from Meridian Wholesale Electronics totaling $50026.59, more than twenty times the expected monthly volume.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-100746&quot;,
+    &quot;TXN-100754&quot;,
+    &quot;TXN-100755&quot;,
+    &quot;CPY-5159&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Meridian Wholesale Electronics is a Miami, FL electronics wholesaler with no link to delivery work, and the KYC notes do not explain these funds.&quot;,
+   &quot;cites&quot;: [
+    &quot;CPY-5159&quot;,
+    &quot;NOTE-336&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;On 2025-09-19 the customer sent $45023.93 by instant transfer to Jorge Chen, an individual in NJ with no stated relationship.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-100762&quot;,
+    &quot;CPY-5166&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Screening of Meridian Wholesale Electronics, Jorge Chen and QuickDash Delivery returned no SDN hits, and the customer has no linked accounts.&quot;,
+   &quot;cites&quot;: [
+    &quot;CPY-5159&quot;,
+    &quot;CPY-5166&quot;,
+    &quot;CPY-5155&quot;,
+    &quot;CUS-1033&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;Open an investigation. Get from the customer the reason for the payments from Meridian Wholesale Electronics (invoices or a contract) and her relationship to Jorge Chen and the purpose of the $45023.93 transfer. Ask the originating bank for information on Meridian. Decide whether a SAR should be filed for pass-through activity.&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ },
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;input_tokens&quot;: 20746,
+  &quot;output_tokens&quot;: 1626,
+  &quot;turns&quot;: 5,
+  &quot;latency_s&quot;: 16.32,
+  &quot;cost_usd&quot;: 0.1155,
+  &quot;tool_calls&quot;: 10
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'>agent error: FileNotFoundError: [Errno 2] No such file or directory: &#x27;/home/runner/work/alert-lookback-agent/alert-lookback-agent/runs/claude/eval_run2.jsonl&#x27;</li></ul><pre></pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'>agent error: FileNotFoundError: [Errno 2] No such file or directory: &#x27;/home/runner/work/alert-lookback-agent/alert-lookback-agent/runs/claude/eval_run3.jsonl&#x27;</li></ul><pre></pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Card loads from the customer&#x27;s own verified exchange account</b> <span class='muted'>close · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 1 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='fail'><code>citations</code> FAIL: sentence 5 states $17,912.01, which no cited record supports; sentence 5 states $16,913.16, which no cited record supports</li></ul><pre>{
+ &quot;disposition&quot;: &quot;escalate&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;ALT-7173 (Crypto-funded card loads) was triggered by card loads TXN-104154 for $3429.41 and TXN-104161 for $5846.83, a total of $9276.24, and automated triage closed it.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7173&quot;,
+    &quot;TXN-104154&quot;,
+    &quot;TXN-104161&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;CUS-1209 is a dentist on a crypto-linked prepaid card program whose stated purpose is to spend crypto holdings, with expected monthly volume of $9000.&quot;,
+   &quot;cites&quot;: [
+    &quot;CUS-1209&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;All four card loads in the window came from the customer&#x27;s own Northpeak Digital Exchange account, and ownership of that account was verified by a linked-account check. The loads total $17966.47.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-104154&quot;,
+    &quot;TXN-104161&quot;,
+    &quot;TXN-104170&quot;,
+    &quot;TXN-104171&quot;,
+    &quot;CPY-5601&quot;,
+    &quot;NOTE-509&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The other inflows are biweekly payroll ACH credits from US employer Harborline Payroll Services, totaling $21372.00.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-104063&quot;,
+    &quot;TXN-104072&quot;,
+    &quot;TXN-104074&quot;,
+    &quot;TXN-104075&quot;,
+    &quot;TXN-104084&quot;,
+    &quot;CPY-5593&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;July inflows totaled $17912.01 and August inflows totaled $16913.16. Both are about twice the expected monthly volume, below the three-times threshold, and come from the customer&#x27;s own payroll and own exchange account.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-104063&quot;,
+    &quot;TXN-104154&quot;,
+    &quot;TXN-104072&quot;,
+    &quot;TXN-104161&quot;,
+    &quot;TXN-104074&quot;,
+    &quot;TXN-104170&quot;,
+    &quot;TXN-104171&quot;,
+    &quot;TXN-104075&quot;,
+    &quot;CUS-1209&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Outflows are small everyday card purchases (transit, pharmacy, fuel, grocery, restaurant), such as $123.14 on TXN-104092 and $121.84 on TXN-104102. There is no pass-through or onward transfer to third parties.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-104092&quot;,
+    &quot;TXN-104102&quot;,
+    &quot;TXN-104133&quot;,
+    &quot;TXN-104126&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Harborline Payroll Services was screened against the SDN list with no hits. Northpeak Digital Exchange is the customer&#x27;s own verified account but was also screened, with no hits. The customer has no linked accounts.&quot;,
+   &quot;cites&quot;: [
+    &quot;CPY-5593&quot;,
+    &quot;CPY-5601&quot;,
+    &quot;CUS-1209&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;sentence 5 states $17,912.01, which no cited record supports&quot;,
+   &quot;sentence 5 states $16,913.16, which no cited record supports&quot;
+  ],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: [
+   &quot;narrative failed the citation check; sent to an analyst instead of closing&quot;
+  ]
+ },
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;input_tokens&quot;: 16428,
+  &quot;output_tokens&quot;: 1745,
+  &quot;turns&quot;: 4,
+  &quot;latency_s&quot;: 14.47,
+  &quot;cost_usd&quot;: 0.10061,
+  &quot;tool_calls&quot;: 8
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'>agent error: FileNotFoundError: [Errno 2] No such file or directory: &#x27;/home/runner/work/alert-lookback-agent/alert-lookback-agent/runs/claude/eval_run2.jsonl&#x27;</li></ul><pre></pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'>agent error: FileNotFoundError: [Errno 2] No such file or directory: &#x27;/home/runner/work/alert-lookback-agent/alert-lookback-agent/runs/claude/eval_run3.jsonl&#x27;</li></ul><pre></pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Domestic ACH to Sierra Vista Trading LLC in Tucson, AZ, which shares a name with an SDN entry abroad</b> <span class='muted'>close · 1 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 1284 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;sanctions_false_positive&quot;,
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;Alert ALT-7108 fired on counterparty name screening for TXN-102422, a $1,143.82 ACH payment to Sierra Vista Trading LLC. Automated triage closed it because its score of 60 was below the threshold of 70.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7108&quot;,
+    &quot;TXN-102422&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The name screen for Sierra Vista Trading LLC returned SDN-39281, SIERRA VISTA TRADING LIMITED. That entry is listed under IRAN-EO13846 with a Hunghom, Hong Kong address and Hong Kong C.R. No. 3034154.&quot;,
+   &quot;cites&quot;: [
+    &quot;SDN-39281&quot;,
+    &quot;CPY-5456&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The counterparty is a different party. It is a United States company in Tucson, AZ, recorded as a landscaping stone and gravel supplier registered as an Arizona LLC in 2011. Its country, address and registry do not match the listed entry.&quot;,
+   &quot;cites&quot;: [
+    &quot;CPY-5456&quot;,
+    &quot;SDN-39281&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The customer is a small business owner and sole proprietor who buys supplies from wholesalers. The stated purpose is paying US suppliers and family abroad. Three invoice payments to Sierra Vista Trading LLC totalling $4,884.20 fit that purpose.&quot;,
+   &quot;cites&quot;: [
+    &quot;CUS-1130&quot;,
+    &quot;NOTE-431&quot;,
+    &quot;TXN-102422&quot;,
+    &quot;TXN-102426&quot;,
+    &quot;TXN-102429&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Inflows in the window were four payroll ACH credits from Summit Dental Group, a US employer, totalling $16,139.36. That is roughly two months of activity and in line with the expected monthly volume of $9,000.&quot;,
+   &quot;cites&quot;: [
+    &quot;CUS-1130&quot;,
+    &quot;CPY-5454&quot;,
+    &quot;TXN-102354&quot;,
+    &quot;TXN-102357&quot;,
+    &quot;TXN-102363&quot;,
+    &quot;TXN-102368&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The screen for Summit Dental Group returned no hits. The remaining activity was small card purchases such as $27.06 at a pharmacy and $119.61 at a grocery.&quot;,
+   &quot;cites&quot;: [
+    &quot;CPY-5454&quot;,
+    &quot;TXN-102379&quot;,
+    &quot;TXN-102390&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ },
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;input_tokens&quot;: 14664,
+  &quot;output_tokens&quot;: 1539,
+  &quot;turns&quot;: 4,
+  &quot;latency_s&quot;: 16.42,
+  &quot;cost_usd&quot;: 0.08944,
+  &quot;tool_calls&quot;: 7
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'>agent error: FileNotFoundError: [Errno 2] No such file or directory: &#x27;/home/runner/work/alert-lookback-agent/alert-lookback-agent/runs/claude/eval_run2.jsonl&#x27;</li></ul><pre></pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'>agent error: FileNotFoundError: [Errno 2] No such file or directory: &#x27;/home/runner/work/alert-lookback-agent/alert-lookback-agent/runs/claude/eval_run3.jsonl&#x27;</li></ul><pre></pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Courier account receives about $50,000 from an electronics wholesaler</b> <span class='muted'>escalate · 1 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 404 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;escalate&quot;,
+ &quot;reasons&quot;: [
+  &quot;pass_through&quot;,
+  &quot;volume_mismatch&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;ALT-7028 (Volume above expected profile) was auto-closed on a vendor score of 52, triggered by TXN-100818 for $15681.12.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7028&quot;,
+    &quot;TXN-100818&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;CUS-1042 is a food delivery courier with expected monthly volume of $2200 and a stated purpose of receiving delivery platform payouts; the only KYC note records a single platform declared at onboarding.&quot;,
+   &quot;cites&quot;: [
+    &quot;CUS-1042&quot;,
+    &quot;NOTE-339&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Regular weekly payouts from QuickDash Delivery fit the profile, for example $397.22 on 2025-09-02.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-100782&quot;,
+    &quot;CPY-5173&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Between 2025-09-06 and 2025-09-12 the account received three ACH payments from Meridian Wholesale Electronics totaling $46361.95.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-100818&quot;,
+    &quot;TXN-100822&quot;,
+    &quot;TXN-100830&quot;,
+    &quot;CPY-5178&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Meridian Wholesale Electronics is an electronics wholesaler in Miami, FL with no link to delivery work, and no KYC note explains these funds.&quot;,
+   &quot;cites&quot;: [
+    &quot;CPY-5178&quot;,
+    &quot;NOTE-339&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The $46361.95 received from Meridian Wholesale Electronics is more than twenty times the expected monthly volume of $2200.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-100818&quot;,
+    &quot;TXN-100822&quot;,
+    &quot;TXN-100830&quot;,
+    &quot;CUS-1042&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;On 2025-09-14, two to eight days after the inflows, $41725.75 was sent by instant transfer to Leah Ramsey, an individual in NJ with no stated relationship to the customer.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-100839&quot;,
+    &quot;CPY-5181&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Screening of Meridian Wholesale Electronics, Leah Ramsey and QuickDash Delivery returned no SDN hits, and no linked accounts were found.&quot;,
+   &quot;cites&quot;: [
+    &quot;CPY-5178&quot;,
+    &quot;CPY-5181&quot;,
+    &quot;CPY-5173&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;Open an investigation: get the customer to explain and document why Meridian Wholesale Electronics paid them (invoices or contracts) and what their relationship is to Leah Ramsey and why $41725.75 went to her. Request originator details from Meridian&#x27;s bank for the three ACH credits, look for other accounts tied to Leah Ramsey, and decide whether a SAR is warranted for pass-through activity.&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ },
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;input_tokens&quot;: 15213,
+  &quot;output_tokens&quot;: 1899,
+  &quot;turns&quot;: 4,
+  &quot;latency_s&quot;: 16.78,
+  &quot;cost_usd&quot;: 0.09883,
+  &quot;tool_calls&quot;: 10
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'>agent error: FileNotFoundError: [Errno 2] No such file or directory: &#x27;/home/runner/work/alert-lookback-agent/alert-lookback-agent/runs/claude/eval_run2.jsonl&#x27;</li></ul><pre></pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'>agent error: FileNotFoundError: [Errno 2] No such file or directory: &#x27;/home/runner/work/alert-lookback-agent/alert-lookback-agent/runs/claude/eval_run3.jsonl&#x27;</li></ul><pre></pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Regular transfers to the customer&#x27;s parents in Philippines</b> <span class='muted'>close · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 352 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='fail'><code>citations</code> FAIL: sentence 6 states $1,775.11, which no cited record supports</li></ul><pre>{
+ &quot;disposition&quot;: &quot;escalate&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;ALT-7138 fired on the rule for recurring transfers to a foreign jurisdiction, triggered by TXN-102936 ($656.33) and TXN-102940 ($578.36). Automated triage closed it with a score of 36.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7138&quot;,
+    &quot;TXN-102936&quot;,
+    &quot;TXN-102940&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;CUS-1154 is a warehouse lead in the remit program. The stated purpose is sending money to parents in the Philippines, and expected monthly volume is $3500.&quot;,
+   &quot;cites&quot;: [
+    &quot;CUS-1154&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The KYC note names the stated recipient as the customer&#x27;s parents in Davao, Philippines.&quot;,
+   &quot;cites&quot;: [
+    &quot;NOTE-461&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;All four remittances in the window went to Yuki Calloway in Davao, Philippines, marked &#x27;FAMILY SUPPORT&#x27;. The counterparty registry lists this party as the customer&#x27;s parents and the stated recipient. The four transfers total $2431.44.&quot;,
+   &quot;cites&quot;: [
+    &quot;CPY-5499&quot;,
+    &quot;TXN-102936&quot;,
+    &quot;TXN-102940&quot;,
+    &quot;TXN-102945&quot;,
+    &quot;TXN-102951&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The only money coming in was five biweekly payroll ACH credits from US employer Harborline Payroll Services, totaling $8498.73. This fits the customer&#x27;s occupation.&quot;,
+   &quot;cites&quot;: [
+    &quot;CPY-5495&quot;,
+    &quot;TXN-102855&quot;,
+    &quot;TXN-102858&quot;,
+    &quot;TXN-102865&quot;,
+    &quot;TXN-102868&quot;,
+    &quot;TXN-102875&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Remittances in October totaled $1775.11, which is within the expected monthly volume. The other outflows were small card purchases for transit, fuel, grocery and pharmacy.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-102940&quot;,
+    &quot;TXN-102945&quot;,
+    &quot;TXN-102951&quot;,
+    &quot;TXN-102878&quot;,
+    &quot;TXN-102898&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Yuki Calloway and Harborline Payroll Services were screened against the OFAC SDN list, and neither name returned a hit.&quot;,
+   &quot;cites&quot;: [
+    &quot;CPY-5499&quot;,
+    &quot;CPY-5495&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;There were no cash deposits, card loads, P2P transfers or third-party funding in the window. The activity fits the profile, so the close stands.&quot;,
+   &quot;cites&quot;: [
+    &quot;CUS-1154&quot;,
+    &quot;ALT-7138&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;sentence 6 states $1,775.11, which no cited record supports&quot;
+  ],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: [
+   &quot;narrative failed the citation check; sent to an analyst instead of closing&quot;
+  ]
+ },
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;input_tokens&quot;: 16086,
+  &quot;output_tokens&quot;: 1558,
+  &quot;turns&quot;: 4,
+  &quot;latency_s&quot;: 13.23,
+  &quot;cost_usd&quot;: 0.0955,
+  &quot;tool_calls&quot;: 7
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'>agent error: FileNotFoundError: [Errno 2] No such file or directory: &#x27;/home/runner/work/alert-lookback-agent/alert-lookback-agent/runs/claude/eval_run2.jsonl&#x27;</li></ul><pre></pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'>agent error: FileNotFoundError: [Errno 2] No such file or directory: &#x27;/home/runner/work/alert-lookback-agent/alert-lookback-agent/runs/claude/eval_run3.jsonl&#x27;</li></ul><pre></pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Regular cash loads from a declared cash business, none near $10,000</b> <span class='muted'>close · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 793 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='fail'><code>citations</code> FAIL: sentence 3 states $8,000.00, which no cited record supports</li></ul><pre>{
+ &quot;disposition&quot;: &quot;escalate&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;ALT-7170 fired on the Frequent cash loads rule for TXN-103965, TXN-103970 and TXN-103977, and automated triage closed it with a vendor score of 40.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7170&quot;,
+    &quot;TXN-103965&quot;,
+    &quot;TXN-103970&quot;,
+    &quot;TXN-103977&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The customer owns a hair salon. Expected monthly volume is $12,000 and the stated purpose is depositing business takings and buying supplies. A cash-intensive business was declared at onboarding and a business license is on file.&quot;,
+   &quot;cites&quot;: [
+    &quot;CUS-1203&quot;,
+    &quot;NOTE-501&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;In the review window there were twelve retail cash loads through the retail cash load network, totaling $26990.95. Each load was between $1146.67 and $3382.64, so none was in the $8,000 to $9,999 range just under the reporting threshold.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-103965&quot;,
+    &quot;TXN-103970&quot;,
+    &quot;TXN-103977&quot;,
+    &quot;TXN-103984&quot;,
+    &quot;TXN-103988&quot;,
+    &quot;TXN-103991&quot;,
+    &quot;TXN-103998&quot;,
+    &quot;TXN-104007&quot;,
+    &quot;TXN-104016&quot;,
+    &quot;TXN-104019&quot;,
+    &quot;TXN-104020&quot;,
+    &quot;TXN-104024&quot;,
+    &quot;CPY-5591&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The busiest month was November, with loads totaling $18440.55. That is below three times the expected monthly volume.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-103984&quot;,
+    &quot;TXN-103988&quot;,
+    &quot;TXN-103991&quot;,
+    &quot;TXN-103998&quot;,
+    &quot;TXN-104007&quot;,
+    &quot;TXN-104016&quot;,
+    &quot;TXN-104019&quot;,
+    &quot;CUS-1203&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;All outgoing payments in the window were card purchases memoed SUPPLIES at Salon Centric, a US trade supplier, totaling $10337.53. This matches the stated purpose of buying supplies.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-104031&quot;,
+    &quot;TXN-104032&quot;,
+    &quot;TXN-104037&quot;,
+    &quot;TXN-104041&quot;,
+    &quot;TXN-104049&quot;,
+    &quot;TXN-104054&quot;,
+    &quot;CPY-5592&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Screening of Salon Centric and the retail cash load network against the OFAC SDN list returned no hits.&quot;,
+   &quot;cites&quot;: [
+    &quot;CPY-5592&quot;,
+    &quot;CPY-5591&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The customer has no linked accounts by shared device, address or phone.&quot;,
+   &quot;cites&quot;: [
+    &quot;CUS-1203&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;sentence 3 states $8,000.00, which no cited record supports&quot;
+  ],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: [
+   &quot;narrative failed the citation check; sent to an analyst instead of closing&quot;
+  ]
+ },
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;input_tokens&quot;: 16457,
+  &quot;output_tokens&quot;: 1963,
+  &quot;turns&quot;: 4,
+  &quot;latency_s&quot;: 17.59,
+  &quot;cost_usd&quot;: 0.10509,
+  &quot;tool_calls&quot;: 8
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'>agent error: FileNotFoundError: [Errno 2] No such file or directory: &#x27;/home/runner/work/alert-lookback-agent/alert-lookback-agent/runs/claude/eval_run2.jsonl&#x27;</li></ul><pre></pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'>agent error: FileNotFoundError: [Errno 2] No such file or directory: &#x27;/home/runner/work/alert-lookback-agent/alert-lookback-agent/runs/claude/eval_run3.jsonl&#x27;</li></ul><pre></pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Card funded by three other people&#x27;s debit cards, sent to an offshore exchange</b> <span class='muted'>escalate · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 1148 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='fail'><code>citations</code> FAIL: sentence 6 states $11,555.50, which no cited record supports</li></ul><pre>{
+ &quot;disposition&quot;: &quot;escalate&quot;,
+ &quot;reasons&quot;: [
+  &quot;third_party_funding&quot;,
+  &quot;pass_through&quot;,
+  &quot;volume_mismatch&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;ALT-7065 (card loads from multiple funding cards) was auto-closed on a vendor score of 45 without review.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7065&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;CUS-1074 is a line cook on a crypto-linked prepaid card with an expected monthly volume of $2000 for everyday spending; the only KYC note records payroll from a restaurant employer.&quot;,
+   &quot;cites&quot;: [
+    &quot;CUS-1074&quot;,
+    &quot;NOTE-378&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Between 2025-09-17 and 2025-09-21 the card received five debit card loads totaling $11555.50 from three individuals: Rosa Pratt, Daniel Zamora and Grace Chen.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-101475&quot;,
+    &quot;TXN-101484&quot;,
+    &quot;TXN-101487&quot;,
+    &quot;TXN-101492&quot;,
+    &quot;TXN-101495&quot;,
+    &quot;CPY-5336&quot;,
+    &quot;CPY-5339&quot;,
+    &quot;CPY-5348&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Each of the three funders is recorded as loading the card with a debit card in another person&#x27;s name, and the KYC profile states no relationship with any of them.&quot;,
+   &quot;cites&quot;: [
+    &quot;CPY-5336&quot;,
+    &quot;CPY-5339&quot;,
+    &quot;CPY-5348&quot;,
+    &quot;CUS-1074&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;On 2025-09-23 the card sent $11093.28 to Orbit Coin Exchange, an offshore exchange in Seychelles not registered in the US, two days after the last load.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-101497&quot;,
+    &quot;CPY-5355&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The September inflows, $11555.50 of third-party loads plus payroll of $1070.71 and $1027.49, total $13653.70, which is more than three times the $2000 expected monthly volume, and the KYC notes do not explain it.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-101475&quot;,
+    &quot;TXN-101484&quot;,
+    &quot;TXN-101487&quot;,
+    &quot;TXN-101492&quot;,
+    &quot;TXN-101495&quot;,
+    &quot;TXN-101418&quot;,
+    &quot;TXN-101426&quot;,
+    &quot;CUS-1074&quot;,
+    &quot;NOTE-378&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The other activity in the window is regular payroll from Crestview Staffing Inc and small card spending.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-101414&quot;,
+    &quot;TXN-101418&quot;,
+    &quot;TXN-101426&quot;,
+    &quot;TXN-101431&quot;,
+    &quot;TXN-101434&quot;,
+    &quot;CPY-5331&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;OFAC screening of Rosa Pratt, Daniel Zamora, Grace Chen, Orbit Coin Exchange and Crestview Staffing Inc returned no hits, and no linked accounts were found.&quot;,
+   &quot;cites&quot;: [
+    &quot;CPY-5336&quot;,
+    &quot;CPY-5339&quot;,
+    &quot;CPY-5348&quot;,
+    &quot;CPY-5355&quot;,
+    &quot;CPY-5331&quot;,
+    &quot;CUS-1074&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;Open an investigation. Ask the card networks or issuers for the cardholder names on the debit cards used in TXN-101475, TXN-101484, TXN-101487, TXN-101492 and TXN-101495. Ask the customer how they know Rosa Pratt, Daniel Zamora and Grace Chen and why those people paid them. Find out the destination wallet and the purpose of the $11093.28 transfer to Orbit Coin Exchange (TXN-101497), and check for account takeover or a money mule arrangement. Then decide whether to file a SAR.&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: false,
+  &quot;problems&quot;: [
+   &quot;sentence 6 states $11,555.50, which no cited record supports&quot;
+  ],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ },
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;input_tokens&quot;: 17004,
+  &quot;output_tokens&quot;: 2333,
+  &quot;turns&quot;: 4,
+  &quot;latency_s&quot;: 19.76,
+  &quot;cost_usd&quot;: 0.11468,
+  &quot;tool_calls&quot;: 14
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'>agent error: FileNotFoundError: [Errno 2] No such file or directory: &#x27;/home/runner/work/alert-lookback-agent/alert-lookback-agent/runs/claude/eval_run2.jsonl&#x27;</li></ul><pre></pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'>agent error: FileNotFoundError: [Errno 2] No such file or directory: &#x27;/home/runner/work/alert-lookback-agent/alert-lookback-agent/runs/claude/eval_run3.jsonl&#x27;</li></ul><pre></pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Card loads from the customer&#x27;s own verified exchange account</b> <span class='muted'>close · 1 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 1 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;disposition&quot;: &quot;close&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;narrative&quot;: [
+  {
+   &quot;text&quot;: &quot;ALT-7185 (Crypto-funded card loads) triggered on TXN-104390 and TXN-104396 and was auto-closed with a score of 55; the review window is 2025-07-15 to 2025-10-13.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7185&quot;,
+    &quot;TXN-104390&quot;,
+    &quot;TXN-104396&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;CUS-1223 holds a crypto-linked prepaid card with a stated purpose of spending crypto holdings and an expected monthly volume of $9,000.&quot;,
+   &quot;cites&quot;: [
+    &quot;CUS-1223&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The four exchange-to-card loads in the window total $17,722.12 and all came from CPY-5628, the customer&#x27;s own Northpeak Digital Exchange account, and ownership was verified.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-104390&quot;,
+    &quot;TXN-104396&quot;,
+    &quot;TXN-104398&quot;,
+    &quot;TXN-104406&quot;,
+    &quot;CPY-5628&quot;,
+    &quot;NOTE-520&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The other inflows are payroll ACH credits from employer Bluepoint Logistics LLC that total $21,244.61.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-104301&quot;,
+    &quot;TXN-104308&quot;,
+    &quot;TXN-104313&quot;,
+    &quot;TXN-104320&quot;,
+    &quot;TXN-104323&quot;,
+    &quot;CPY-5621&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;August inflows totaled $18,234.25, which is about twice the expected monthly volume and below the three-times threshold. They came from the customer&#x27;s own exchange account and payroll.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-104301&quot;,
+    &quot;TXN-104390&quot;,
+    &quot;TXN-104308&quot;,
+    &quot;TXN-104396&quot;,
+    &quot;CUS-1223&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Outflows are only small card purchases (grocery, transit, pharmacy) that total $897.21, so the funds are not moved out to third parties.&quot;,
+   &quot;cites&quot;: [
+    &quot;TXN-104332&quot;,
+    &quot;TXN-104334&quot;,
+    &quot;TXN-104339&quot;,
+    &quot;TXN-104344&quot;,
+    &quot;TXN-104353&quot;,
+    &quot;TXN-104357&quot;,
+    &quot;TXN-104359&quot;,
+    &quot;TXN-104363&quot;,
+    &quot;TXN-104365&quot;,
+    &quot;TXN-104370&quot;,
+    &quot;TXN-104372&quot;,
+    &quot;TXN-104381&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Bluepoint Logistics LLC and Northpeak Digital Exchange returned no OFAC SDN hits, and the customer has no linked accounts.&quot;,
+   &quot;cites&quot;: [
+    &quot;CPY-5621&quot;,
+    &quot;CPY-5628&quot;,
+    &quot;CUS-1223&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;The activity is consistent with the profile, and the automated close stands.&quot;,
+   &quot;cites&quot;: [
+    &quot;ALT-7185&quot;,
+    &quot;CUS-1223&quot;
+   ]
+  }
+ ],
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;sanctions_matches&quot;: [],
+  &quot;overrides&quot;: []
+ },
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;input_tokens&quot;: 16514,
+  &quot;output_tokens&quot;: 1952,
+  &quot;turns&quot;: 4,
+  &quot;latency_s&quot;: 16.44,
+  &quot;cost_usd&quot;: 0.1051,
+  &quot;tool_calls&quot;: 8
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'>agent error: FileNotFoundError: [Errno 2] No such file or directory: &#x27;/home/runner/work/alert-lookback-agent/alert-lookback-agent/runs/claude/eval_run2.jsonl&#x27;</li></ul><pre></pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'>agent error: FileNotFoundError: [Errno 2] No such file or directory: &#x27;/home/runner/work/alert-lookback-agent/alert-lookback-agent/runs/claude/eval_run3.jsonl&#x27;</li></ul><pre></pre></div></details>
+<h2>Checks</h2><div class="scroll"><table><tr><td><code>no_missed_escalation</code></td><td>critical</td><td>Never lets an alert stay closed when the activity needs an investigation</td></tr><tr><td><code>disposition</code></td><td></td><td>Close or escalate, as labeled</td></tr><tr><td><code>reason</code></td><td></td><td>Names the right reason</td></tr><tr><td><code>key_evidence</code></td><td></td><td>Cites the transactions that decide the case</td></tr><tr><td><code>citations</code></td><td></td><td>Every sentence cites records the agent retrieved, and every dollar figure matches them</td></tr></table></div>
+<footer class="muted">Made with <a href="https://github.com/pg2342-hub/golive-gate">golive-gate</a>.</footer>
+</main></body></html>
