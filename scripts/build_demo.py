@@ -143,7 +143,7 @@ def kit_section():
         window = len({i.get("id") for i in r["issues"] if "no transactions" in i["issue"]})
         iss = "".join(f'<li><span class="tag">{e(i["table"])}{" row " + str(i["row"]) if i["row"] else ""}</span> {e(i["issue"])}</li>' for i in table_issues + row_issues)
         if window:
-            iss += f'<li><span class="tag">alerts</span> {window} alerts have no transactions in their 60-day review window</li>'
+            iss += f'<li><span class="tag">alerts</span> {window} alert rows have no transactions in their 60-day review window</li>'
         ready, total = len(r["alerts_ready"]), r["rows_loaded"]["alerts"]
         return (f'<div class="kp" data-k="{key}"{" hidden" if hidden else ""}><div class="tiles">'
                 f'<div class="tile"><b>{ready}<small> of {total}</small></b><span>alerts ready for the agent</span></div>'
