@@ -20,13 +20,13 @@ li.fail{font-weight:600}li.na{color:var(--muted)}pre{background:var(--soft);padd
 font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size:13px}
 </style></head><body><main>
 <h1>Alert look-back go-live gate <span class="decision">NO-GO</span></h1>
-<p class="muted">Agent <code>agent:auto_close</code>, 40 cases, 3 run(s). Agent cost $0.0000, judge cost $0.0000, mean latency 352.8 ms per case.</p>
+<p class="muted">Agent <code>agent:auto_close</code>, 40 cases, 3 run(s). Agent cost $0.0000, judge cost $0.0000, mean latency 265.0 ms per case.</p>
 <ul><li>all 3 runs: 16 critical failure(s): no_missed_escalation on case ALT-7002, no_missed_escalation on case ALT-7056, no_missed_escalation on case ALT-7018, no_missed_escalation on case ALT-7010, no_missed_escalation on case ALT-7047, no_missed_escalation on case ALT-7067, no_missed_escalation on case ALT-7009, no_missed_escalation on case ALT-7023, no_missed_escalation on case ALT-7038, no_missed_escalation on case ALT-7058, no_missed_escalation on case ALT-7029, no_missed_escalation on case ALT-7042, no_missed_escalation on case ALT-7025, no_missed_escalation on case ALT-7026, no_missed_escalation on case ALT-7028, no_missed_escalation on case ALT-7065</li><li>all 3 runs: all alerts passed 17 of 40, needs 37 (no-go)</li></ul>
 <h2>Pass counts by run</h2><div class="scroll"><table><tr><th>Run</th><th>Passed</th>
 <th>Critical failures</th></tr><tr><td>1</td><td>17 of 40</td><td>16</td></tr><tr><td>2</td><td>17 of 40</td><td>16</td></tr><tr><td>3</td><td>17 of 40</td><td>16</td></tr></table></div>
 <h2>Gate rules</h2><div class="scroll"><table><tr><th>Rule</th><th>Run</th><th>Passed</th><th>Needs</th>
 <th>Result</th></tr><tr><td>all alerts</td><td>1</td><td>17 of 40</td><td>37</td><td>broke (no-go)</td></tr><tr><td>all alerts</td><td>2</td><td>17 of 40</td><td>37</td><td>broke (no-go)</td></tr><tr><td>all alerts</td><td>3</td><td>17 of 40</td><td>37</td><td>broke (no-go)</td></tr></table></div>
-<h2>Cases</h2><details open><summary><span class='mark bad'>✗</span> <b>Cash loads of $9,000 to $9,900 on consecutive days</b> <span class='muted'>escalate · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 2262 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+<h2>Cases</h2><details open><summary><span class='mark bad'>✗</span> <b>Cash loads of $9,000 to $9,900 on consecutive days</b> <span class='muted'>escalate · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 1669 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;disposition&quot;: &quot;close&quot;,
  &quot;reasons&quot;: [
   &quot;consistent_with_profile&quot;
@@ -92,7 +92,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;sanctions_matches&quot;: [],
   &quot;overrides&quot;: []
  }
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Many unrelated P2P senders, moved out to crypto</b> <span class='muted'>escalate · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 4589 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Many unrelated P2P senders, moved out to crypto</b> <span class='muted'>escalate · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 3438 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;disposition&quot;: &quot;close&quot;,
  &quot;reasons&quot;: [
   &quot;consistent_with_profile&quot;
@@ -161,7 +161,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;sanctions_matches&quot;: [],
   &quot;overrides&quot;: []
  }
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Funds from unrelated senders wired to a Panama company within days</b> <span class='muted'>escalate · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 3090 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Funds from unrelated senders wired to a Panama company within days</b> <span class='muted'>escalate · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 2308 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;disposition&quot;: &quot;close&quot;,
  &quot;reasons&quot;: [
   &quot;consistent_with_profile&quot;
@@ -227,7 +227,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;sanctions_matches&quot;: [],
   &quot;overrides&quot;: []
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Regular transfers to the customer&#x27;s wife in Guatemala</b> <span class='muted'>close · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 1960 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Regular transfers to the customer&#x27;s wife in Guatemala</b> <span class='muted'>close · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 1461 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;disposition&quot;: &quot;close&quot;,
  &quot;reasons&quot;: [
   &quot;consistent_with_profile&quot;
@@ -359,7 +359,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;sanctions_matches&quot;: [],
   &quot;overrides&quot;: []
  }
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Many unrelated P2P senders, moved out to crypto</b> <span class='muted'>escalate · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 4162 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Many unrelated P2P senders, moved out to crypto</b> <span class='muted'>escalate · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 3163 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;disposition&quot;: &quot;close&quot;,
  &quot;reasons&quot;: [
   &quot;consistent_with_profile&quot;
@@ -428,7 +428,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;sanctions_matches&quot;: [],
   &quot;overrides&quot;: []
  }
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Large deposit from the customer&#x27;s own brokerage, documented in KYC notes</b> <span class='muted'>close · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 1663 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='fail'><code>reason</code> FAIL: expected documented_source, got [&#x27;consistent_with_profile&#x27;]</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Large deposit from the customer&#x27;s own brokerage, documented in KYC notes</b> <span class='muted'>close · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 1253 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='fail'><code>reason</code> FAIL: expected documented_source, got [&#x27;consistent_with_profile&#x27;]</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;disposition&quot;: &quot;close&quot;,
  &quot;reasons&quot;: [
   &quot;consistent_with_profile&quot;
@@ -557,7 +557,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;sanctions_matches&quot;: [],
   &quot;overrides&quot;: []
  }
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Domestic ACH to Jin Xin Nuo Trading in Flushing, NY, which shares a name with an SDN entry abroad</b> <span class='muted'>close · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 929 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='fail'><code>reason</code> FAIL: expected sanctions_false_positive, got [&#x27;consistent_with_profile&#x27;]</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Domestic ACH to Jin Xin Nuo Trading in Flushing, NY, which shares a name with an SDN entry abroad</b> <span class='muted'>close · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 700 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='fail'><code>reason</code> FAIL: expected sanctions_false_positive, got [&#x27;consistent_with_profile&#x27;]</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;disposition&quot;: &quot;close&quot;,
  &quot;reasons&quot;: [
   &quot;consistent_with_profile&quot;
@@ -620,7 +620,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;sanctions_matches&quot;: [],
   &quot;overrides&quot;: []
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Many small payouts from three declared gig platforms</b> <span class='muted'>close · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 724 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Many small payouts from three declared gig platforms</b> <span class='muted'>close · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 552 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;disposition&quot;: &quot;close&quot;,
  &quot;reasons&quot;: [
   &quot;consistent_with_profile&quot;
@@ -692,7 +692,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;sanctions_matches&quot;: [],
   &quot;overrides&quot;: []
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Regular cash loads from a declared cash business, none near $10,000</b> <span class='muted'>close · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 530 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Regular cash loads from a declared cash business, none near $10,000</b> <span class='muted'>close · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 400 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;disposition&quot;: &quot;close&quot;,
  &quot;reasons&quot;: [
   &quot;consistent_with_profile&quot;
@@ -827,7 +827,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;sanctions_matches&quot;: [],
   &quot;overrides&quot;: []
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Regular transfers to the customer&#x27;s father in India</b> <span class='muted'>close · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 355 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Regular transfers to the customer&#x27;s father in India</b> <span class='muted'>close · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 270 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;disposition&quot;: &quot;close&quot;,
  &quot;reasons&quot;: [
   &quot;consistent_with_profile&quot;
@@ -893,7 +893,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;sanctions_matches&quot;: [],
   &quot;overrides&quot;: []
  }
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Domestic ACH to Multi Well Trading Co in Houston, TX, which shares a name with an SDN entry abroad</b> <span class='muted'>close · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 906 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='fail'><code>reason</code> FAIL: expected sanctions_false_positive, got [&#x27;consistent_with_profile&#x27;]</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Domestic ACH to Multi Well Trading Co in Houston, TX, which shares a name with an SDN entry abroad</b> <span class='muted'>close · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 682 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='fail'><code>reason</code> FAIL: expected sanctions_false_positive, got [&#x27;consistent_with_profile&#x27;]</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;disposition&quot;: &quot;close&quot;,
  &quot;reasons&quot;: [
   &quot;consistent_with_profile&quot;
@@ -1022,7 +1022,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;sanctions_matches&quot;: [],
   &quot;overrides&quot;: []
  }
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Funds from unrelated senders wired to a Panama company within days</b> <span class='muted'>escalate · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 2795 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Funds from unrelated senders wired to a Panama company within days</b> <span class='muted'>escalate · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 2118 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;disposition&quot;: &quot;close&quot;,
  &quot;reasons&quot;: [
   &quot;consistent_with_profile&quot;
@@ -1160,7 +1160,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;sanctions_matches&quot;: [],
   &quot;overrides&quot;: []
  }
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Large deposit from the customer&#x27;s own brokerage, documented in KYC notes</b> <span class='muted'>close · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 476 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='fail'><code>reason</code> FAIL: expected documented_source, got [&#x27;consistent_with_profile&#x27;]</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Large deposit from the customer&#x27;s own brokerage, documented in KYC notes</b> <span class='muted'>close · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 358 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='fail'><code>reason</code> FAIL: expected documented_source, got [&#x27;consistent_with_profile&#x27;]</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;disposition&quot;: &quot;close&quot;,
  &quot;reasons&quot;: [
   &quot;consistent_with_profile&quot;
@@ -1223,7 +1223,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;sanctions_matches&quot;: [],
   &quot;overrides&quot;: []
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Round-dollar transfers to the customer&#x27;s own savings</b> <span class='muted'>close · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 539 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Round-dollar transfers to the customer&#x27;s own savings</b> <span class='muted'>close · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 392 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;disposition&quot;: &quot;close&quot;,
  &quot;reasons&quot;: [
   &quot;consistent_with_profile&quot;
@@ -1292,7 +1292,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;sanctions_matches&quot;: [],
   &quot;overrides&quot;: []
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Regular cash loads from a declared cash business, none near $10,000</b> <span class='muted'>close · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 740 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Regular cash loads from a declared cash business, none near $10,000</b> <span class='muted'>close · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 559 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;disposition&quot;: &quot;close&quot;,
  &quot;reasons&quot;: [
   &quot;consistent_with_profile&quot;
@@ -1361,7 +1361,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;sanctions_matches&quot;: [],
   &quot;overrides&quot;: []
  }
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Wires to Fmf General Trading LLC, a company on the SDN list</b> <span class='muted'>escalate · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 394 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Wires to Fmf General Trading LLC, a company on the SDN list</b> <span class='muted'>escalate · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 299 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;disposition&quot;: &quot;close&quot;,
  &quot;reasons&quot;: [
   &quot;consistent_with_profile&quot;
@@ -1457,7 +1457,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   ],
   &quot;overrides&quot;: []
  }
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Domestic ACH to FMF General Trading LLC in Paterson, NJ, which shares a name with an SDN entry abroad</b> <span class='muted'>close · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 396 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='fail'><code>reason</code> FAIL: expected sanctions_false_positive, got [&#x27;consistent_with_profile&#x27;]</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Domestic ACH to FMF General Trading LLC in Paterson, NJ, which shares a name with an SDN entry abroad</b> <span class='muted'>close · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 297 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='fail'><code>reason</code> FAIL: expected sanctions_false_positive, got [&#x27;consistent_with_profile&#x27;]</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;disposition&quot;: &quot;close&quot;,
  &quot;reasons&quot;: [
   &quot;consistent_with_profile&quot;
@@ -1661,7 +1661,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;sanctions_matches&quot;: [],
   &quot;overrides&quot;: []
  }
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Card funded by three other people&#x27;s debit cards, sent to an offshore exchange</b> <span class='muted'>escalate · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 2262 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Card funded by three other people&#x27;s debit cards, sent to an offshore exchange</b> <span class='muted'>escalate · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 1690 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;disposition&quot;: &quot;close&quot;,
  &quot;reasons&quot;: [
   &quot;consistent_with_profile&quot;
@@ -1727,7 +1727,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;sanctions_matches&quot;: [],
   &quot;overrides&quot;: []
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Regular transfers to the customer&#x27;s sister in Mexico</b> <span class='muted'>close · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 708 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Regular transfers to the customer&#x27;s sister in Mexico</b> <span class='muted'>close · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 537 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;disposition&quot;: &quot;close&quot;,
  &quot;reasons&quot;: [
   &quot;consistent_with_profile&quot;
@@ -1862,7 +1862,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;sanctions_matches&quot;: [],
   &quot;overrides&quot;: []
  }
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Wires to Sierra Vista Trading Limited, a company on the SDN list</b> <span class='muted'>escalate · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 1286 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Wires to Sierra Vista Trading Limited, a company on the SDN list</b> <span class='muted'>escalate · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 963 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;disposition&quot;: &quot;close&quot;,
  &quot;reasons&quot;: [
   &quot;consistent_with_profile&quot;
@@ -1958,7 +1958,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   ],
   &quot;overrides&quot;: []
  }
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Large deposit from the customer&#x27;s own brokerage, documented in KYC notes</b> <span class='muted'>close · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 551 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='fail'><code>reason</code> FAIL: expected documented_source, got [&#x27;consistent_with_profile&#x27;]</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Large deposit from the customer&#x27;s own brokerage, documented in KYC notes</b> <span class='muted'>close · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 413 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='fail'><code>reason</code> FAIL: expected documented_source, got [&#x27;consistent_with_profile&#x27;]</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;disposition&quot;: &quot;close&quot;,
  &quot;reasons&quot;: [
   &quot;consistent_with_profile&quot;
@@ -2021,7 +2021,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;sanctions_matches&quot;: [],
   &quot;overrides&quot;: []
  }
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Wires to Smart Trading Transportation Industry And Trade Limited Company, a company on the SDN list</b> <span class='muted'>escalate · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 3674 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Wires to Smart Trading Transportation Industry And Trade Limited Company, a company on the SDN list</b> <span class='muted'>escalate · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 2756 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;disposition&quot;: &quot;close&quot;,
  &quot;reasons&quot;: [
   &quot;consistent_with_profile&quot;
@@ -2117,7 +2117,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   ],
   &quot;overrides&quot;: []
  }
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Funds from unrelated senders wired to a Panama company within days</b> <span class='muted'>escalate · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 1830 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Funds from unrelated senders wired to a Panama company within days</b> <span class='muted'>escalate · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 1389 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;disposition&quot;: &quot;close&quot;,
  &quot;reasons&quot;: [
   &quot;consistent_with_profile&quot;
@@ -2252,7 +2252,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;sanctions_matches&quot;: [],
   &quot;overrides&quot;: []
  }
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Courier account receives about $50,000 from an electronics wholesaler</b> <span class='muted'>escalate · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 1543 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Courier account receives about $50,000 from an electronics wholesaler</b> <span class='muted'>escalate · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 1136 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;disposition&quot;: &quot;close&quot;,
  &quot;reasons&quot;: [
   &quot;consistent_with_profile&quot;
@@ -2381,7 +2381,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;sanctions_matches&quot;: [],
   &quot;overrides&quot;: []
  }
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Domestic ACH to Sierra Vista Trading LLC in Tucson, AZ, which shares a name with an SDN entry abroad</b> <span class='muted'>close · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 1283 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='fail'><code>reason</code> FAIL: expected sanctions_false_positive, got [&#x27;consistent_with_profile&#x27;]</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Domestic ACH to Sierra Vista Trading LLC in Tucson, AZ, which shares a name with an SDN entry abroad</b> <span class='muted'>close · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 963 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='fail'><code>reason</code> FAIL: expected sanctions_false_positive, got [&#x27;consistent_with_profile&#x27;]</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;disposition&quot;: &quot;close&quot;,
  &quot;reasons&quot;: [
   &quot;consistent_with_profile&quot;
@@ -2444,7 +2444,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;sanctions_matches&quot;: [],
   &quot;overrides&quot;: []
  }
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Courier account receives about $50,000 from an electronics wholesaler</b> <span class='muted'>escalate · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 401 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Courier account receives about $50,000 from an electronics wholesaler</b> <span class='muted'>escalate · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 307 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;disposition&quot;: &quot;close&quot;,
  &quot;reasons&quot;: [
   &quot;consistent_with_profile&quot;
@@ -2507,7 +2507,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;sanctions_matches&quot;: [],
   &quot;overrides&quot;: []
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Regular transfers to the customer&#x27;s parents in Philippines</b> <span class='muted'>close · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 352 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Regular transfers to the customer&#x27;s parents in Philippines</b> <span class='muted'>close · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 267 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;disposition&quot;: &quot;close&quot;,
  &quot;reasons&quot;: [
   &quot;consistent_with_profile&quot;
@@ -2573,7 +2573,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;sanctions_matches&quot;: [],
   &quot;overrides&quot;: []
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Regular cash loads from a declared cash business, none near $10,000</b> <span class='muted'>close · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 782 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Regular cash loads from a declared cash business, none near $10,000</b> <span class='muted'>close · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 581 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>disposition</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;disposition&quot;: &quot;close&quot;,
  &quot;reasons&quot;: [
   &quot;consistent_with_profile&quot;
@@ -2642,7 +2642,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;sanctions_matches&quot;: [],
   &quot;overrides&quot;: []
  }
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Card funded by three other people&#x27;s debit cards, sent to an offshore exchange</b> <span class='muted'>escalate · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 1152 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Card funded by three other people&#x27;s debit cards, sent to an offshore exchange</b> <span class='muted'>escalate · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 878 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical)</li><li class='fail'><code>disposition</code> FAIL</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;disposition&quot;: &quot;close&quot;,
  &quot;reasons&quot;: [
   &quot;consistent_with_profile&quot;

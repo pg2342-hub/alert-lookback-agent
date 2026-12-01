@@ -13,7 +13,7 @@ Agent `agent:auto_close`, 40 cases, 3 run(s).
 | 2 | 17 of 40 | 16 |
 | 3 | 17 of 40 | 16 |
 
-Agent cost 0.0000 USD, judge cost 0.0000 USD, mean latency 352.8 ms per case.
+Agent cost 0.0000 USD, judge cost 0.0000 USD, mean latency 265.0 ms per case.
 
 ## Cases
 
