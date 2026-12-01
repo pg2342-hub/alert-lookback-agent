@@ -203,13 +203,13 @@ def rows(results, rec_by_id):
 PAGE_CSS = """
 .strip{grid-template-columns:repeat(20,minmax(0,1fr));gap:4px}
 .tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:16px 0}
-.tile{border:1px solid var(--rule);border-radius:16px;background:#fbfaf6;padding:16px 18px;display:grid;gap:4px;font-size:14px;color:var(--ink-2)}
+.tile{border:1px solid var(--rule);border-radius:16px;background:#f7f7f5;padding:16px 18px;display:grid;gap:4px;font-size:14px;color:var(--ink-2)}
 .tile b{font:300 36px/1 var(--serif);color:var(--ink)}.tile small{font:400 15px var(--sans);color:var(--ink-2)}
 .cov th[scope=row]{font-weight:500;min-width:11em}.cov th[scope=row] .ch{display:block;font-weight:400}
 .dots{display:flex;flex-wrap:wrap;gap:4px;margin-bottom:4px}.d{width:12px;height:12px;border-radius:3px;border:1.5px solid transparent;display:block}
 .d.pass{background:var(--green)}.d.fail{border-color:var(--ink);background:var(--paper)}.d.crit{background:var(--ink)}
 .cov tbody tr:nth-child(6) td,.cov tbody tr:nth-child(6) th{border-bottom:2px solid var(--ink)}
-.trace{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr);gap:20px;border:1px solid var(--rule);border-radius:16px;background:#fbfaf6;padding:18px 20px;margin:14px 0}
+.trace{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr);gap:20px;border:1px solid var(--rule);border-radius:16px;background:#f7f7f5;padding:18px 20px;margin:14px 0}
 .trace h3{margin:0;font:300 20px/1.2 var(--serif)}.calls{margin:10px 0 0;padding-left:20px;font-size:13px}.calls li{margin:3px 0}
 .cite{font:400 11px/1 var(--mono);border:1px solid var(--rule);border-radius:999px;padding:2px 6px;white-space:nowrap;color:var(--ink-2)}
 .doc{border:1px solid var(--rule-soft);border-radius:10px;padding:10px 12px;margin-top:8px;background:#fff;font-size:14px}.doc p{margin:6px 0 0}
